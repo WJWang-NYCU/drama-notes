@@ -25,7 +25,7 @@
   <style>.map-detail img{width:100%;height:auto;max-height:none;object-fit:contain;background:#fff}</style>
   <style>.annotated-map{position:relative;margin:2rem 0}.annotated-map img{margin:0}.belvedere-marker{position:absolute;left:57.5%;top:57.5%;width:1.45rem;height:1.45rem;transform:translate(-50%,-50%);background:#7c3241;color:#fff;border:3px solid #f5e6b9;border-radius:50%;box-shadow:0 2px 8px #0004;z-index:1}.belvedere-marker:after{content:"";position:absolute;left:50%;bottom:100%;height:1.25rem;border-left:2px solid #7c3241}.belvedere-number{display:grid;place-items:center;width:100%;height:100%;font:700 .78rem "DM Sans",sans-serif}.belvedere-label{position:absolute;right:.75rem;bottom:calc(100% + 1.1rem);width:max-content;max-width:14rem;background:#7c3241;color:#fff;border:2px solid #f5e6b9;border-radius:4px;padding:.3rem .5rem;font-family:"Noto Serif TC",serif;line-height:1.25;box-shadow:0 2px 8px #0004}.belvedere-label b,.belvedere-label small{display:block;white-space:nowrap}.belvedere-label small{font:600 .65rem "DM Sans",sans-serif}@media(max-width:700px){.belvedere-marker{width:1.1rem;height:1.1rem}.belvedere-number{font-size:.62rem}.belvedere-label{font-size:.72rem;padding:.22rem .34rem}.belvedere-label small{font-size:.48rem}}</style>
   <style>.bosnia-map{margin:1.5rem 0 0;border:1px solid var(--line);background:#f8f6f1}.bosnia-map img{display:block;width:100%;height:auto}.bosnia-map figcaption{padding:.9rem 1rem;font-size:.88rem;line-height:1.65}.bosnia-map figcaption b{color:var(--wine);font-size:1rem}.bosnia-map figcaption small{display:block;margin-top:.4rem;color:#68716e;font-family:"DM Sans",sans-serif;font-size:.72rem}.music-links li{margin:.55rem 0}.music-links a{font-size:1rem}</style>
-  <style>.political-figures{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;margin:2rem 0}.political-figures article{display:grid;grid-template-columns:150px 1fr;gap:1rem;border-top:3px solid var(--wine);padding-top:1rem}.political-figures img{width:150px;height:190px;object-fit:cover;object-position:top}.political-figures h3{margin:.1rem 0 .5rem;color:var(--wine);font-size:1.28rem}.political-figures p{margin:.35rem 0;font-size:1rem;line-height:1.75}.political-figures .caption{font-size:.78rem;color:#5e6965}@media(max-width:800px){.political-figures{grid-template-columns:1fr}.political-figures article{grid-template-columns:120px 1fr}.political-figures img{width:120px;height:155px}}</style>
+  <style>.political-figures{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;margin:2rem 0}.political-figures article{display:grid;grid-template-columns:150px 1fr;gap:1rem;border-top:3px solid var(--wine);padding-top:1rem}.political-figures img{width:150px;height:190px;object-fit:cover;object-position:top}.political-figures h3{margin:.1rem 0 .5rem;color:var(--wine);font-size:1.28rem}.political-figures p{margin:.35rem 0;font-size:1rem;line-height:1.75}.political-figures .caption{font-size:.78rem;color:#5e6965}.english-grid details:not([open])>*:not(summary){display:block!important}.hero-art>a,.frieze-image>a{display:block;height:100%;color:inherit}.hero-art>a{position:relative}.hero-art>a img{height:100%}.frieze-image>a img{display:block;width:100%}@media(max-width:800px){.political-figures{grid-template-columns:1fr}.political-figures article{grid-template-columns:120px 1fr}.political-figures img{width:120px;height:155px}}</style>
 </head>
 <body>
   <a class="skip" href="#main">跳到主要內容</a>
@@ -44,9 +44,11 @@
         <p class="lede">《維也納之血》把謀殺案帶進世紀之交的帝國首都：刑警追查證據，年輕醫師解讀恐懼與記憶；而城市正用一場藝術革命重畫自己的面貌。</p>
         <a class="button" href="#secession">走進分離派</a>
       </div>
-      <figure class="hero-art js-lightbox" tabindex="0" role="button" aria-label="放大觀看克林姆《貝多芬壁畫》">
-        <img src="assets/frieze.jpg" alt="古斯塔夫・克林姆《貝多芬壁畫》的局部：裝飾性人物與金色圖案">
-        <figcaption>Gustav Klimt，〈貝多芬壁畫〉，1902<br><span>點擊查看細節</span></figcaption>
+      <figure class="hero-art">
+        <a href="assets/frieze.jpg" target="_blank" rel="noopener" aria-label="在新分頁開啟克林姆《貝多芬壁畫》完整圖片">
+          <img src="assets/frieze.jpg" alt="古斯塔夫・克林姆《貝多芬壁畫》的局部：裝飾性人物與金色圖案">
+          <figcaption>Gustav Klimt，〈貝多芬壁畫〉，1902<br><span>點擊查看細節</span></figcaption>
+        </a>
       </figure>
       <div class="hero-ornament" aria-hidden="true">✦</div>
     </section>
@@ -82,10 +84,10 @@
         <p class="section-label">一幅可閱讀的壁畫</p>
         <h2 id="frieze-title">《貝多芬壁畫》</h2>
         <p>1902 年的第十四屆分離派展覽，以貝多芬為主題。克林姆將對幸福的渴望、敵對力量、藝術與擁抱，展開為一條長達 34 公尺的視覺敘事。影集中的克拉拉與馬克斯站在這幅作品前，也站在一個「藝術能否改變人」的問題前。</p>
-        <button class="text-button js-lightbox">放大閱讀畫面</button>
+        <a class="text-button" href="assets/frieze.jpg" target="_blank" rel="noopener">在新分頁放大閱讀畫面</a>
       </div>
-      <figure class="frieze-image js-lightbox" tabindex="0" role="button" aria-label="放大觀看貝多芬壁畫">
-        <img src="assets/frieze.jpg" alt="克林姆《貝多芬壁畫》寬幅局部圖">
+      <figure class="frieze-image">
+        <a href="assets/frieze.jpg" target="_blank" rel="noopener" aria-label="在新分頁開啟克林姆《貝多芬壁畫》完整圖片"><img src="assets/frieze.jpg" alt="克林姆《貝多芬壁畫》寬幅局部圖"></a>
       </figure>
     </section>
 
