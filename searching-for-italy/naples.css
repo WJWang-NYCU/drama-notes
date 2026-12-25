@@ -250,3 +250,12 @@
 .naples-editorial .film-series h3{color:var(--green);font-size:21px}
 .naples-editorial .film-series p{font-size:16px;line-height:1.75;margin:8px 0 12px}
 @media(max-width:660px){.naples-editorial .film-grid{grid-template-columns:1fr;gap:12px}.naples-editorial .film-entry{padding:14px}.naples-editorial .film-series{padding:14px}}
+
+/* Full-width cultural visits, with room for real interactive views. */
+.naples-editorial #arts .culture-intro{color:var(--muted);font-size:16px;line-height:1.7;margin:0 0 18px}
+.naples-editorial #arts .culture-visits{display:grid;grid-template-columns:minmax(0,1fr);gap:24px}
+.naples-editorial #arts .culture-visits>article{min-width:0;padding:clamp(14px,3vw,26px);scroll-margin-top:16px}
+.naples-editorial #arts .culture-visits>article>h3{font-size:clamp(22px,3vw,28px);color:var(--green);margin:0 0 12px}
+.naples-editorial #arts .culture-visits .pano-card{max-width:none;margin:24px 0 28px}
+.naples-editorial #arts .culture-visits .street-embed{aspect-ratio:16/10;min-height:340px;height:auto}
+@media(max-width:660px){.naples-editorial #arts .culture-visits>article{padding:14px}.naples-editorial #arts .culture-visits .pano-card{width:auto;margin-inline:-9px}.naples-editorial #arts .culture-visits .street-embed{aspect-ratio:4/3;min-height:330px}.naples-editorial #arts .culture-visits .pano-card h4,.naples-editorial #arts .culture-visits .pano-caption{padding-inline:8px}}
