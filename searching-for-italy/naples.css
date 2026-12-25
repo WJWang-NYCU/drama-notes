@@ -158,3 +158,63 @@
 .naples-editorial .ginestra-botany{font-size:15px;line-height:1.75;color:var(--ink);margin:0 0 18px}
 @media(max-width:660px){.naples-editorial .mafia-regions{gap:8px}.naples-editorial .mafia-regions article{padding:11px}.naples-editorial .mafia-regions strong{font-size:18px}.naples-editorial .fusion-dishes{grid-template-columns:1fr;gap:12px}}
 @media print{.naples-editorial .society-history{display:none}}
+
+/* Editorial visual balance: artwork and cityscapes take priority over diagrams. */
+.naples-editorial .food-lead,
+.naples-editorial #history .chapter-lead{grid-template-columns:minmax(0,1fr);gap:18px}
+.naples-editorial .food-lead figure,
+.naples-editorial #history .chapter-lead figure{width:100%;max-width:none;margin:0}
+.naples-editorial #history .chapter-lead figure{max-width:660px;margin-inline:auto}
+.naples-editorial .scenic-image{display:block}
+.naples-editorial .scenic-image img{display:block;width:100%;height:auto}
+.naples-editorial .street-gallery{grid-template-columns:minmax(0,1fr);gap:34px}
+.naples-editorial .street-gallery figure{min-width:0;width:100%;max-width:900px;margin:0 auto}
+.naples-editorial .street-main{display:block;grid-column:auto}
+.naples-editorial .street-gallery figure:last-child{max-width:560px}
+.naples-editorial .street-gallery figure .street-photo img,
+.naples-editorial .street-gallery figure:not(.street-main) .street-photo img,
+.naples-editorial .street-gallery figure:last-child .street-photo img{display:block;width:100%;height:auto;max-height:none;aspect-ratio:auto;object-fit:contain}
+.naples-editorial .street-gallery figcaption{margin-top:10px}
+.naples-editorial .art-scroll{width:100%;min-width:0;max-width:100%;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;border-radius:6px;border:1px solid var(--line);background:#f5eee2}
+.naples-editorial .art-scroll:focus-visible{outline:2px solid var(--rust);outline-offset:3px}
+.naples-editorial .art-scroll img{display:block;width:100%;height:auto;border:0;border-radius:0}
+.naples-editorial .art-view{display:flex;align-items:center;justify-content:flex-end;gap:8px;flex-wrap:wrap;font-size:13px;color:var(--muted);padding:4px 0}
+.naples-editorial .art-swipe{display:none}
+.naples-editorial .art-view a{white-space:nowrap}
+.naples-editorial .cheese-process{padding:12px 15px;margin:14px 0 20px}
+.naples-editorial .cheese-process h4{font-size:17px;line-height:1.45;margin:0 0 8px}
+.naples-editorial .cheese-flow{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr);gap:5px;align-items:stretch;margin:6px 0 10px}
+.naples-editorial .cheese-flow>div{min-width:0;padding:7px 4px;display:flex;flex-direction:column;justify-content:center;font-size:14px;line-height:1.35;overflow-wrap:anywhere}
+.naples-editorial .cheese-flow>div span{font-size:12px;line-height:1.2;margin-top:3px}
+.naples-editorial .cheese-flow .flow-arrow{align-self:center;transform:none;font-size:15px}
+.naples-editorial .cheese-process p{font-size:15px;line-height:1.7}
+@media(max-width:760px){
+  .naples-editorial .food-lead figure,
+  .naples-editorial #history .chapter-lead figure{width:auto;max-width:none;margin-inline:-2.5vw}
+  .naples-editorial .street-gallery{margin-inline:-2.5vw;gap:25px}
+  .naples-editorial .street-gallery figure{max-width:none}
+  .naples-editorial .street-gallery figure:last-child{max-width:none}
+  .naples-editorial .street-gallery figcaption,
+  .naples-editorial .scenic-art figcaption{padding-inline:2.5vw}
+  .naples-editorial .food-context .context-art{margin-inline:-12px}
+  .naples-editorial .recipe .recipe-art{margin-inline:-13px}
+  .naples-editorial .ginestra-reading .ginestra-art{margin-inline:-12px}
+  .naples-editorial .context-art figcaption,
+  .naples-editorial .recipe-art figcaption{padding-inline:7px}
+  .naples-editorial .art-scroll img{width:auto;max-width:none;height:clamp(215px,54vw,275px);min-width:100%;object-fit:contain}
+  .naples-editorial .panorama-art .art-scroll img{height:clamp(235px,65vw,300px)}
+  .naples-editorial .art-view{justify-content:space-between;padding-inline:7px}
+  .naples-editorial .art-swipe{display:inline}
+  .naples-editorial .locator-figure{max-width:320px}
+  .naples-editorial .cheese-process{padding:9px 9px;margin-block:12px 16px}
+  .naples-editorial .cheese-process h4{font-size:16px;margin-bottom:7px}
+  .naples-editorial .cheese-flow{gap:4px}
+  .naples-editorial .cheese-flow>div{font-size:13px;padding:6px 3px}
+  .naples-editorial .cheese-flow>div span{font-size:11px}
+  .naples-editorial .cheese-process p{font-size:14px;line-height:1.65}
+}
+@media print{
+  .naples-editorial .art-scroll{overflow:visible;border:0}
+  .naples-editorial .art-scroll img{width:100%;min-width:0;max-width:100%;height:auto}
+  .naples-editorial .art-view{display:none}
+}
