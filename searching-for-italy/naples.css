@@ -84,3 +84,25 @@
 .naples-editorial .context-insight p:last-child,.naples-editorial .food-context .source-line{margin-bottom:0}
 .naples-editorial .context-link{font-weight:700;color:var(--green)}
 @media(max-width:660px){.naples-editorial .food-context{padding:16px}.naples-editorial .context-grid{grid-template-columns:1fr;gap:16px}.naples-editorial .context-grid>article{padding-top:12px}.naples-editorial .context-insight{padding:12px 14px}}
+
+/* Watercolor context illustrations and a literary reading room */
+.naples-editorial .context-art{margin:19px 0 25px}
+.naples-editorial .context-art img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid var(--line)}
+.naples-editorial .context-art figcaption{font-size:13px;color:var(--muted);line-height:1.6;margin-top:7px}
+.naples-editorial #literature{margin:54px 0;scroll-margin-top:18px}
+.naples-editorial .literature-group{margin:28px 0;scroll-margin-top:18px}
+.naples-editorial .literature-group h3{font-size:23px;color:var(--green);margin:0 0 12px;border-bottom:2px solid #bd9f71;padding-bottom:8px}
+.naples-editorial .literary-work{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:24px;padding:20px 0;border-bottom:1px solid var(--line)}
+.naples-editorial .literary-work.literary-featured{padding:20px 18px;background:var(--card);border:1px solid var(--line);border-left:3px solid #a67f4e;border-radius:6px;margin:10px 0}
+.naples-editorial .literary-meta>span:first-child{font-size:13px;font-weight:650;color:var(--rust);display:block;margin:0 0 6px}
+.naples-editorial .literary-meta h4{font-size:23px;color:var(--green);margin:0 0 4px;line-height:1.4}
+.naples-editorial .literary-meta .en{font-family:Georgia,serif;font-style:italic;font-size:16px;margin:4px 0 8px;display:block}
+.naples-editorial .literary-meta .author{font-size:14px;line-height:1.5;display:block;margin-top:6px}
+.naples-editorial .literary-detail p:first-child{margin-top:0}
+.naples-editorial .literary-detail p:last-child{margin-bottom:0}
+.naples-editorial .literary-quote{background:#f4ebd9;border-left:3px solid #bba16d;padding:12px 16px;margin:14px 0;color:var(--ink);border-radius:0 5px 5px 0}
+.naples-editorial .literary-quote p{margin:0 0 10px;line-height:1.65}
+.naples-editorial .literary-quote p[lang=it]{font-family:Georgia,serif;font-style:italic;font-size:17px}
+.naples-editorial .literary-quote cite{font-size:12px;color:var(--muted);font-style:normal}
+@media(max-width:660px){.naples-editorial .literary-work{grid-template-columns:1fr;gap:12px;padding:17px 0}.naples-editorial .literary-work.literary-featured{padding:16px 12px}.naples-editorial .literary-meta h4{font-size:21px}}
+@media print{.naples-editorial #literature{display:none}}
