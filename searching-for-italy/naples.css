@@ -47,3 +47,23 @@
 .naples-editorial .locations .note{margin:12px 0 4px}
 @media(max-width:660px){.naples-editorial .locator-layout,.naples-editorial .food-lead,.naples-editorial .food-factors,.naples-editorial .food-compare,.naples-editorial .street-gallery,.naples-editorial .street-main{grid-template-columns:1fr}.naples-editorial .locator-figure{max-width:260px}.naples-editorial .opening-title{margin-bottom:16px}.naples-editorial .locator-copy h2{font-size:25px}.naples-editorial .food-factors{gap:16px}.naples-editorial .street-main{gap:6px}.naples-editorial .street-gallery{gap:22px}.naples-editorial .street-gallery figure:not(.street-main) .street-photo img{aspect-ratio:auto;object-fit:contain}.naples-editorial .street-gallery figure:last-child .street-photo img{max-height:460px;object-fit:contain}.naples-editorial .locator-caption{font-size:13px}}
 @media print{.naples-editorial .naples-opening,.naples-editorial .food-story,.naples-editorial .street-story{display:none}}
+
+/* Illustrated bilingual recipes and coastal panoramas */
+.naples-editorial .recipe-grid{grid-template-columns:1fr;gap:26px}
+.naples-editorial .recipe-art{margin:14px 0 20px}
+.naples-editorial .recipe-art img{display:block;width:100%;height:auto;border-radius:6px}
+.naples-editorial .recipe-art figcaption{margin-top:6px;text-align:center;color:var(--muted);font-size:13px}
+.naples-editorial .recipe-columns{display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);gap:30px}
+.naples-editorial .recipe-columns h4{margin-top:0}
+.naples-editorial .recipe-columns ul,.naples-editorial .recipe-columns ol{overflow-wrap:anywhere}
+.naples-editorial .dessert-recipe{border-top-color:#c4a13b;scroll-margin-top:20px}
+.naples-editorial .dessert-origin{border-left:3px solid #c4a13b;background:#f5efdd;padding:14px 18px;margin:12px 0 25px}
+.naples-editorial .dessert-origin h4{border:0;margin:0 0 8px;color:var(--green);font-size:19px}
+.naples-editorial .dessert-origin p{margin:7px 0}
+.naples-editorial .stair-pano{margin:24px 0;padding:20px;border:1px solid var(--line);border-left:4px solid var(--green);border-radius:7px;background:var(--card)}
+.naples-editorial .stair-pano h3{margin:0 0 8px;color:var(--green)}
+.naples-editorial .pano-links{display:flex;flex-wrap:wrap;gap:10px}
+.naples-editorial .pano-links .street-button{margin:0}
+.naples-editorial .stair-pano .note{margin:12px 0 0}
+@media(max-width:660px){.naples-editorial .recipe-columns{grid-template-columns:1fr;gap:14px}.naples-editorial .recipe-art{margin:12px 0 20px}.naples-editorial .pano-links{flex-direction:column;align-items:stretch}.naples-editorial .pano-links a{text-align:center}}
+@media print{.naples-editorial .recipe-grid{display:block}.naples-editorial .recipe{break-inside:auto;page-break-inside:auto}.naples-editorial .recipe-art{break-inside:avoid;max-width:600px;margin:8px auto 14px}.naples-editorial .recipe-columns{grid-template-columns:1fr 1fr;gap:20px}.naples-editorial .dessert-origin{background:none}}
