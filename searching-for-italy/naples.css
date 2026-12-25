@@ -259,3 +259,13 @@
 .naples-editorial #arts .culture-visits .pano-card{max-width:none;margin:24px 0 28px}
 .naples-editorial #arts .culture-visits .street-embed{aspect-ratio:16/10;min-height:340px;height:auto}
 @media(max-width:660px){.naples-editorial #arts .culture-visits>article{padding:14px}.naples-editorial #arts .culture-visits .pano-card{width:auto;margin-inline:-9px}.naples-editorial #arts .culture-visits .street-embed{aspect-ratio:4/3;min-height:330px}.naples-editorial #arts .culture-visits .pano-card h4,.naples-editorial #arts .culture-visits .pano-caption{padding-inline:8px}}
+
+/* Vesuvius watercolor crop studies: keep each illustration uncropped. */
+.naples-editorial .volcanic-produce{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin:24px 0 22px;align-items:start}
+.naples-editorial .volcanic-produce figure{margin:0;min-width:0;scroll-margin-top:20px}
+.naples-editorial .volcanic-produce img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;border:1px solid var(--line);border-radius:6px}
+.naples-editorial .volcanic-produce figcaption{margin:8px 0 0;font-size:15px;line-height:1.6;color:var(--ink)}
+.naples-editorial .volcanic-produce figcaption strong{display:block;color:var(--green);font-size:clamp(16px,2.2vw,20px);line-height:1.45;margin-bottom:3px}
+.naples-editorial .volcanic-produce figcaption span,.naples-editorial .volcanic-produce figcaption small{display:block}
+.naples-editorial .volcanic-produce figcaption small{color:var(--muted);font-size:13px;margin-top:3px}
+@media(max-width:660px){.naples-editorial .volcanic-produce{grid-template-columns:1fr;gap:22px;margin-inline:-12px}.naples-editorial .volcanic-produce figcaption{padding-inline:7px}}
