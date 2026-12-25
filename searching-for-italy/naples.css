@@ -139,3 +139,22 @@
 .naples-editorial .verse-no{color:#938976;text-align:right;font:12px/2.4 Georgia,serif}
 .naples-editorial .italian-epigraph,.naples-editorial .ginestra-details>.small{padding:0 20px;margin:18px 0;font-family:Georgia,serif}
 @media(max-width:660px){.naples-editorial .cheese-grid{grid-template-columns:1fr;gap:14px}.naples-editorial .cheese-grid article{padding:15px}.naples-editorial .cheese-flow{flex-direction:column;align-items:stretch}.naples-editorial .cheese-flow>div{flex:0 0 auto}.naples-editorial .flow-arrow{text-align:center;transform:rotate(90deg)}.naples-editorial .ginestra-reading{padding:15px}.naples-editorial .ginestra-stanza{padding:16px 12px}.naples-editorial .ginestra-verses{font-size:16px}.naples-editorial .verse{grid-template-columns:1.5em minmax(0,1fr);gap:5px}}
+
+/* Modern social history and the botanical sketch */
+.naples-editorial .society-history{margin:48px 0;scroll-margin-top:18px}
+.naples-editorial .society-history h2{font-family:Georgia,"Noto Serif TC",serif;color:var(--green);line-height:1.4}
+.naples-editorial .mafia-regions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:20px 0}
+.naples-editorial .mafia-regions article{border-bottom:1px solid var(--line);padding:14px;background:#f6f1e6;min-width:0;border-radius:5px}
+.naples-editorial .mafia-regions article:first-child{border-left:3px solid var(--rust);background:#f1e6d2}
+.naples-editorial .mafia-regions strong{font:700 20px/1.4 Georgia,serif;color:var(--green);display:block;margin-bottom:4px}
+.naples-editorial .mafia-regions span{font-size:14px;line-height:1.5;color:var(--muted)}
+.naples-editorial .fusion-dishes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:18px 0}
+.naples-editorial .fusion-dishes article{border:1px solid var(--line);background:#fffaf0;padding:15px;border-radius:5px}
+.naples-editorial .fusion-dishes h5{font:700 19px/1.4 Georgia,serif;color:var(--green);margin:0 0 5px}
+.naples-editorial .fusion-dishes p{margin:7px 0;line-height:1.75;font-size:15px}
+.naples-editorial .fusion-dishes .en{font-family:Georgia,serif;color:var(--muted);font-style:italic;font-size:14px}
+.naples-editorial .ginestra-art{margin:18px 0 12px}
+.naples-editorial .ginestra-art img{max-height:none}
+.naples-editorial .ginestra-botany{font-size:15px;line-height:1.75;color:var(--ink);margin:0 0 18px}
+@media(max-width:660px){.naples-editorial .mafia-regions{gap:8px}.naples-editorial .mafia-regions article{padding:11px}.naples-editorial .mafia-regions strong{font-size:18px}.naples-editorial .fusion-dishes{grid-template-columns:1fr;gap:12px}}
+@media print{.naples-editorial .society-history{display:none}}
