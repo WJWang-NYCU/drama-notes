@@ -218,3 +218,19 @@
   .naples-editorial .art-scroll img{width:100%;min-width:0;max-width:100%;height:auto}
   .naples-editorial .art-view{display:none}
 }
+
+/* Large in-page Google Street View panoramas, retaining Google's controls and attribution. */
+.naples-editorial .pano-card{width:100%;min-width:0;max-width:900px;margin:22px auto 28px}
+.naples-editorial .street-gallery>.pano-card{margin:0 auto}
+.naples-editorial .pano-card h4{color:var(--green);font-size:clamp(18px,2.5vw,23px);line-height:1.4;margin:0 0 12px}
+.naples-editorial .street-embed{display:block;width:100%;height:auto;aspect-ratio:16/10;min-height:320px;border:0;border-radius:8px;background:#e6e1d3}
+.naples-editorial .pano-caption{font-size:13px;line-height:1.5;color:var(--muted);margin:8px 0 0}
+.naples-editorial .pano-card .street-button{font-size:14px;font-weight:600;background:transparent;border:1px solid var(--green);color:var(--green);padding:6px 11px;margin:9px 0 0}
+@media(max-width:760px){
+ .naples-editorial .stair-pano{padding:16px}
+ .naples-editorial .stair-pano .pano-card{width:auto;max-width:none;margin-inline:-13px}
+ .naples-editorial .pano-card h4,.naples-editorial .pano-caption{padding-inline:8px}
+ .naples-editorial .pano-card .street-button{margin-left:8px}
+ .naples-editorial .street-embed{aspect-ratio:4/3;min-height:320px}
+}
+@media print{.naples-editorial .street-embed{display:none}}
