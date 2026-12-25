@@ -67,3 +67,20 @@
 .naples-editorial .stair-pano .note{margin:12px 0 0}
 @media(max-width:660px){.naples-editorial .recipe-columns{grid-template-columns:1fr;gap:14px}.naples-editorial .recipe-art{margin:12px 0 20px}.naples-editorial .pano-links{flex-direction:column;align-items:stretch}.naples-editorial .pano-links a{text-align:center}}
 @media print{.naples-editorial .recipe-grid{display:block}.naples-editorial .recipe{break-inside:auto;page-break-inside:auto}.naples-editorial .recipe-art{break-inside:avoid;max-width:600px;margin:8px auto 14px}.naples-editorial .recipe-columns{grid-template-columns:1fr 1fr;gap:20px}.naples-editorial .dessert-origin{background:none}}
+
+/* Food history: two relationships behind Naples' regional cuisine */
+.naples-editorial .food-context{margin:34px 0;padding:24px;background:var(--card);border:1px solid var(--line);border-top:3px solid #a67f4e;border-radius:8px;scroll-margin-top:18px}
+.naples-editorial .food-context h3{font-family:Georgia,"Noto Serif TC",serif;font-size:clamp(23px,3vw,29px);color:var(--green);margin:0 0 12px;line-height:1.4}
+.naples-editorial .food-context h4{color:var(--rust);font-size:19px;line-height:1.5;margin:0 0 12px}
+.naples-editorial .context-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:23px}
+.naples-editorial .context-grid>article{border-top:1px solid var(--line);padding-top:15px;overflow-wrap:anywhere}
+.naples-editorial .context-grid ul{padding-left:1.3em}
+.naples-editorial .context-grid li{margin-bottom:10px}
+.naples-editorial .context-grid p{font-size:16px;line-height:1.8;margin:0 0 12px}
+.naples-editorial .context-timeline{padding-left:1.6em;margin:0}
+.naples-editorial .context-timeline li strong{color:var(--green)}
+.naples-editorial .context-timeline p{margin:3px 0 14px}
+.naples-editorial .context-insight{border-left:3px solid #a67f4e;padding:16px 18px;background:#f4eadd;margin:16px 0 20px}
+.naples-editorial .context-insight p:last-child,.naples-editorial .food-context .source-line{margin-bottom:0}
+.naples-editorial .context-link{font-weight:700;color:var(--green)}
+@media(max-width:660px){.naples-editorial .food-context{padding:16px}.naples-editorial .context-grid{grid-template-columns:1fr;gap:16px}.naples-editorial .context-grid>article{padding-top:12px}.naples-editorial .context-insight{padding:12px 14px}}
