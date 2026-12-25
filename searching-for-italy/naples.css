@@ -106,3 +106,36 @@
 .naples-editorial .literary-quote cite{font-size:12px;color:var(--muted);font-style:normal}
 @media(max-width:660px){.naples-editorial .literary-work{grid-template-columns:1fr;gap:12px;padding:17px 0}.naples-editorial .literary-work.literary-featured{padding:16px 12px}.naples-editorial .literary-meta h4{font-size:21px}}
 @media print{.naples-editorial #literature{display:none}}
+
+/* Campania cheese atlas, and complete Leopardi reading */
+.naples-editorial .cheese-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin:22px 0}
+.naples-editorial .cheese-grid article{min-width:0;border:1px solid var(--line);border-top:2px solid #bba16d;border-radius:6px;padding:18px;background:#fbf8ef}
+.naples-editorial .cheese-grid h4{font-family:Georgia,serif;color:var(--green);font-size:23px;margin:4px 0;overflow-wrap:anywhere}
+.naples-editorial .cheese-grid p{font-size:15px;line-height:1.75;margin:10px 0}
+.naples-editorial .cheese-grid .cheese-type{font-size:12px;color:var(--rust);font-weight:700;margin-top:0}
+.naples-editorial .cheese-name{font-weight:700}
+.naples-editorial .cheese-name span{display:block;font-family:Georgia,serif;font-style:italic;font-weight:400;color:var(--muted);font-size:14px}
+.naples-editorial .cheese-grid .cheese-note{border-top:1px solid var(--line);padding-top:10px;font-size:14px;color:var(--muted)}
+.naples-editorial .cheese-flow{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:10px 0 16px}
+.naples-editorial .cheese-flow>div{flex:1 1 120px;border:1px solid var(--line);background:#fffdf6;padding:12px;text-align:center;border-radius:5px;color:var(--green)}
+.naples-editorial .cheese-flow>div span{display:block;font:italic 13px Georgia,serif;margin-top:5px;color:var(--muted)}
+.naples-editorial .flow-arrow{color:var(--rust);font-weight:700}
+.naples-editorial .ginestra-reading{margin:24px 0 32px;padding:24px;background:#f9f5e9;border:1px solid #c4b38c;border-radius:8px;scroll-margin-top:20px}
+.naples-editorial .ginestra-reading h3{border:0;padding:0;margin:0;font-size:clamp(22px,3vw,29px)}
+.naples-editorial .ginestra-subtitle{font:italic 17px/1.5 Georgia,serif;color:var(--muted);margin:6px 0 16px}
+.naples-editorial .ginestra-epigraph{margin:18px 0;padding:14px 18px;border-left:3px solid #bba16d;background:#f1e9d6;font-family:Georgia,"Noto Serif TC",serif}
+.naples-editorial .ginestra-epigraph span{display:block;line-height:1.7}
+.naples-editorial .ginestra-epigraph span+span{margin-top:10px}
+.naples-editorial .ginestra-details{border:1px solid #c4b38c;border-radius:6px;margin:13px 0;background:var(--card)}
+.naples-editorial .ginestra-details summary{cursor:pointer;font-weight:700;color:var(--green);padding:15px;line-height:1.5}
+.naples-editorial .ginestra-details[open] summary{border-bottom:1px solid var(--line)}
+.naples-editorial .ginestra-stanza{max-width:700px;margin:auto;padding:22px 20px;border-bottom:1px solid var(--line)}
+.naples-editorial .ginestra-stanza:last-child{border-bottom:0}
+.naples-editorial .ginestra-stanza h4{font-size:20px;color:var(--green);margin:0 0 15px}
+.naples-editorial .ginestra-stanza h4 small{display:block;font-size:12px;font-weight:400;color:var(--muted);margin-top:4px}
+.naples-editorial .ginestra-stanza p{font-family:"Noto Serif TC",Georgia,serif;font-size:17px;line-height:1.95;margin:0 0 14px}
+.naples-editorial .ginestra-verses{font:17px/1.65 Georgia,serif}
+.naples-editorial .verse{display:grid;grid-template-columns:2em minmax(0,1fr);gap:8px}
+.naples-editorial .verse-no{color:#938976;text-align:right;font:12px/2.4 Georgia,serif}
+.naples-editorial .italian-epigraph,.naples-editorial .ginestra-details>.small{padding:0 20px;margin:18px 0;font-family:Georgia,serif}
+@media(max-width:660px){.naples-editorial .cheese-grid{grid-template-columns:1fr;gap:14px}.naples-editorial .cheese-grid article{padding:15px}.naples-editorial .cheese-flow{flex-direction:column;align-items:stretch}.naples-editorial .cheese-flow>div{flex:0 0 auto}.naples-editorial .flow-arrow{text-align:center;transform:rotate(90deg)}.naples-editorial .ginestra-reading{padding:15px}.naples-editorial .ginestra-stanza{padding:16px 12px}.naples-editorial .ginestra-verses{font-size:16px}.naples-editorial .verse{grid-template-columns:1.5em minmax(0,1fr);gap:5px}}
