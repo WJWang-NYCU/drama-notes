@@ -234,3 +234,19 @@
  .naples-editorial .street-embed{aspect-ratio:4/3;min-height:320px}
 }
 @media print{.naples-editorial .street-embed{display:none}}
+
+/* Cinema and cultural geography */
+.naples-editorial .film-feature{margin:48px 0;scroll-margin-top:18px}
+.naples-editorial .film-feature>h3{font-size:22px;color:var(--green);margin:28px 0 15px;border-bottom:1px solid var(--line);padding-bottom:9px}
+.naples-editorial .film-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.naples-editorial .film-entry{min-width:0;padding:16px 18px;border:1px solid var(--line);border-top:2px solid #a67f4e;border-radius:6px;background:var(--card)}
+.naples-editorial .film-year{font-size:13px;color:var(--rust);font-weight:650;line-height:1.45;margin:0 0 5px}
+.naples-editorial .film-entry h4{font-size:21px;color:var(--green);line-height:1.4;margin:0}
+.naples-editorial .film-title{display:block;font:italic 16px/1.5 Georgia,serif;color:var(--muted);margin:3px 0 11px}
+.naples-editorial .film-entry p:not(.film-year){font-size:15px;line-height:1.75;margin:0 0 10px}
+.naples-editorial .film-place{border-top:1px solid var(--line);padding-top:9px}
+.naples-editorial .film-links{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;line-height:1.55}
+.naples-editorial .film-series{margin-top:23px;border-left:3px solid var(--green);background:#edf0e5;padding:17px 20px;border-radius:4px}
+.naples-editorial .film-series h3{color:var(--green);font-size:21px}
+.naples-editorial .film-series p{font-size:16px;line-height:1.75;margin:8px 0 12px}
+@media(max-width:660px){.naples-editorial .film-grid{grid-template-columns:1fr;gap:12px}.naples-editorial .film-entry{padding:14px}.naples-editorial .film-series{padding:14px}}
