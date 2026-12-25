@@ -1,0 +1,49 @@
+/* Editorial pilot: scoped to Naples only. */
+.naples-editorial main{max-width:1080px}
+.naples-editorial .naples-opening{margin-top:10px;margin-bottom:34px}
+.naples-editorial .opening-title{text-align:center;margin:10px 0 24px}
+.naples-editorial .opening-title .eyebrow{margin:0 0 6px}
+.naples-editorial h1{font-family:Georgia,"Noto Serif TC","Songti TC",serif;font-size:clamp(2rem,5.1vw,3.8rem);font-weight:600;line-height:1.25;letter-spacing:.02em;margin:8px 0}
+.naples-editorial .locator-layout{display:grid;grid-template-columns:minmax(220px,.8fr) minmax(0,1.2fr);gap:clamp(20px,5vw,56px);align-items:center}
+.naples-editorial .locator-figure{width:100%;max-width:350px;margin:auto}
+.naples-editorial .locator-map{position:relative;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.naples-editorial .locator-map img{width:100%;height:auto}
+.naples-editorial .locator-marker{position:absolute;left:59.5%;top:56.5%;width:13px;height:13px;border-radius:50%;background:#a64d36;border:2px solid #fff;box-shadow:0 0 0 5px #a64d3650;transform:translate(-50%,-50%)}
+.naples-editorial .locator-label{position:absolute;left:61%;top:56.5%;transform:translateY(-50%);padding:4px 8px;line-height:1.3;background:#fbf6e9eb;border-radius:5px;color:#8b3827;font-size:clamp(11px,2vw,15px);font-weight:750;box-shadow:0 1px 4px #4f3c292a;white-space:nowrap}
+.naples-editorial .locator-label small,.naples-editorial .locator-caption small{font-family:Georgia,serif;font-weight:400;letter-spacing:.04em}
+.naples-editorial .locator-caption{position:absolute;right:5%;top:27%;font-size:17px;font-weight:700;color:#405d43;line-height:1.2;text-align:center}
+.naples-editorial .locator-copy h2{font-size:clamp(25px,3.4vw,37px);line-height:1.45}
+.naples-editorial .jump-food{display:inline-block;color:var(--rust);font-weight:700;text-decoration:none;border-bottom:1px solid #c38c70;padding:2px 0}
+.naples-editorial .naples-nav{margin-top:26px}
+.naples-editorial #food,.naples-editorial #street,.naples-editorial #recipes,.naples-editorial #history{margin-top:54px}
+.naples-editorial .food-lead{display:grid;grid-template-columns: minmax(0,.88fr) minmax(0,1.12fr);gap:28px;align-items:start}
+.naples-editorial .food-lead img{width:100%;border:1px solid var(--line);border-radius:8px}
+.naples-editorial .lead-sentence{font-family:Georgia,"Noto Serif TC",serif;font-size:clamp(21px,2.8vw,26px);color:var(--rust);font-weight:650;line-height:1.5;margin-bottom:12px}
+.naples-editorial .food-factors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:30px 0 32px}
+.naples-editorial .food-factors article{border-top:2px solid #bd9f71;padding-top:13px}
+.naples-editorial .food-factors h3{color:var(--green);font-size:20px}
+.naples-editorial .food-factors p{margin:0;font-size:16px}
+.naples-editorial .contrast-title{font-size:24px;margin:18px 0 8px}
+.naples-editorial .food-compare{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0}
+.naples-editorial .food-compare article{border:1px solid var(--line);border-radius:6px;padding:17px;background:var(--card)}
+.naples-editorial .food-compare article.featured{background:#f4e6d6;border-color:#bc9270}
+.naples-editorial .food-compare .zone{font-size:13px;font-weight:700;color:var(--rust);margin:0 0 4px}
+.naples-editorial .food-compare h4{font-size:22px;margin:0 0 7px}
+.naples-editorial .food-compare p{font-size:15px;line-height:1.6;margin:0 0 9px}
+.naples-editorial .food-compare p:last-child{margin-bottom:0}
+.naples-editorial .source-line{color:var(--muted)}
+.naples-editorial .street-gallery{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start;margin:22px 0}
+.naples-editorial .street-main{grid-column:1 / -1;display:grid;grid-template-columns:1.35fr 1fr;gap:24px;align-items:center}
+.naples-editorial .street-photo{border-radius:8px;overflow:hidden;background:#e4dfd1}
+.naples-editorial .street-photo img{display:block;width:100%;height:auto}
+.naples-editorial .street-gallery figure:not(.street-main) .street-photo img{aspect-ratio:4/3;object-fit:cover}
+.naples-editorial .street-gallery figcaption{font-size:15px;line-height:1.6}
+.naples-editorial .street-gallery figcaption strong{display:block;font-size:20px;color:var(--ink);margin-bottom:5px}
+.naples-editorial .photo-text{display:block;margin:4px 0 8px;color:var(--ink)}
+.naples-editorial .image-credit{display:block;font-size:12px;line-height:1.5;color:var(--muted)}
+.naples-editorial .street-button{display:inline-block;background:var(--green);color:white;text-decoration:none;border-radius:5px;padding:9px 13px;font-weight:650;margin:14px 0 0}
+.naples-editorial .locations{background:#f4f0e5;border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin:22px 0}
+.naples-editorial .locations summary{cursor:pointer;font-weight:700;color:var(--green)}
+.naples-editorial .locations .note{margin:12px 0 4px}
+@media(max-width:660px){.naples-editorial .locator-layout,.naples-editorial .food-lead,.naples-editorial .food-factors,.naples-editorial .food-compare,.naples-editorial .street-gallery,.naples-editorial .street-main{grid-template-columns:1fr}.naples-editorial .locator-figure{max-width:260px}.naples-editorial .opening-title{margin-bottom:16px}.naples-editorial .locator-copy h2{font-size:25px}.naples-editorial .food-factors{gap:16px}.naples-editorial .street-main{gap:6px}.naples-editorial .street-gallery{gap:22px}.naples-editorial .street-gallery figure:not(.street-main) .street-photo img{aspect-ratio:auto;object-fit:contain}.naples-editorial .street-gallery figure:last-child .street-photo img{max-height:460px;object-fit:contain}.naples-editorial .locator-caption{font-size:13px}}
+@media print{.naples-editorial .naples-opening,.naples-editorial .food-story,.naples-editorial .street-story{display:none}}
