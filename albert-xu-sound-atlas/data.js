@@ -1,0 +1,102 @@
+const venues = [
+{
+ id:"weiwuying", region:"亞洲", type:"音樂與劇場", city:"高雄・臺灣", title:"衛武營國家藝術文化中心", native:"National Kaohsiung Center for the Arts", year:"2018", architect:"Francine Houben／Mecanoo", coords:[22.623000,120.34244], map:"National Kaohsiung Center for the Arts Weiwuying, Kaohsiung, Taiwan",
+ image:"https://klais.de/_klais/bilder/fotos/Artikel/Kaohsiung/WWY9.jpg", imageSource:"Johannes Klais Orgelbau", imagePage:"https://klais.de/m.php?sid=429",
+ desc:"建築以榕樹意象連結四座表演廳。徐亞英參與整體聲學設計；在音樂廳中，觀眾席環繞舞台，管風琴與木質空間成為鮮明的視覺焦點。",
+ observe:"從舞台、樓座與側席切換視角；觀察管風琴、反射面以及環繞式觀眾席的配置。",
+ tour:{label:"進入四廳院 360° 實景",url:"https://360viewtour.npac-weiwuying.org/",kind:"官方 360°"},
+ videos:[{id:"Rm2LIvXisOc",label:"Wayne Marshall：衛武營管風琴實奏",by:"演奏者官方頻道",kind:"場館實錄"},{id:"7iGnPuDVFdM",label:"Iveta Apkalna：管風琴錄音紀錄",by:"Berlin Classics",kind:"演奏與空間"}],
+ sources:[["衛武營：360° 導覽說明","https://learning.npac-weiwuying.org/zh-TW/fun-to-learn/982d9607-ce82-466c-a1f0-6337f74958c9"],["徐亞英與 NSO 聲學講座音樂會","https://www.npac-weiwuying.org/programs/5d511960c13e360006c8125c"],["交通部觀光署：建築與位置","https://eng.taiwan.net.tw/m1.aspx?id=A12-00162&sNo=0002121%2C0002121"]]
+},
+{
+ id:"lavilette", region:"歐洲", type:"音樂與劇場", city:"巴黎・法國", title:"拉維萊特公園與音樂城", native:"Parc de la Villette · Cité de la musique", year:"1995（音樂城）", architect:"Christian de Portzamparc（音樂城）", coords:[48.891301,2.394287], map:"Cité de la musique, 221 Avenue Jean Jaurès, Paris, France",
+ image:"https://media.timeout.com/images/100010743/image.jpg",imageSource:"Time Out Paris（音樂城）",imagePage:"https://www.timeout.com/paris/en/music/cite-de-la-musique",
+ desc:"公園中的巴黎音樂城將音樂教育、展覽與演出空間串成一座可漫步的城市。徐亞英參與音樂城聲學設計。請注意：這不是 2015 年開幕、由 Jean Nouvel 設計的巴黎愛樂新館。",
+ observe:"官方影片以不同演出形式呈現同一座音樂廳；留意舞台與觀眾的關係如何變化。",
+ videos:[{id:"tAP8nSBKmgw",label:"巴黎音樂城：音樂廳內部與多種配置",by:"Philharmonie de Paris",kind:"官方場館導覽"},{id:"mjfSJBFBQag",label:"從拉維萊特公園走到音樂城",by:"Fera",kind:"城市步行"}],
+ sources:[["巴黎愛樂：音樂城建築","https://philharmoniedeparis.fr/fr/decouvrir/cite-de-la-musique"],["紀錄片發行方：聲學作品","https://www.activator.com.tw/portfolio-collections/distribute/thelifeofalbertxuinsound"]]
+},
+{
+ id:"luxembourg",region:"歐洲",type:"音樂與劇場",city:"盧森堡市・盧森堡",title:"盧森堡愛樂大廳",native:"Philharmonie Luxembourg",year:"2005",architect:"Christian de Portzamparc",coords:[49.61833,6.14222],map:"Philharmonie Luxembourg, 1 Place de l'Europe, Luxembourg",
+ image:"https://upload.wikimedia.org/wikipedia/commons/9/9a/Philharmonie%2C_Gro%C3%9Fer_Konzertsaal.jpg",imageSource:"Wikimedia Commons",imagePage:"https://commons.wikimedia.org/wiki/File:Philharmonie,_Gro%C3%9Fer_Konzertsaal.jpg",
+ desc:"外觀由白色柱列環抱。大音樂廳延續長方形鞋盒式空間，室內樂廳則採曲線構造；徐亞英與波宗巴克合作，讓建築與聲音彼此協調。",
+ observe:"從舞台望向包廂與座席；再比較大廳和室內樂廳的幾何造型。",
+ videos:[{id:"kDfrektb454",label:"走進大音樂廳：舞台、管風琴、後台、樓座",by:"The Sound Travels（02:25 起進入舞台）",kind:"室內步行導覽"},{id:"brPE1XCoPbQ",label:"Klaus Mäkelä／皇家大會堂管弦樂團：布魯克納第八",by:"Philharmonie Luxembourg",kind:"官方演出片段"}],
+ sources:[["盧森堡愛樂：建築與大音樂廳","https://www.philharmonie.lu/en/architecture"],["衛武營：徐亞英聲學設計背景","https://learning.npac-weiwuying.org/zh-TW/fun-to-learn/55e3badc-84c8-4713-9335-43d85f7c2c98"],["位置與建築資料","https://en.wikipedia.org/wiki/Philharmonie_Luxembourg"]]
+},
+{
+ id:"louvre",region:"歐洲",type:"博物館",city:"巴黎・法國",title:"羅浮宮・金字塔下方音樂廳",native:"Musée du Louvre · Auditorium Michel Laclotte",year:"1989（音樂廳）",architect:"I. M. Pei（貝聿銘）",coords:[48.861000,2.335861],map:"Pyramide du Louvre, Paris, France",
+ image:"https://img1.advisor.travel/fs1600x1200px-Louvre_Pyramid_30.jpg",imageSource:"Advisor.Travel",imagePage:"https://en.advisor.travel/poi/Louvre-Pyramid-128",
+ desc:"貝聿銘的玻璃金字塔之下設有可舉辦講座、電影及音樂會的 Auditorium Michel Laclotte。徐亞英參與羅浮宮相關空間的聲學工作。",
+ observe:"從金字塔外部走入地下，再透過實際鋼琴獨奏記錄，觀察演奏廳與博物館的不同功能。",
+ tour:{label:"羅浮宮官方館內虛擬導覽",url:"https://www.louvre.fr/en/online-tours",kind:"官方線上展覽（非音樂廳）"},
+ videos:[{id:"pMf-jvvtpJA",label:"Neuburger：Franck 前奏曲、聖詠與賦格",by:"medici.tv｜羅浮宮音樂廳 2009 現場",kind:"場館實錄"},{id:"xJxH-QuJeXo",label:"走訪羅浮宮與玻璃金字塔",by:"Visit Paris Region",kind:"博物館導覽"}],
+ sources:[["羅浮宮官方：Michel Laclotte 音樂廳","https://contact.louvre.fr/hc/fr/articles/16286182671133-Pr%C3%A9sentation-de-l-auditorium-Michel-Laclotte"],["紀錄片官方介紹","https://www.activator.com.tw/portfolio-collections/distribute/thelifeofalbertxuinsound"]]
+},
+{
+ id:"georgev",region:"歐洲",type:"城市足跡",city:"巴黎・法國",title:"喬治五世大街",native:"Avenue George-V",year:"",architect:"",coords:[48.86583,2.30167],map:"12 Avenue George V, Paris, France",
+ image:"https://upload.wikimedia.org/wikipedia/commons/5/58/Avenue_George-V%2C_Paris_8e.jpg",imageSource:"Wikimedia Commons",imagePage:"https://commons.wikimedia.org/wiki/File:Avenue_George-V,_Paris_8e.jpg",
+ desc:"巴黎的一處延伸參訪地點。衛武營出版的聲學介紹列出徐亞英曾參與位於這條街的 Crazy Horse Paris 表演場館；以該地址作為街景定位參考。",
+ observe:"沿大街觀察巴黎的城市尺度與街道建築。此站不是一般古典音樂廳。",
+ videos:[{id:"jOs7CVGSEN8",label:"沿巴黎金三角漫步：喬治五世大街",by:"In situ",kind:"街道步行"}],
+ sources:[["衛武營《徐亞英與衛武營聲學解密》（英文）","https://learning.npac-weiwuying.org/files/27f1b45db2528920f276b8144548ebe41867e990.pdf"],["地址及地理資料","https://en.wikipedia.org/wiki/Crazy_Horse_(cabaret)"]]
+},
+{
+ id:"metz",region:"歐洲",type:"音樂與劇場",city:"梅茲・法國",title:"梅茲音樂廳",native:"Arsenal Jean-Marie Rausch",year:"1989（改建）",architect:"Ricardo Bofill",coords:[49.114513,6.170881],map:"Arsenal Jean-Marie Rausch, 3 Avenue Ney, Metz, France",
+ image:"https://www.citemusicale-metz.fr/assets/q90-w2500-h1875/ced9ab1d/20220916_215706.jpg",imageSource:"Cité musicale-Metz",imagePage:"https://www.citemusicale-metz.fr/les-lieux/arsenal-jean-marie-rausch",
+ desc:"前軍事兵工廠經西班牙建築師改造為音樂空間，徐亞英參與聲學設計。原本的歷史外牆與以木質為主的音樂廳形成對比。",
+ observe:"觀察長方形大廳、側邊樓座、天花與樂團的關係，感受舊建築如何轉化成演奏空間。",
+ videos:[{id:"nXAzSEJar3o",label:"梅茲國家管弦樂團：指揮大師班",by:"Cité musicale-Metz",kind:"官方排練紀錄"},{id:"-M6IHyv1NvY",label:"Romain Leleu／洛林國家管弦樂團",by:"Romain Leleu｜France 3 報導",kind:"場館實錄"}],
+ sources:[["Cité musicale-Metz：Arsenal","https://www.citemusicale-metz.fr/les-lieux/arsenal-jean-marie-rausch"],["紀錄片計畫：作品清單","https://wabay.tw/collab/tuningarchitecture"],["位置（地方旅遊資料）","https://www.cirkwi.com/en/point-interet/2106753-arsenal-jean-marie-rausch"]]
+},
+{
+ id:"evian",region:"歐洲",type:"音樂與劇場",city:"艾維揚／Neuvecelle・法國",title:"雷曼湖畔穀倉音樂廳",native:"La Grange au Lac",year:"1993",architect:"Patrick Bouchain／BAOS",coords:[46.3949,6.59317],map:"La Grange au Lac, Avenue des Mélèzes, Neuvecelle, France",
+ image:"https://static.apidae-tourisme.com/filestore/objets-touristiques/images/157/169/35301789.jpg",imageSource:"Évian Tourisme",imagePage:"https://www.evian-tourisme.com/en/sheets/la-grange-au-lac-210988/",
+ desc:"為大提琴家 Rostropovich 所促成的音樂節而生，木造建築像山中穀倉。徐亞英運用天花反射構件，協助塑造這座獨特音樂廳的聲響。",
+ observe:"仔細看舞台旁的樹木、木構造與天花的金屬反射板，再聆聽小提琴和鋼琴。",
+ videos:[{id:"wup0t1bbHI4",label:"Renaud Capuçon：拉威爾《以佛瑞之名的搖籃曲》",by:"medici.tv｜2025 湖畔穀倉現場",kind:"場館實錄"},{id:"9UNvKvmo01c",label:"艾維揚音樂節 2026 介紹",by:"Les Mélèzes",kind:"官方節目介紹"}],
+ sources:[["EPFL：Patrick Bouchain 與徐亞英","https://www.epfl.ch/campus/art-culture/museum-exhibitions/archizoom/page-154378-en-html/grange-au-lac-evian_en/"],["艾維揚觀光局：場館","https://tourism.evian-tourisme.com/fiches/la-grange-au-lac-210988/"],["地理位置","https://www.tofromfrance.com/en/lieu/la-grange-au-lac"]]
+},
+{
+ id:"montpellier",region:"歐洲",type:"音樂與劇場",city:"蒙彼利埃・法國",title:"白遼士歌劇院",native:"Opéra Berlioz · Le Corum",year:"1990（Corum）",architect:"Claude Vasconi",coords:[43.614226,3.882576],map:"Le Corum Opéra Berlioz, Esplanade Charles de Gaulle, Montpellier, France",
+ image:"https://api.cloudly.space/resize/cropratio/640/640/75/aHR0cHM6Ly9jZHQzNC5tZWRpYS50b3VyaW5zb2Z0LmV1L3VwbG9hZC9jb3J1bTItMy5KUEc%3D/image.webp",imageSource:"Montpellier Tourism",imagePage:"https://www.montpellier-france.com/stay/leisure-and-activities/all-leisure-and-activities/corum-opera-berlioz-montpellier-en-3835346/",
+ desc:"這座位於 Corum 複合文化中心的演出廳不同於歷史悠久的 Opéra Comédie。白遼士廳的可動天花用於調整聲學，適合交響樂演出；徐亞英參與中心的聲學設計。",
+ observe:"360° 影片可在 YouTube 中拖曳畫面，從樂團內部觀察舞台、廳頂與觀眾席。",
+ tour:{label:"360° 樂團現場：在演奏中轉動視角",url:"https://www.youtube.com/watch?v=6mX6v74zgO0",kind:"官方 360° 影片"},
+ videos:[{id:"6mX6v74zgO0",label:"普羅高菲夫《羅密歐與茱麗葉》：蒙太古與凱普萊特",by:"Montpellier 官方樂團",kind:"360° 場館實錄"},{url:"https://www.opera-orchestre-montpellier.fr/magazine/revivez-le-concert-traversees-en-replay/",label:"拉威爾／柴可夫斯基第四號交響曲",by:"Montpellier 官方樂團｜2025 現場重播",kind:"完整音樂會"}],
+ sources:[["蒙彼利埃觀光局：白遼士廳與可動天花","https://www.montpellier-france.com/discover/a-thousand-years-of-history/must-sees-in-montpellier/the-opera-comedie/"],["Vasconi 建築事務所","https://www.vasconi.fr/fr/les-projets/projet/equipements-culturels/opera-le-corum"],["紀錄片計畫：作品清單","https://wabay.tw/collab/tuningarchitecture"]]
+},
+{
+ id:"bordeaux",region:"歐洲",type:"音樂與劇場",city:"波爾多・法國",title:"波爾多大劇院",native:"Grand Théâtre de Bordeaux",year:"1780（原建築）",architect:"Victor Louis（原建築）",coords:[44.84250,-0.57361],map:"Grand Théâtre de Bordeaux, Place de la Comédie, Bordeaux, France",
+ image:"https://cdn.loc-hall.fr/wp-content/uploads/2022/09/Grand-Theatre-de-Bordeaux-salle-de-spectacle-1024x640.jpg",imageSource:"Loc'Hall",imagePage:"https://loc-hall.fr/blog/evenement-professionnel-bordeaux/",
+ desc:"新古典主義歷史劇院，創建於十八世紀。徐亞英參與的是後來的整修與聲學工作，而非原建築的設計。",
+ observe:"看馬蹄形觀眾席、包廂與吊燈，並與較新式音樂廳的舞台形態對照。",
+ videos:[{id:"JFpS0JxWsp8",label:"大劇院內外：舞台、天花、沙龍與建築",by:"Station Ausone",kind:"室內建築導覽"},{id:"QIB3e7UqWQs",label:"拉摩歌劇《達爾達努斯》",by:"medici.tv｜2015 波爾多大劇院現場",kind:"歌劇實錄"}],
+ sources:[["波爾多國家歌劇院：劇院空間","https://www.opera-bordeaux.com/en/performance-spaces-49872"],["紀錄片計畫：1992 波爾多大劇院","https://wabay.tw/collab/tuningarchitecture"],["地理位置與歷史","https://en.wikipedia.org/wiki/Grand_Th%C3%A9%C3%A2tre_de_Bordeaux"]]
+},
+{
+ id:"villefavard",region:"歐洲",type:"音樂與劇場",city:"維勒法瓦爾・法國",title:"維勒法瓦爾石頭農莊",native:"La Ferme de Villefavard",year:"2002（轉型）",architect:"Gilles Ebersolt（改建）",coords:[46.167121,1.208379],map:"La Ferme de Villefavard, 2 Impasse de la Cure et de l'Église, Villefavard, France",
+ image:"https://api.cloudly.space/resize/cropratio/640/640/75/aHR0cHM6Ly9jZHQ0MC5tZWRpYS50b3VyaW5zb2Z0LmV1L3VwbG9hZC8yMTAwMDM5MjMtNC5qcGc%3D/image.webp",imageSource:"Visit Limousin",imagePage:"https://www.visitlimousin.com/sejourner/activites/toutes-les-activites/ferme-de-villefavard-villefavard-fr-4129265/",
+ desc:"法國鄉間農場轉化為藝術駐村、演奏與錄音基地。昔日穀倉由 Gilles Ebersolt 整修，其約 300 席的音樂廳由徐亞英負責聲學。",
+ observe:"與艾維揚穀倉比較：農莊石造外觀、木屋架及較小型的室內樂空間。",
+ videos:[{id:"eDuBjSvZRhk",label:"走進農場音樂廳：駐村、排練、錄音",by:"Champs Libres",kind:"場館紀錄"},{id:"8BkELWf218c",label:"佛瑞《夢後》：Mikrokosmos 合唱團",by:"Choeur Mikrokosmos｜2014 農場錄音",kind:"場館實錄"}],
+ sources:[["農場官方：建築照片","https://www.fermedevillefavard.com/photos/"],["農場技術資料：徐亞英聲學及 Gilles Ebersolt","https://www.apmac.asso.fr/wp-content/uploads/2018/10/Villefavard-La-Ferme.pdf"],["位置（地方旅遊資料）","https://www.cirkwi.com/fr/point-interet/2518776-ferme-de-villefavard"]]
+},
+{
+ id:"miho",region:"亞洲",type:"博物館",city:"滋賀縣甲賀市・日本",title:"MIHO 美秀美術館",native:"MIHO MUSEUM",year:"1997（開館）",architect:"I. M. Pei（貝聿銘）",coords:[34.914611,136.022889],map:"MIHO MUSEUM, Shigaraki, Koka, Shiga, Japan",
+ image:"https://tabicoffret.com/assets_c/2022/04/Hv_JPN220311-thumb-700x525-244767.jpg",imageSource:"たびこふれ",imagePage:"https://tabicoffret.com/article/80193/",
+ desc:"美術館的入口穿越山中隧道與橋梁，形成如桃花源般的空間經驗。衛武營出版資料將美秀美術館列為徐亞英參與聲學的建築之一；它並非專用音樂廳。",
+ observe:"由隧道走向光線明亮的館舍，觀察空間、材質、光與環境聲音的關係。",
+ videos:[{id:"0eaJCv03Ea8",label:"中文實地導覽：從隧道、橋走入美術館",by:"阿昏阿頑的後青春事件簿",kind:"館內外漫遊"}],
+ sources:[["MIHO 官方：中文樓層導覽","https://www.miho.jp/zh-TW/floormap/1f/"],["衛武營：徐亞英聲學專題（英文）","https://learning.npac-weiwuying.org/files/27f1b45db2528920f276b8144548ebe41867e990.pdf"],["位置及建築資料","https://en.wikipedia.org/wiki/Miho_Museum"]]
+},
+{
+ id:"suzhou",region:"亞洲",type:"音樂與劇場",city:"蘇州・中國",title:"蘇州：蘇州灣大劇院",native:"Suzhou Bay Grand Theatre",year:"2020",architect:"Christian de Portzamparc",coords:[31.13577,120.58205],map:"苏州湾大剧院, 吴江区东太湖大道12000号, 苏州, 中国",noPano:true,
+ image:"https://oss.gooood.cn/uploads/2020/12/043-suzhou-bay-grand-theater-china-by-christian-de-portzamparc.jpg",imageSource:"gooood 谷德設計網",imagePage:"https://www.gooood.cn/suzhou-bay-grand-theater-china-by-christian-de-portzamparc.htm",
+ desc:"蘇州是徐亞英的祖籍地。這裡選擇蘇州灣大劇院作為延伸參訪：波宗巴克設計建築，Xu Acoustique 負責聲學。",
+ observe:"觀察外部金屬飄帶與太湖景色；再從建築圖集觀看劇院內部的層疊曲面。",
+ videos:[{id:"9R73TfaOCxo",label:"蘇州灣文化中心與太湖景色",by:"CGTN",kind:"場館外部巡禮"}],
+ tour:{label:"劇院內部建築照片與設計說明",url:"https://www.archdaily.com/953291/suzhou-bay-grand-theater-christian-de-portzamparc",kind:"建築圖集（非 360°）"},
+ sources:[["ArchDaily：建築暨聲學顧問","https://www.archdaily.com/953291/suzhou-bay-grand-theater-christian-de-portzamparc"],["典藏：徐亞英親訪蘇州灣大劇院","https://artouch.com/art-news/content-127526.html"],["位置","https://mapcarta.com/N12539504152"]]
+}
+];
