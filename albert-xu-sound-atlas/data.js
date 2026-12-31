@@ -97,6 +97,7 @@ const venues = [
  observe:"觀察外部金屬飄帶與太湖景色；再從建築圖集觀看劇院內部的層疊曲面。",
  videos:[{id:"dL9bMokbd9s",label:"2025 舞劇《平潭印象》完整謝幕",by:"Dianna｜觀眾現場紀錄",kind:"劇院內演出紀錄"},{id:"OzssWtNwgv0",label:"蘇州灣文化中心與大劇院：4K 空拍及步行參訪",by:"Chinese Traveler 中國旅行者",kind:"建築外觀與廣場巡禮"}],
  tour:{label:"劇院內部建築照片與設計說明",url:"https://www.archdaily.com/953291/suzhou-bay-grand-theater-christian-de-portzamparc",kind:"建築圖集（非 360°）"},
+ extraTours:[{label:"SFAP：歌劇廳及戲劇廳內部攝影",url:"https://www.sfap.com.cn/7356.html"},{label:"建築學院：徐亞英的聲學設計",url:"https://www.archcollege.com/48644.html"}],
  sources:[["ArchDaily：建築暨聲學顧問","https://www.archdaily.com/953291/suzhou-bay-grand-theater-christian-de-portzamparc"],["典藏：徐亞英親訪蘇州灣大劇院","https://artouch.com/art-news/content-127526.html"],["位置","https://mapcarta.com/N12539504152"]]
 }
 ];
