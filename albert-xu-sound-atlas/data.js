@@ -46,7 +46,7 @@ const venues = [
  image:"https://www.citemusicale-metz.fr/assets/q90-w2500-h1875/ced9ab1d/20220916_215706.jpg",imageSource:"Cité musicale-Metz",imagePage:"https://www.citemusicale-metz.fr/les-lieux/arsenal-jean-marie-rausch",
  desc:"前軍事兵工廠經西班牙建築師改造為音樂空間，徐亞英參與聲學設計。原本的歷史外牆與以木質為主的音樂廳形成對比。",
  observe:"觀察長方形大廳、側邊樓座、天花與樂團的關係，感受舊建築如何轉化成演奏空間。",
- videos:[{id:"jMm4dgjrG8M",label:"青年交響樂團與合唱團：《La Friche》",by:"Conservatoire Euro-Métropole Metz｜2023.06.04",kind:"場館演出實錄"},{id:"nXAzSEJar3o",label:"梅茲國家管弦樂團：指揮大師班",by:"Cité musicale-Metz",kind:"官方排練紀錄"},{id:"-M6IHyv1NvY",label:"Romain Leleu／洛林國家管弦樂團",by:"Romain Leleu｜France 3 報導",kind:"場館實錄"}],
+ videos:[{id:"-N9uWSgCz90",label:"莫札特單簧管協奏曲、貝多芬第六號交響曲《田園》",by:"梅茲國家管弦樂團｜Nil Venditti、Pierre Génisson｜2020 官方演出錄影",kind:"古典音樂會"},{id:"iJvzQkzp_OM",label:"莫札特第33號交響曲、拉威爾《鵝媽媽》組曲",by:"梅茲國家管弦樂團｜David Reiland｜2020.07.09 主廳現場",kind:"古典音樂會"},{id:"jMm4dgjrG8M",label:"青年交響樂團與合唱團：《La Friche》",by:"Conservatoire Euro-Métropole Metz｜2023.06.04",kind:"場館演出實錄"},{id:"nXAzSEJar3o",label:"梅茲國家管弦樂團：指揮大師班",by:"Cité musicale-Metz",kind:"官方排練紀錄"},{id:"-M6IHyv1NvY",label:"Romain Leleu／洛林國家管弦樂團",by:"Romain Leleu｜France 3 報導",kind:"場館實錄"}],
  sources:[["Cité musicale-Metz：Arsenal","https://www.citemusicale-metz.fr/les-lieux/arsenal-jean-marie-rausch"],["紀錄片計畫：作品清單","https://wabay.tw/collab/tuningarchitecture"],["位置（地方旅遊資料）","https://www.cirkwi.com/en/point-interet/2106753-arsenal-jean-marie-rausch"]]
 },
 {
