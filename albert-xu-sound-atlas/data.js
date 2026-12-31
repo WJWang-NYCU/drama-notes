@@ -46,8 +46,8 @@ const venues = [
  image:"https://www.citemusicale-metz.fr/assets/q90-w2500-h1875/ced9ab1d/20220916_215706.jpg",imageSource:"Cité musicale-Metz",imagePage:"https://www.citemusicale-metz.fr/les-lieux/arsenal-jean-marie-rausch",
  desc:"前軍事兵工廠經西班牙建築師改造為音樂空間，徐亞英參與聲學設計。原本的歷史外牆與以木質為主的音樂廳形成對比。",
  observe:"觀察長方形大廳、側邊樓座、天花與樂團的關係，感受舊建築如何轉化成演奏空間。",
- videos:[{id:"nXAzSEJar3o",label:"梅茲國家管弦樂團：指揮大師班",by:"Cité musicale-Metz",kind:"官方排練紀錄"},{id:"-M6IHyv1NvY",label:"Romain Leleu／洛林國家管弦樂團",by:"Romain Leleu｜France 3 報導",kind:"場館實錄"}],
- sources:[["Cité musicale-Metz：Arsenal","https://www.citemusicale-metz.fr/les-lieux/arsenal-jean-marie-rausch"],["紀錄片計畫：作品清單","https://wabay.tw/collab/tuningarchitecture"],["位置（地方旅遊資料）","https://www.cirkwi.com/en/point-interet/2106753-arsenal-jean-marie-rausch"]]
+ videos:[{id:"9reM6ZwenA4",url:"https://www.youtube.com/live/9reM6ZwenA4",label:"梅茲音樂廳主廳：交響樂團與 Rap & Classic",by:"梅茲音樂院｜2026.12.20 官方直播連結（上半場為交響樂團）",kind:"主廳音樂會"},{id:"jMm4dgjrG8M",label:"青年交響樂團與合唱團：《La Friche》",by:"Conservatoire Euro-Métropole Metz｜2023.06.04",kind:"場館演出實錄"},{id:"nXAzSEJar3o",label:"梅茲國家管弦樂團：指揮大師班",by:"Cité musicale-Metz",kind:"官方排練紀錄"},{id:"-M6IHyv1NvY",label:"Romain Leleu／洛林國家管弦樂團",by:"Romain Leleu｜France 3 報導",kind:"場館實錄"}],
+ sources:[["Cité musicale-Metz：Arsenal","https://www.citemusicale-metz.fr/les-lieux/arsenal-jean-marie-rausch"],["主廳演出：Rap & Classic 官方場館節目","https://www.citemusicale-metz.fr/fr/programmation/saison-26-27/arsenal/rap-classic-1"],["梅茲音樂院：演出及直播連結","https://conservatoire.eurometropolemetz.eu/titre-par-defaut"],["紀錄片計畫：作品清單","https://wabay.tw/collab/tuningarchitecture"],["位置（地方旅遊資料）","https://www.cirkwi.com/en/point-interet/2106753-arsenal-jean-marie-rausch"]]
 },
 {
  id:"evian",region:"歐洲",type:"音樂與劇場",city:"艾維揚／Neuvecelle・法國",title:"雷曼湖畔穀倉音樂廳",native:"La Grange au Lac",year:"1993",architect:"Patrick Bouchain／BAOS",coords:[46.3949,6.59317],map:"La Grange au Lac, Avenue des Mélèzes, Neuvecelle, France",
