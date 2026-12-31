@@ -5,7 +5,7 @@ const venues = [
  desc:"建築以榕樹意象連結四座表演廳。徐亞英參與整體聲學設計；在音樂廳中，觀眾席環繞舞台，管風琴與木質空間成為鮮明的視覺焦點。",
  observe:"從舞台、樓座與側席切換視角；觀察管風琴、反射面以及環繞式觀眾席的配置。",
  tour:{label:"進入四廳院 360° 實景",url:"https://360viewtour.npac-weiwuying.org/",kind:"官方 360°"},
- videos:[{id:"Rm2LIvXisOc",label:"Wayne Marshall：衛武營管風琴實奏",by:"演奏者官方頻道",kind:"場館實錄"},{id:"7iGnPuDVFdM",label:"Iveta Apkalna：管風琴錄音紀錄",by:"Berlin Classics",kind:"演奏與空間"}],
+ videos:[{"id":"-enHBPNlBMg","label":"貝多芬第三號交響曲《英雄》、F 大調羅曼史","by":"衛武營 × 春藝線上音樂廳｜高雄市交響樂團｜2020 現場原音版","kind":"正式音樂會"},{id:"Rm2LIvXisOc",label:"Wayne Marshall：衛武營管風琴實奏",by:"演奏者官方頻道",kind:"場館實錄"},{id:"7iGnPuDVFdM",label:"Iveta Apkalna：管風琴錄音紀錄",by:"Berlin Classics",kind:"演奏與空間"}],
  sources:[["衛武營：360° 導覽說明","https://learning.npac-weiwuying.org/zh-TW/fun-to-learn/982d9607-ce82-466c-a1f0-6337f74958c9"],["徐亞英與 NSO 聲學講座音樂會","https://www.npac-weiwuying.org/programs/5d511960c13e360006c8125c"],["交通部觀光署：建築與位置","https://eng.taiwan.net.tw/m1.aspx?id=A12-00162&sNo=0002121%2C0002121"]]
 },
 {
@@ -13,7 +13,7 @@ const venues = [
  image:"https://media.timeout.com/images/100010743/image.jpg",imageSource:"Time Out Paris（音樂城）",imagePage:"https://www.timeout.com/paris/en/music/cite-de-la-musique",
  desc:"公園中的巴黎音樂城將音樂教育、展覽與演出空間串成一座可漫步的城市。徐亞英參與音樂城聲學設計。請注意：這不是 2015 年開幕、由 Jean Nouvel 設計的巴黎愛樂新館。",
  observe:"官方影片以不同演出形式呈現同一座音樂廳；留意舞台與觀眾的關係如何變化。",
- videos:[{id:"tAP8nSBKmgw",label:"巴黎音樂城：音樂廳內部與多種配置",by:"Philharmonie de Paris",kind:"官方場館導覽"},{id:"mjfSJBFBQag",label:"從拉維萊特公園走到音樂城",by:"Fera",kind:"城市步行"}],
+ videos:[{"id":"9zVQk0YviAA","label":"郎朗：舒曼《夢幻曲》","by":"medici.tv｜2001 巴黎音樂城現場","kind":"正式音樂會選段"},{"id":"jGSZPRk6aXA","label":"郎朗：德布西《亞麻色頭髮的少女》","by":"medici.tv｜2001 巴黎音樂城現場","kind":"正式音樂會選段"},{id:"tAP8nSBKmgw",label:"巴黎音樂城：音樂廳內部與多種配置",by:"Philharmonie de Paris",kind:"官方場館導覽"},{id:"mjfSJBFBQag",label:"從拉維萊特公園走到音樂城",by:"Fera",kind:"城市步行"}],
  sources:[["巴黎愛樂：音樂城建築","https://philharmoniedeparis.fr/fr/decouvrir/cite-de-la-musique"],["紀錄片發行方：聲學作品","https://www.activator.com.tw/portfolio-collections/distribute/thelifeofalbertxuinsound"]]
 },
 {
@@ -21,7 +21,7 @@ const venues = [
  image:"https://upload.wikimedia.org/wikipedia/commons/9/9a/Philharmonie%2C_Gro%C3%9Fer_Konzertsaal.jpg",imageSource:"Wikimedia Commons",imagePage:"https://commons.wikimedia.org/wiki/File:Philharmonie,_Gro%C3%9Fer_Konzertsaal.jpg",
  desc:"外觀由白色柱列環抱。大音樂廳延續長方形鞋盒式空間，室內樂廳則採曲線構造；徐亞英與波宗巴克合作，讓建築與聲音彼此協調。",
  observe:"從舞台望向包廂與座席；再比較大廳和室內樂廳的幾何造型。",
- videos:[{id:"kDfrektb454",label:"走進大音樂廳：舞台、管風琴、後台、樓座",by:"The Sound Travels（02:25 起進入舞台）",kind:"室內步行導覽"},{id:"brPE1XCoPbQ",label:"Klaus Mäkelä／皇家大會堂管弦樂團：布魯克納第八",by:"Philharmonie Luxembourg",kind:"官方演出片段"}],
+ videos:[{"url":"https://www.szenik.eu/gershwin-bernstein-turner-barber-american-dream-philharmonie-luxembourg-et-stefano-bollani-21592?noamp=mobile","label":"蓋希文《藍色狂想曲》與美國音樂之夜","by":"Szenik｜Gustavo Gimeno、Stefano Bollani｜2018 盧森堡愛樂大廳","kind":"正式音樂會（製作方影片頁）"},{id:"kDfrektb454",label:"走進大音樂廳：舞台、管風琴、後台、樓座",by:"The Sound Travels（02:25 起進入舞台）",kind:"室內步行導覽"},{id:"brPE1XCoPbQ",label:"Klaus Mäkelä／皇家大會堂管弦樂團：布魯克納第八",by:"Philharmonie Luxembourg",kind:"官方演出片段"}],
  sources:[["盧森堡愛樂：建築與大音樂廳","https://www.philharmonie.lu/en/architecture"],["衛武營：徐亞英聲學設計背景","https://learning.npac-weiwuying.org/zh-TW/fun-to-learn/55e3badc-84c8-4713-9335-43d85f7c2c98"],["位置與建築資料","https://en.wikipedia.org/wiki/Philharmonie_Luxembourg"]]
 },
 {
@@ -30,7 +30,7 @@ const venues = [
  desc:"貝聿銘的玻璃金字塔之下設有可舉辦講座、電影及音樂會的 Auditorium Michel Laclotte。徐亞英參與羅浮宮相關空間的聲學工作。",
  observe:"從金字塔外部走入地下，再透過實際鋼琴獨奏記錄，觀察演奏廳與博物館的不同功能。",
  tour:{label:"羅浮宮官方館內虛擬導覽",url:"https://www.louvre.fr/en/online-tours",kind:"官方線上展覽（非音樂廳）"},
- videos:[{id:"pMf-jvvtpJA",label:"Neuburger：Franck 前奏曲、聖詠與賦格",by:"medici.tv｜羅浮宮音樂廳 2009 現場",kind:"場館實錄"},{id:"xJxH-QuJeXo",label:"走訪羅浮宮與玻璃金字塔",by:"Visit Paris Region",kind:"博物館導覽"}],
+ videos:[{"id":"IPViErNYrgE","label":"德弗札克第三號鋼琴三重奏：第二樂章","by":"medici.tv｜Lars Vogt、Christian 與 Tanja Tetzlaff｜2011 羅浮宮現場","kind":"正式音樂會選段"},{id:"pMf-jvvtpJA",label:"Neuburger：Franck 前奏曲、聖詠與賦格",by:"medici.tv｜羅浮宮音樂廳 2009 現場",kind:"場館實錄"},{id:"xJxH-QuJeXo",label:"走訪羅浮宮與玻璃金字塔",by:"Visit Paris Region",kind:"博物館導覽"}],
  sources:[["羅浮宮官方：Michel Laclotte 音樂廳","https://contact.louvre.fr/hc/fr/articles/16286182671133-Pr%C3%A9sentation-de-l-auditorium-Michel-Laclotte"],["紀錄片官方介紹","https://www.activator.com.tw/portfolio-collections/distribute/thelifeofalbertxuinsound"]]
 },
 {
@@ -54,7 +54,7 @@ const venues = [
  image:"https://static.apidae-tourisme.com/filestore/objets-touristiques/images/157/169/35301789.jpg",imageSource:"Évian Tourisme",imagePage:"https://www.evian-tourisme.com/en/sheets/la-grange-au-lac-210988/",
  desc:"為大提琴家 Rostropovich 所促成的音樂節而生，木造建築像山中穀倉。徐亞英運用天花反射構件，協助塑造這座獨特音樂廳的聲響。",
  observe:"仔細看舞台旁的樹木、木構造與天花的金屬反射板，再聆聽小提琴和鋼琴。",
- videos:[{id:"wup0t1bbHI4",label:"Renaud Capuçon：拉威爾《以佛瑞之名的搖籃曲》",by:"medici.tv｜2025 湖畔穀倉現場",kind:"場館實錄"},{id:"9UNvKvmo01c",label:"艾維揚音樂節 2026 介紹",by:"Les Mélèzes",kind:"官方節目介紹"}],
+ videos:[{"id":"Y3aCktcAerU","label":"舒伯特 C 大調弦樂五重奏：慢板","by":"medici.tv｜Gautier Capuçon、Modigliani Quartet｜2020 穀倉音樂廳現場","kind":"正式音樂會選段"},{"id":"NLHI8qwu4JQ","label":"拉威爾小提琴與大提琴奏鳴曲：第一樂章","by":"medici.tv｜Pierre Fouchenneret、Julia Hagen｜2025 穀倉音樂廳","kind":"正式室內樂錄影"},{id:"wup0t1bbHI4",label:"Renaud Capuçon：拉威爾《以佛瑞之名的搖籃曲》",by:"medici.tv｜2025 湖畔穀倉現場",kind:"場館實錄"},{id:"9UNvKvmo01c",label:"艾維揚音樂節 2026 介紹",by:"Les Mélèzes",kind:"官方節目介紹"}],
  sources:[["EPFL：Patrick Bouchain 與徐亞英","https://www.epfl.ch/campus/art-culture/museum-exhibitions/archizoom/page-154378-en-html/grange-au-lac-evian_en/"],["艾維揚觀光局：場館","https://tourism.evian-tourisme.com/fiches/la-grange-au-lac-210988/"],["地理位置","https://www.tofromfrance.com/en/lieu/la-grange-au-lac"]]
 },
 {
@@ -63,7 +63,7 @@ const venues = [
  desc:"這座位於 Corum 複合文化中心的演出廳不同於歷史悠久的 Opéra Comédie。白遼士廳的可動天花用於調整聲學，適合交響樂演出；徐亞英參與中心的聲學設計。",
  observe:"360° 影片可在 YouTube 中拖曳畫面，從樂團內部觀察舞台、廳頂與觀眾席。",
  tour:{label:"360° 樂團現場：在演奏中轉動視角",url:"https://www.youtube.com/watch?v=6mX6v74zgO0",kind:"官方 360° 影片"},
- videos:[{id:"6mX6v74zgO0",label:"普羅高菲夫《羅密歐與茱麗葉》：蒙太古與凱普萊特",by:"Montpellier 官方樂團",kind:"360° 場館實錄"},{url:"https://www.opera-orchestre-montpellier.fr/magazine/revivez-le-concert-traversees-en-replay/",label:"拉威爾／柴可夫斯基第四號交響曲",by:"Montpellier 官方樂團｜2025 現場重播",kind:"完整音樂會"}],
+ videos:[{"id":"5rqtpb-GZ9c","label":"海汀克指揮：貝多芬第三號交響曲《英雄》","by":"wocomoMUSIC｜Bernard Haitink、法國國家管弦樂團｜2013 白遼士歌劇院","kind":"正式音樂會"},{"id":"CjnbUmbHO9o","label":"海汀克指揮：巴爾托克《管弦樂協奏曲》","by":"wocomoMUSIC｜Bernard Haitink、法國國家管弦樂團｜2013 白遼士歌劇院","kind":"正式音樂會"},{id:"6mX6v74zgO0",label:"普羅高菲夫《羅密歐與茱麗葉》：蒙太古與凱普萊特",by:"Montpellier 官方樂團",kind:"360° 場館實錄"},{url:"https://www.opera-orchestre-montpellier.fr/magazine/revivez-le-concert-traversees-en-replay/",label:"拉威爾／柴可夫斯基第四號交響曲",by:"Montpellier 官方樂團｜2025 現場重播",kind:"完整音樂會"}],
  sources:[["蒙彼利埃觀光局：白遼士廳與可動天花","https://www.montpellier-france.com/discover/a-thousand-years-of-history/must-sees-in-montpellier/the-opera-comedie/"],["Vasconi 建築事務所","https://www.vasconi.fr/fr/les-projets/projet/equipements-culturels/opera-le-corum"],["紀錄片計畫：作品清單","https://wabay.tw/collab/tuningarchitecture"]]
 },
 {
@@ -71,7 +71,7 @@ const venues = [
  image:"https://cdn.loc-hall.fr/wp-content/uploads/2022/09/Grand-Theatre-de-Bordeaux-salle-de-spectacle-1024x640.jpg",imageSource:"Loc'Hall",imagePage:"https://loc-hall.fr/blog/evenement-professionnel-bordeaux/",
  desc:"新古典主義歷史劇院，創建於十八世紀。徐亞英參與的是後來的整修與聲學工作，而非原建築的設計。",
  observe:"看馬蹄形觀眾席、包廂與吊燈，並與較新式音樂廳的舞台形態對照。",
- videos:[{id:"JFpS0JxWsp8",label:"大劇院內外：舞台、天花、沙龍與建築",by:"Station Ausone",kind:"室內建築導覽"},{id:"QIB3e7UqWQs",label:"拉摩歌劇《達爾達努斯》",by:"medici.tv｜2015 波爾多大劇院現場",kind:"歌劇實錄"}],
+ videos:[{"id":"iDBuh_6Szbk","label":"柴可夫斯基歌劇《約蘭塔》","by":"Mezzo｜波爾多大劇院","kind":"正式歌劇演出選段"},{"url":"https://www.arte.tv/fr/videos/133186-000-A/jose-carlos-martinez-don-quichotte/","label":"芭蕾舞劇《唐吉訶德》全劇","by":"ARTE Concert｜2026 波爾多大劇院｜約106分鐘（依地區開放）","kind":"正式芭蕾舞劇"},{id:"JFpS0JxWsp8",label:"大劇院內外：舞台、天花、沙龍與建築",by:"Station Ausone",kind:"室內建築導覽"},{id:"QIB3e7UqWQs",label:"拉摩歌劇《達爾達努斯》",by:"medici.tv｜2015 波爾多大劇院現場",kind:"歌劇實錄"}],
  sources:[["波爾多國家歌劇院：劇院空間","https://www.opera-bordeaux.com/en/performance-spaces-49872"],["紀錄片計畫：1992 波爾多大劇院","https://wabay.tw/collab/tuningarchitecture"],["地理位置與歷史","https://en.wikipedia.org/wiki/Grand_Th%C3%A9%C3%A2tre_de_Bordeaux"]]
 },
 {
@@ -79,7 +79,7 @@ const venues = [
  image:"https://api.cloudly.space/resize/cropratio/640/640/75/aHR0cHM6Ly9jZHQ0MC5tZWRpYS50b3VyaW5zb2Z0LmV1L3VwbG9hZC8yMTAwMDM5MjMtNC5qcGc%3D/image.webp",imageSource:"Visit Limousin",imagePage:"https://www.visitlimousin.com/sejourner/activites/toutes-les-activites/ferme-de-villefavard-villefavard-fr-4129265/",
  desc:"法國鄉間農場轉化為藝術駐村、演奏與錄音基地。昔日穀倉由 Gilles Ebersolt 整修，其約 300 席的音樂廳由徐亞英負責聲學。",
  observe:"與艾維揚穀倉比較：農莊石造外觀、木屋架及較小型的室內樂空間。",
- videos:[{id:"eDuBjSvZRhk",label:"走進農場音樂廳：駐村、排練、錄音",by:"Champs Libres",kind:"場館紀錄"},{id:"8BkELWf218c",label:"佛瑞《夢後》：Mikrokosmos 合唱團",by:"Choeur Mikrokosmos｜2014 農場錄音",kind:"場館實錄"}],
+ videos:[{"id":"mQ0ISqki1g8","label":"巴爾托克《羅馬尼亞民間舞曲》","by":"Adami｜Luis González Garrido、Josquin Otal｜2025 石頭農莊錄影","kind":"專業場館錄影"},{id:"eDuBjSvZRhk",label:"走進農場音樂廳：駐村、排練、錄音",by:"Champs Libres",kind:"場館紀錄"},{id:"8BkELWf218c",label:"佛瑞《夢後》：Mikrokosmos 合唱團",by:"Choeur Mikrokosmos｜2014 農場錄音",kind:"場館實錄"}],
  sources:[["農場官方：建築照片","https://www.fermedevillefavard.com/photos/"],["農場技術資料：徐亞英聲學及 Gilles Ebersolt","https://www.apmac.asso.fr/wp-content/uploads/2018/10/Villefavard-La-Ferme.pdf"],["位置（地方旅遊資料）","https://www.cirkwi.com/fr/point-interet/2518776-ferme-de-villefavard"]]
 },
 {
@@ -95,7 +95,7 @@ const venues = [
  image:"https://oss.gooood.cn/uploads/2020/12/043-suzhou-bay-grand-theater-china-by-christian-de-portzamparc.jpg",imageSource:"gooood 谷德設計網",imagePage:"https://www.gooood.cn/suzhou-bay-grand-theater-china-by-christian-de-portzamparc.htm",
  desc:"蘇州是徐亞英的祖籍地。這裡選擇蘇州灣大劇院作為延伸參訪：波宗巴克設計建築，Xu Acoustique 負責聲學。",
  observe:"觀察外部金屬飄帶與太湖景色；再從建築圖集觀看劇院內部的層疊曲面。",
- videos:[{id:"dL9bMokbd9s",label:"2025 舞劇《平潭印象》完整謝幕",by:"Dianna｜觀眾現場紀錄",kind:"劇院內演出紀錄"},{id:"OzssWtNwgv0",label:"蘇州灣文化中心與大劇院：4K 空拍及步行參訪",by:"Chinese Traveler 中國旅行者",kind:"建築外觀與廣場巡禮"}],
+ videos:[{"id":"R7crqCg8koA","label":"自得琴社《葡萄仙子》","by":"自得琴社｜2023 蘇州灣大劇院演出（含預錄管弦樂伴奏）","kind":"正式舞台演出選段"},{id:"dL9bMokbd9s",label:"2025 舞劇《平潭印象》完整謝幕",by:"Dianna｜觀眾現場紀錄",kind:"劇院內演出紀錄"},{id:"OzssWtNwgv0",label:"蘇州灣文化中心與大劇院：4K 空拍及步行參訪",by:"Chinese Traveler 中國旅行者",kind:"建築外觀與廣場巡禮"}],
  tour:{label:"劇院內部建築照片與設計說明",url:"https://www.archdaily.com/953291/suzhou-bay-grand-theater-christian-de-portzamparc",kind:"建築圖集（非 360°）"},
  extraTours:[{label:"SFAP：歌劇廳及戲劇廳內部攝影",url:"https://www.sfap.com.cn/7356.html"},{label:"建築學院：徐亞英的聲學設計",url:"https://www.archcollege.com/48644.html"}],
  sources:[["ArchDaily：建築暨聲學顧問","https://www.archdaily.com/953291/suzhou-bay-grand-theater-christian-de-portzamparc"],["典藏：徐亞英親訪蘇州灣大劇院","https://artouch.com/art-news/content-127526.html"],["位置","https://mapcarta.com/N12539504152"]]
