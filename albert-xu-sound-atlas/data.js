@@ -95,7 +95,7 @@ const venues = [
  image:"https://oss.gooood.cn/uploads/2020/12/043-suzhou-bay-grand-theater-china-by-christian-de-portzamparc.jpg",imageSource:"gooood 谷德設計網",imagePage:"https://www.gooood.cn/suzhou-bay-grand-theater-china-by-christian-de-portzamparc.htm",
  desc:"蘇州是徐亞英的祖籍地。這裡選擇蘇州灣大劇院作為延伸參訪：波宗巴克設計建築，Xu Acoustique 負責聲學。",
  observe:"觀察外部金屬飄帶與太湖景色；再從建築圖集觀看劇院內部的層疊曲面。",
- videos:[{url:"https://www.bilibili.com/video/BV1fv41147pX/",label:"蘇州灣大劇院：建築師包贊巴克親自解說",by:"有方空間｜Christian de Portzamparc",kind:"建築設計講座"}],
+ videos:[{id:"OzssWtNwgv0",label:"蘇州灣文化中心與大劇院：4K 空拍及步行參訪",by:"Chinese Traveler 中國旅行者",kind:"建築外觀與廣場巡禮"}],
  tour:{label:"劇院內部建築照片與設計說明",url:"https://www.archdaily.com/953291/suzhou-bay-grand-theater-christian-de-portzamparc",kind:"建築圖集（非 360°）"},
  sources:[["ArchDaily：建築暨聲學顧問","https://www.archdaily.com/953291/suzhou-bay-grand-theater-christian-de-portzamparc"],["典藏：徐亞英親訪蘇州灣大劇院","https://artouch.com/art-news/content-127526.html"],["位置","https://mapcarta.com/N12539504152"]]
 }
