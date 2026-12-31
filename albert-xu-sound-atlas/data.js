@@ -5,7 +5,7 @@ const venues = [
  desc:"建築以榕樹意象連結四座表演廳。徐亞英參與整體聲學設計；在音樂廳中，觀眾席環繞舞台，管風琴與木質空間成為鮮明的視覺焦點。",
  observe:"從舞台、樓座與側席切換視角；觀察管風琴、反射面以及環繞式觀眾席的配置。",
  tour:{label:"進入四廳院 360° 實景",url:"https://360viewtour.npac-weiwuying.org/",kind:"官方 360°"},
- videos:[{"id":"-enHBPNlBMg","label":"貝多芬第三號交響曲《英雄》、F 大調羅曼史","by":"衛武營 × 春藝線上音樂廳｜高雄市交響樂團｜2020 現場原音版","kind":"正式音樂會"},{id:"Rm2LIvXisOc",label:"Wayne Marshall：衛武營管風琴實奏",by:"演奏者官方頻道",kind:"場館實錄"},{id:"7iGnPuDVFdM",label:"Iveta Apkalna：管風琴錄音紀錄",by:"Berlin Classics",kind:"演奏與空間"}],
+ videos:[{"id":"-enHBPNlBMg","label":"貝多芬第三號交響曲《英雄》、F 大調羅曼史","by":"衛武營 × 春藝線上音樂廳｜高雄市交響樂團｜2020 現場原音版","kind":"正式音樂會"},{id:"Rm2LIvXisOc",label:"Wayne Marshall：衛武營管風琴實奏",by:"演奏者官方頻道",kind:"場館實錄"},{id:"7iGnPuDVFdM",label:"Iveta Apkalna：管風琴錄音紀錄",by:"Berlin Classics",kind:"演奏與空間"},{"id":"UccXYDXuxcE","label":"徐亞英 × NSO（一）：葡萄園式音樂廳","by":"國家交響樂團｜愛樂實驗室","kind":"中文聲學解說"},{"id":"Z36Dl8cHsvI","label":"徐亞英 × NSO（二）：音樂從哪裡來","by":"國家交響樂團｜愛樂實驗室","kind":"中文聲學解說"},{"id":"HadkS_lE8w4","label":"徐亞英 × NSO（三）：空間感的魔力","by":"國家交響樂團｜愛樂實驗室","kind":"中文聲學解說"},{"id":"jCozMBTHeyI","label":"江老師帶你解密衛武營音樂廳","by":"衛武營藝術學習網｜座席、管風琴、空調與背景噪音","kind":"中文場館導覽"},{"id":"k5NeAACtliw","label":"衛武營葡萄園式音樂廳選位指南","by":"MUZIK 閱聽古典樂｜2018","kind":"中文場館導覽"},{"id":"sn5_u8uLaT8","label":"開箱聲音場館：衛武營","by":"中央廣播電臺｜簡文彬、朱郁柔","kind":"中文場館訪談"}],
  sources:[["衛武營：360° 導覽說明","https://learning.npac-weiwuying.org/zh-TW/fun-to-learn/982d9607-ce82-466c-a1f0-6337f74958c9"],["徐亞英與 NSO 聲學講座音樂會","https://www.npac-weiwuying.org/programs/5d511960c13e360006c8125c"],["交通部觀光署：建築與位置","https://eng.taiwan.net.tw/m1.aspx?id=A12-00162&sNo=0002121%2C0002121"]]
 },
 {
@@ -13,15 +13,15 @@ const venues = [
  image:"https://media.timeout.com/images/100010743/image.jpg",imageSource:"Time Out Paris（音樂城）",imagePage:"https://www.timeout.com/paris/en/music/cite-de-la-musique",
  desc:"公園中的巴黎音樂城將音樂教育、展覽與演出空間串成一座可漫步的城市。徐亞英參與音樂城聲學設計。請注意：這不是 2015 年開幕、由 Jean Nouvel 設計的巴黎愛樂新館。",
  observe:"官方影片以不同演出形式呈現同一座音樂廳；留意舞台與觀眾的關係如何變化。",
- videos:[{"id":"9zVQk0YviAA","label":"郎朗：舒曼《夢幻曲》","by":"medici.tv｜2001 巴黎音樂城現場","kind":"正式音樂會選段"},{"id":"jGSZPRk6aXA","label":"郎朗：德布西《亞麻色頭髮的少女》","by":"medici.tv｜2001 巴黎音樂城現場","kind":"正式音樂會選段"},{id:"tAP8nSBKmgw",label:"巴黎音樂城：音樂廳內部與多種配置",by:"Philharmonie de Paris",kind:"官方場館導覽"},{id:"mjfSJBFBQag",label:"從拉維萊特公園走到音樂城",by:"Fera",kind:"城市步行"}],
- sources:[["巴黎愛樂：音樂城建築","https://philharmoniedeparis.fr/fr/decouvrir/cite-de-la-musique"],["紀錄片發行方：聲學作品","https://www.activator.com.tw/portfolio-collections/distribute/thelifeofalbertxuinsound"]]
+ videos:[{"id":"9zVQk0YviAA","label":"郎朗：舒曼《夢幻曲》","by":"medici.tv｜2001 巴黎音樂城現場","kind":"正式音樂會選段"},{"id":"jGSZPRk6aXA","label":"郎朗：德布西《亞麻色頭髮的少女》","by":"medici.tv｜2001 巴黎音樂城現場","kind":"正式音樂會選段"},{id:"tAP8nSBKmgw",label:"巴黎音樂城：音樂廳內部與多種配置",by:"Philharmonie de Paris",kind:"官方場館導覽"},{id:"mjfSJBFBQag",label:"從拉維萊特公園走到音樂城",by:"Fera",kind:"城市步行"},{"url":"https://channel.sciarc.edu/browse/christian-de-portzamparc-december-9-1998-part-1-of-2","label":"建築師波宗巴克談巴黎音樂城與盧森堡愛樂","by":"SCI-Arc Media Archive｜1998 建築講座・約2小時｜英文說明，旁白未核實","kind":"建築師講座（學院影音）"}],
+ sources:[["巴黎愛樂：音樂城建築","https://philharmoniedeparis.fr/fr/decouvrir/cite-de-la-musique"],["紀錄片發行方：聲學作品","https://www.activator.com.tw/portfolio-collections/distribute/thelifeofalbertxuinsound"],["英文圖文：巴黎愛樂官方音樂城介紹","https://philharmoniedeparis.fr/en/discover/cite-de-la-musique"]]
 },
 {
  id:"luxembourg",region:"歐洲",type:"音樂與劇場",city:"盧森堡市・盧森堡",title:"盧森堡愛樂大廳",native:"Philharmonie Luxembourg",year:"2005",architect:"Christian de Portzamparc",coords:[49.61833,6.14222],map:"Philharmonie Luxembourg, 1 Place de l'Europe, Luxembourg",
  image:"https://upload.wikimedia.org/wikipedia/commons/9/9a/Philharmonie%2C_Gro%C3%9Fer_Konzertsaal.jpg",imageSource:"Wikimedia Commons",imagePage:"https://commons.wikimedia.org/wiki/File:Philharmonie,_Gro%C3%9Fer_Konzertsaal.jpg",
  desc:"外觀由白色柱列環抱。大音樂廳延續長方形鞋盒式空間，室內樂廳則採曲線構造；徐亞英與波宗巴克合作，讓建築與聲音彼此協調。",
  observe:"從舞台望向包廂與座席；再比較大廳和室內樂廳的幾何造型。",
- videos:[{"url":"https://www.szenik.eu/gershwin-bernstein-turner-barber-american-dream-philharmonie-luxembourg-et-stefano-bollani-21592?noamp=mobile","label":"蓋希文《藍色狂想曲》與美國音樂之夜","by":"Szenik｜Gustavo Gimeno、Stefano Bollani｜2018 盧森堡愛樂大廳","kind":"正式音樂會（製作方影片頁）"},{id:"kDfrektb454",label:"走進大音樂廳：舞台、管風琴、後台、樓座",by:"The Sound Travels（02:25 起進入舞台）",kind:"室內步行導覽"},{id:"brPE1XCoPbQ",label:"Klaus Mäkelä／皇家大會堂管弦樂團：布魯克納第八",by:"Philharmonie Luxembourg",kind:"官方演出片段"}],
+ videos:[{"url":"https://www.szenik.eu/gershwin-bernstein-turner-barber-american-dream-philharmonie-luxembourg-et-stefano-bollani-21592?noamp=mobile","label":"蓋希文《藍色狂想曲》與美國音樂之夜","by":"Szenik｜Gustavo Gimeno、Stefano Bollani｜2018 盧森堡愛樂大廳","kind":"正式音樂會（製作方影片頁）"},{id:"kDfrektb454",label:"走進大音樂廳：舞台、管風琴、後台、樓座",by:"The Sound Travels（02:25 起進入舞台）",kind:"室內步行導覽"},{id:"brPE1XCoPbQ",label:"Klaus Mäkelä／皇家大會堂管弦樂團：布魯克納第八",by:"Philharmonie Luxembourg",kind:"官方演出片段"},{"id":"lgN4UNngO4A","label":"盧森堡愛樂大廳：夏季導覽與幕後空間","by":"Philharmonie Luxembourg｜英文影片說明；旁白語言未核實","kind":"官方導覽介紹"},{"url":"https://www.arte-campus.fr/program/architectures-the-luxembourg-philharmoni","label":"《建築》系列：盧森堡愛樂大廳","by":"ARTE Campus｜2009・25分鐘｜提供英文音軌；可能需機構授權","kind":"建築紀錄片（英文版）"},{"url":"https://channel.sciarc.edu/browse/christian-de-portzamparc-december-9-1998-part-1-of-2","label":"建築師波宗巴克談盧森堡愛樂與巴黎音樂城","by":"SCI-Arc Media Archive｜1998 建築講座・約2小時｜英文說明，旁白未核實","kind":"建築師講座（學院影音）"}],
  sources:[["盧森堡愛樂：建築與大音樂廳","https://www.philharmonie.lu/en/architecture"],["衛武營：徐亞英聲學設計背景","https://learning.npac-weiwuying.org/zh-TW/fun-to-learn/55e3badc-84c8-4713-9335-43d85f7c2c98"],["位置與建築資料","https://en.wikipedia.org/wiki/Philharmonie_Luxembourg"]]
 },
 {
@@ -47,7 +47,7 @@ const venues = [
  desc:"前軍事兵工廠經西班牙建築師改造為音樂空間，徐亞英參與聲學設計。原本的歷史外牆與以木質為主的音樂廳形成對比。",
  observe:"觀察長方形大廳、側邊樓座、天花與樂團的關係，感受舊建築如何轉化成演奏空間。",
  videos:[{id:"-N9uWSgCz90",label:"莫札特單簧管協奏曲、貝多芬第六號交響曲《田園》",by:"梅茲國家管弦樂團｜Nil Venditti、Pierre Génisson｜2020 官方演出錄影",kind:"古典音樂會"},{id:"iJvzQkzp_OM",label:"莫札特第33號交響曲、拉威爾《鵝媽媽》組曲",by:"梅茲國家管弦樂團｜David Reiland｜2020.07.09 主廳現場",kind:"古典音樂會"},{id:"jMm4dgjrG8M",label:"青年交響樂團與合唱團：《La Friche》",by:"Conservatoire Euro-Métropole Metz｜2023.06.04",kind:"場館演出實錄"},{id:"nXAzSEJar3o",label:"梅茲國家管弦樂團：指揮大師班",by:"Cité musicale-Metz",kind:"官方排練紀錄"},{id:"-M6IHyv1NvY",label:"Romain Leleu／洛林國家管弦樂團",by:"Romain Leleu｜France 3 報導",kind:"場館實錄"}],
- sources:[["Cité musicale-Metz：Arsenal","https://www.citemusicale-metz.fr/les-lieux/arsenal-jean-marie-rausch"],["紀錄片計畫：作品清單","https://wabay.tw/collab/tuningarchitecture"],["位置（地方旅遊資料）","https://www.cirkwi.com/en/point-interet/2106753-arsenal-jean-marie-rausch"]]
+ sources:[["Cité musicale-Metz：Arsenal","https://www.citemusicale-metz.fr/les-lieux/arsenal-jean-marie-rausch"],["紀錄片計畫：作品清單","https://wabay.tw/collab/tuningarchitecture"],["位置（地方旅遊資料）","https://www.cirkwi.com/en/point-interet/2106753-arsenal-jean-marie-rausch"],["英文圖文：波菲建築事務所介紹梅茲音樂廳改建","https://archinect.com/ricardo_bofill_taller_arquitectura/project/arsenal-music-center"]]
 },
 {
  id:"evian",region:"歐洲",type:"音樂與劇場",city:"艾維揚／Neuvecelle・法國",title:"雷曼湖畔穀倉音樂廳",native:"La Grange au Lac",year:"1993",architect:"Patrick Bouchain／BAOS",coords:[46.3949,6.59317],map:"La Grange au Lac, Avenue des Mélèzes, Neuvecelle, France",
@@ -55,7 +55,7 @@ const venues = [
  desc:"為大提琴家 Rostropovich 所促成的音樂節而生，木造建築像山中穀倉。徐亞英運用天花反射構件，協助塑造這座獨特音樂廳的聲響。",
  observe:"仔細看舞台旁的樹木、木構造與天花的金屬反射板，再聆聽小提琴和鋼琴。",
  videos:[{"id":"Y3aCktcAerU","label":"舒伯特 C 大調弦樂五重奏：慢板","by":"medici.tv｜Gautier Capuçon、Modigliani Quartet｜2020 穀倉音樂廳現場","kind":"正式音樂會選段"},{"id":"NLHI8qwu4JQ","label":"拉威爾小提琴與大提琴奏鳴曲：第一樂章","by":"medici.tv｜Pierre Fouchenneret、Julia Hagen｜2025 穀倉音樂廳","kind":"正式室內樂錄影"},{id:"wup0t1bbHI4",label:"Renaud Capuçon：拉威爾《以佛瑞之名的搖籃曲》",by:"medici.tv｜2025 湖畔穀倉現場",kind:"場館實錄"},{id:"9UNvKvmo01c",label:"艾維揚音樂節 2026 介紹",by:"Les Mélèzes",kind:"官方節目介紹"}],
- sources:[["EPFL：Patrick Bouchain 與徐亞英","https://www.epfl.ch/campus/art-culture/museum-exhibitions/archizoom/page-154378-en-html/grange-au-lac-evian_en/"],["艾維揚觀光局：場館","https://tourism.evian-tourisme.com/fiches/la-grange-au-lac-210988/"],["地理位置","https://www.tofromfrance.com/en/lieu/la-grange-au-lac"]]
+ sources:[["EPFL：Patrick Bouchain 與徐亞英","https://www.epfl.ch/campus/art-culture/museum-exhibitions/archizoom/page-154378-en-html/grange-au-lac-evian_en/"],["艾維揚觀光局：場館","https://tourism.evian-tourisme.com/fiches/la-grange-au-lac-210988/"],["地理位置","https://www.tofromfrance.com/en/lieu/la-grange-au-lac"],["英文圖文：艾維揚觀光局介紹穀倉音樂廳","https://www.evian-tourisme.com/en/sheets/la-grange-au-lac-210988/"]]
 },
 {
  id:"montpellier",region:"歐洲",type:"音樂與劇場",city:"蒙彼利埃・法國",title:"白遼士歌劇院",native:"Opéra Berlioz · Le Corum",year:"1990（Corum）",architect:"Claude Vasconi",coords:[43.614226,3.882576],map:"Le Corum Opéra Berlioz, Esplanade Charles de Gaulle, Montpellier, France",
@@ -80,7 +80,7 @@ const venues = [
  desc:"法國鄉間農場轉化為藝術駐村、演奏與錄音基地。昔日穀倉由 Gilles Ebersolt 整修，其約 300 席的音樂廳由徐亞英負責聲學。",
  observe:"與艾維揚穀倉比較：農莊石造外觀、木屋架及較小型的室內樂空間。",
  videos:[{"id":"mQ0ISqki1g8","label":"巴爾托克《羅馬尼亞民間舞曲》","by":"Adami｜Luis González Garrido、Josquin Otal｜2025 石頭農莊錄影","kind":"專業場館錄影"},{id:"eDuBjSvZRhk",label:"走進農場音樂廳：駐村、排練、錄音",by:"Champs Libres",kind:"場館紀錄"},{id:"8BkELWf218c",label:"佛瑞《夢後》：Mikrokosmos 合唱團",by:"Choeur Mikrokosmos｜2014 農場錄音",kind:"場館實錄"}],
- sources:[["農場官方：建築照片","https://www.fermedevillefavard.com/photos/"],["農場技術資料：徐亞英聲學及 Gilles Ebersolt","https://www.apmac.asso.fr/wp-content/uploads/2018/10/Villefavard-La-Ferme.pdf"],["位置（地方旅遊資料）","https://www.cirkwi.com/fr/point-interet/2518776-ferme-de-villefavard"]]
+ sources:[["農場官方：建築照片","https://www.fermedevillefavard.com/photos/"],["農場技術資料：徐亞英聲學及 Gilles Ebersolt","https://www.apmac.asso.fr/wp-content/uploads/2018/10/Villefavard-La-Ferme.pdf"],["位置（地方旅遊資料）","https://www.cirkwi.com/fr/point-interet/2518776-ferme-de-villefavard"],["英文圖文：石頭農莊官方場館歷史與介紹","https://www.fermedevillefavard.com/en/decouvrir"]]
 },
 {
  id:"miho",region:"亞洲",type:"博物館",city:"滋賀縣甲賀市・日本",title:"MIHO 美秀美術館",native:"MIHO MUSEUM",year:"1997（開館）",architect:"I. M. Pei（貝聿銘）",coords:[34.914611,136.022889],map:"MIHO MUSEUM, Shigaraki, Koka, Shiga, Japan",
@@ -95,7 +95,7 @@ const venues = [
  image:"https://oss.gooood.cn/uploads/2020/12/043-suzhou-bay-grand-theater-china-by-christian-de-portzamparc.jpg",imageSource:"gooood 谷德設計網",imagePage:"https://www.gooood.cn/suzhou-bay-grand-theater-china-by-christian-de-portzamparc.htm",
  desc:"蘇州是徐亞英的祖籍地。這裡選擇蘇州灣大劇院作為延伸參訪：波宗巴克設計建築，Xu Acoustique 負責聲學。",
  observe:"觀察外部金屬飄帶與太湖景色；再從建築圖集觀看劇院內部的層疊曲面。",
- videos:[{"id":"R7crqCg8koA","label":"自得琴社《葡萄仙子》","by":"自得琴社｜2023 蘇州灣大劇院演出（含預錄管弦樂伴奏）","kind":"正式舞台演出選段"},{id:"dL9bMokbd9s",label:"2025 舞劇《平潭印象》完整謝幕",by:"Dianna｜觀眾現場紀錄",kind:"劇院內演出紀錄"},{id:"OzssWtNwgv0",label:"蘇州灣文化中心與大劇院：4K 空拍及步行參訪",by:"Chinese Traveler 中國旅行者",kind:"建築外觀與廣場巡禮"}],
+ videos:[{"id":"R7crqCg8koA","label":"自得琴社《葡萄仙子》","by":"自得琴社｜2023 蘇州灣大劇院演出（含預錄管弦樂伴奏）","kind":"正式舞台演出選段"},{id:"dL9bMokbd9s",label:"2025 舞劇《平潭印象》完整謝幕",by:"Dianna｜觀眾現場紀錄",kind:"劇院內演出紀錄"},{id:"OzssWtNwgv0",label:"蘇州灣文化中心與大劇院：4K 空拍及步行參訪",by:"Chinese Traveler 中國旅行者",kind:"建築外觀與廣場巡禮"},{"id":"hmDuKLLs7-w","label":"Master Talk：波宗巴克談蘇州灣文化中心","by":"Designwire 設計腕兒｜2021｜英文影片說明；旁白及字幕未核實","kind":"建築師訪談"}],
  tour:{label:"劇院內部建築照片與設計說明",url:"https://www.archdaily.com/953291/suzhou-bay-grand-theater-christian-de-portzamparc",kind:"建築圖集（非 360°）"},
  extraTours:[{label:"SFAP：歌劇廳及戲劇廳內部攝影",url:"https://www.sfap.com.cn/7356.html"},{label:"建築學院：徐亞英的聲學設計",url:"https://www.archcollege.com/48644.html"}],
  sources:[["ArchDaily：建築暨聲學顧問","https://www.archdaily.com/953291/suzhou-bay-grand-theater-christian-de-portzamparc"],["典藏：徐亞英親訪蘇州灣大劇院","https://artouch.com/art-news/content-127526.html"],["位置","https://mapcarta.com/N12539504152"]]
