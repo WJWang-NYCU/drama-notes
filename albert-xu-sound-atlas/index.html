@@ -133,7 +133,22 @@ a.atlas-label:active,.paris-label a:active{background:#f1d4ae}
 .journey-hero{padding:25px 0 36px}
 .intro p.source-note{font-size:15px;line-height:1.75;color:#536258;padding:10px 0 5px;border-top:1px solid #d6d8cc;margin-top:18px}
 @media(max-width:860px){.navlinks a:nth-child(3){display:none}#documentary{padding:22px 0 26px}#documentary .docgrid{gap:18px}.journey-hero{padding:17px 0 24px}}
-.bio-link{border-color:#647f70;color:#24473b;background:#f7faf2}.bio-link:hover{background:#d6e3d4}.intro-link{display:inline-block;color:#355d4f;text-decoration:underline;text-underline-offset:3px;margin-top:8px}</style>
+.bio-link{border-color:#647f70;color:#24473b;background:#f7faf2}.bio-link:hover{background:#d6e3d4}.intro-link{display:inline-block;color:#355d4f;text-decoration:underline;text-underline-offset:3px;margin-top:8px}
+/* Compact interview chapters for La Grange au Lac. */
+#evian .architecture-series{background:#f3f4ef;border:1px solid #e0e3d9;border-radius:7px;overflow:hidden}
+#evian .series-head{display:grid;grid-template-columns:112px minmax(0,1fr);align-items:center;gap:12px;padding:12px;background:#e8ece3}
+#evian .series-head b{display:block;color:#273c3a;font-size:15px;line-height:1.5}
+#evian .series-head small{display:block;color:#63736c;font-size:12px;line-height:1.5;margin-top:4px}
+#evian .series-chapters{list-style:none;padding:0;margin:0}
+#evian .series-chapters li{border-top:1px solid #e0e3d9}
+#evian .series-chapter{display:grid;grid-template-columns:1.5rem minmax(0,1fr) auto;gap:8px;align-items:center;padding:10px 12px;min-height:44px;color:#273c3a;font-size:14px;line-height:1.55}
+#evian .series-num{color:#936e3e;font-weight:700;text-align:center;font-variant-numeric:tabular-nums}
+#evian .series-label{font-weight:600;overflow-wrap:anywhere}
+#evian .series-duration{white-space:nowrap;font-size:12px;color:#63736c;font-variant-numeric:tabular-nums}
+#evian .series-chapter:hover{background:#e6eae2;text-decoration:none}
+#evian .series-chapter:hover .series-label{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:460px){#evian .series-head{grid-template-columns:96px minmax(0,1fr);gap:10px;padding:10px}#evian .series-chapter{padding:10px 8px;gap:6px;grid-template-columns:1.2rem minmax(0,1fr) auto}}
+</style>
 </head>
 <body>
 <header><div class="wrap nav"><a href="../" class="brand" aria-label="回到劇中所見首頁">劇中所見</a><nav class="navlinks" aria-label="主導覽"><a href="#documentary">紀錄片</a><a href="#world-map">世界地圖</a><a href="#atlas">十二處巡禮</a><a href="#about">關於</a></nav></div></header>
@@ -243,7 +258,15 @@ function card(v){
  let first=v.videos.find(x=>x.id);
  const videoCards=list=>list.map(x=>'<a class="video" href="'+esc(x.url||yt(x.id))+'" '+attr+'><div class="thumb">'+(x.id?'<img loading="lazy" src="'+esc(thumb(x.id))+'" alt="" onerror="this.remove()">':'')+'<span class="play" aria-hidden="true">▶</span></div><div><div class="kind">'+esc(x.kind)+'</div><b>'+esc(x.label)+'</b><small>'+esc(x.by)+'</small></div></a>').join('');
  const mediaSection=(title,list)=>'<div class="media-title">'+esc(title)+'</div><div class="video-list">'+videoCards(list)+'</div>';
- const media=v.architectureVideos?mediaSection("正式音樂會與演出選段",v.videos)+mediaSection("建築與場館介紹",v.architectureVideos)+(v.festivalVideos?mediaSection("音樂節精華與介紹",v.festivalVideos):""):mediaSection("影片與參訪",v.videos);
+ const architectureSection=list=>{
+  const series=list.filter(x=>x.kind.startsWith("官方建築系列 "));
+  const other=list.filter(x=>!series.includes(x));
+  if(!series.length)return mediaSection("建築與場館介紹",list);
+  const chapters=series.map((x,i)=>'<li><a class="series-chapter" href="'+esc(x.url||yt(x.id))+'" '+attr+'><span class="series-num">'+(i+1)+'</span><span class="series-label">'+esc(x.label)+'</span><span class="series-duration">'+esc(x.by.split("｜").pop())+'　<span aria-hidden="true">▶</span></span></a></li>').join('');
+  const group='<div class="architecture-series"><div class="series-head"><div class="thumb"><img loading="lazy" src="'+esc(thumb(series[0].id))+'" alt="" onerror="this.remove()"></div><div><div class="kind">官方建築訪談系列</div><b>穀倉音樂廳的建築故事</b><small>Les Mélèzes 官方頻道｜全 6 集・約 23 分鐘</small></div></div><ol class="series-chapters">'+chapters+'</ol></div>';
+  return '<div class="media-title">建築與場館介紹</div><div class="video-list">'+group+videoCards(other)+'</div>';
+ };
+ const media=v.architectureVideos?mediaSection("正式音樂會與演出選段",v.videos)+architectureSection(v.architectureVideos)+(v.festivalVideos?mediaSection("音樂節精華與介紹",v.festivalVideos):""):mediaSection("影片與參訪",v.videos);
  return '<article class="venue" id="'+esc(v.id)+'"><div class="venue-media"><img loading="lazy" alt="'+esc(v.title)+'的場館照片" src="'+esc(v.image)+'" '+(first?'data-fallback="'+esc(thumb(first.id))+'" onerror="if(this.dataset.fallback){this.src=this.dataset.fallback;this.dataset.fallback=\'\';this.closest(\'.venue-media\').querySelector(\'.photo-source\').hidden=true}else{this.remove()}"':'onerror="this.remove()"')+'><a class="photo-source" href="'+esc(v.imagePage)+'" '+attr+'>'+esc(v.imageSource)+'</a></div><div class="venue-content"><div class="location"><span>'+esc(v.city)+'</span><span>'+esc(v.type)+'</span></div><div><h3>'+esc(v.title)+'</h3><span class="native">'+esc(v.native)+'</span></div>'+(v.year||v.architect?'<div class="meta">'+(v.year?'<b>'+esc(v.year)+'</b>　':'')+esc(v.architect)+'</div>':'')+'<p class="desc">'+esc(v.desc)+'</p>'+mapFigure(v)+'<div class="look"><b>觀察重點</b>　'+esc(v.observe)+'</div><div class="venuebuttons">'+(!v.noPano?btn(street,'Google 街景'):'')+btn(map,'Google 地圖')+(v.tour?btn(v.tour.url,v.tour.label,'tourbutton'):'')+(v.extraTours?v.extraTours.map(x=>btn(x.url,x.label,'tourbutton')).join(''):'')+'</div>'+(v.tour?'<div class="tournote">'+esc(v.tour.kind)+'</div>':'')+(v.noPano?'<div class="tournote">尚未確認 Google 街景涵蓋此處；請使用地圖、影片及建築照片。</div>':'')+media+'<details class="source"><summary>場館資料與出處</summary><ul>'+v.sources.map(([label,url])=>'<li><a href="'+esc(url)+'" '+attr+'>'+esc(label)+'</a></li>').join('')+'</ul></details></div></article>';
 }
 function render(){
