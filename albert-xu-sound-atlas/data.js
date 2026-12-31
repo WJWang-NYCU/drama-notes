@@ -13,7 +13,7 @@ const venues = [
  image:"https://media.timeout.com/images/100010743/image.jpg",imageSource:"Time Out Paris（音樂城）",imagePage:"https://www.timeout.com/paris/en/music/cite-de-la-musique",
  desc:"公園中的巴黎音樂城將音樂教育、展覽與演出空間串成一座可漫步的城市。徐亞英參與音樂城聲學設計。請注意：這不是 2015 年開幕、由 Jean Nouvel 設計的巴黎愛樂新館。",
  observe:"官方影片以不同演出形式呈現同一座音樂廳；留意舞台與觀眾的關係如何變化。",
- videos:[{"id":"9zVQk0YviAA","label":"郎朗：舒曼《夢幻曲》","by":"medici.tv｜2001 巴黎音樂城現場","kind":"正式音樂會選段"},{"id":"jGSZPRk6aXA","label":"郎朗：德布西《亞麻色頭髮的少女》","by":"medici.tv｜2001 巴黎音樂城現場","kind":"正式音樂會選段"},{id:"tAP8nSBKmgw",label:"巴黎音樂城：音樂廳內部與多種配置",by:"Philharmonie de Paris",kind:"官方場館導覽"},{id:"mjfSJBFBQag",label:"從拉維萊特公園走到音樂城",by:"Fera",kind:"城市步行"},{"url":"https://channel.sciarc.edu/browse/christian-de-portzamparc-december-9-1998-part-1-of-2","label":"建築師波宗巴克談巴黎音樂城與盧森堡愛樂","by":"SCI-Arc Media Archive｜1998 建築講座・約2小時｜英文說明，旁白未核實","kind":"建築師講座（學院影音）"}],
+ videos:[{"id":"9zVQk0YviAA","label":"郎朗：舒曼《夢幻曲》","by":"medici.tv｜2001 巴黎音樂城現場","kind":"正式音樂會選段"},{"id":"jGSZPRk6aXA","label":"郎朗：德布西《亞麻色頭髮的少女》","by":"medici.tv｜2001 巴黎音樂城現場","kind":"正式音樂會選段"},{id:"tAP8nSBKmgw",label:"巴黎音樂城：音樂廳內部與多種配置",by:"Philharmonie de Paris",kind:"官方場館導覽"},{id:"mjfSJBFBQag",label:"從拉維萊特公園走到音樂城",by:"Fera",kind:"城市步行"},{"id":"S6Eb2F4WzOo","label":"建築師波宗巴克談巴黎音樂城與盧森堡愛樂","by":"SCI-Arc Media Archive｜1998 建築講座・約2小時｜英文說明，旁白未核實","kind":"建築師講座（學院影音）"}],
  sources:[["巴黎愛樂：音樂城建築","https://philharmoniedeparis.fr/fr/decouvrir/cite-de-la-musique"],["紀錄片發行方：聲學作品","https://www.activator.com.tw/portfolio-collections/distribute/thelifeofalbertxuinsound"],["英文圖文：巴黎愛樂官方音樂城介紹","https://philharmoniedeparis.fr/en/discover/cite-de-la-musique"]]
 },
 {
@@ -21,7 +21,7 @@ const venues = [
  image:"https://upload.wikimedia.org/wikipedia/commons/9/9a/Philharmonie%2C_Gro%C3%9Fer_Konzertsaal.jpg",imageSource:"Wikimedia Commons",imagePage:"https://commons.wikimedia.org/wiki/File:Philharmonie,_Gro%C3%9Fer_Konzertsaal.jpg",
  desc:"外觀由白色柱列環抱。大音樂廳延續長方形鞋盒式空間，室內樂廳則採曲線構造；徐亞英與波宗巴克合作，讓建築與聲音彼此協調。",
  observe:"從舞台望向包廂與座席；再比較大廳和室內樂廳的幾何造型。",
- videos:[{"url":"https://www.szenik.eu/gershwin-bernstein-turner-barber-american-dream-philharmonie-luxembourg-et-stefano-bollani-21592?noamp=mobile","label":"蓋希文《藍色狂想曲》與美國音樂之夜","by":"Szenik｜Gustavo Gimeno、Stefano Bollani｜2018 盧森堡愛樂大廳","kind":"正式音樂會（製作方影片頁）"},{id:"kDfrektb454",label:"走進大音樂廳：舞台、管風琴、後台、樓座",by:"The Sound Travels（02:25 起進入舞台）",kind:"室內步行導覽"},{id:"brPE1XCoPbQ",label:"Klaus Mäkelä／皇家大會堂管弦樂團：布魯克納第八",by:"Philharmonie Luxembourg",kind:"官方演出片段"},{"id":"lgN4UNngO4A","label":"盧森堡愛樂大廳：夏季導覽與幕後空間","by":"Philharmonie Luxembourg｜英文影片說明；旁白語言未核實","kind":"官方導覽介紹"},{"url":"https://www.arte-campus.fr/program/architectures-the-luxembourg-philharmoni","label":"《建築》系列：盧森堡愛樂大廳","by":"ARTE Campus｜2009・25分鐘｜提供英文音軌；可能需機構授權","kind":"建築紀錄片（英文版）"},{"url":"https://channel.sciarc.edu/browse/christian-de-portzamparc-december-9-1998-part-1-of-2","label":"建築師波宗巴克談盧森堡愛樂與巴黎音樂城","by":"SCI-Arc Media Archive｜1998 建築講座・約2小時｜英文說明，旁白未核實","kind":"建築師講座（學院影音）"}],
+ videos:[{id:"brPE1XCoPbQ",label:"Klaus Mäkelä／皇家大會堂管弦樂團：布魯克納第八",by:"Philharmonie Luxembourg",kind:"官方演出片段"},{id:"kDfrektb454",label:"走進大音樂廳：舞台、管風琴、後台、樓座",by:"The Sound Travels（02:25 起進入舞台）",kind:"室內步行導覽"},{"id":"lgN4UNngO4A","label":"盧森堡愛樂大廳：夏季導覽與幕後空間","by":"Philharmonie Luxembourg｜英文影片說明；旁白語言未核實","kind":"官方導覽介紹"},{"id":"S6Eb2F4WzOo","label":"建築師波宗巴克談盧森堡愛樂與巴黎音樂城","by":"SCI-Arc Media Archive｜1998 建築講座・約2小時｜英文說明，旁白未核實","kind":"建築師講座（學院影音）"}],
  sources:[["盧森堡愛樂：建築與大音樂廳","https://www.philharmonie.lu/en/architecture"],["衛武營：徐亞英聲學設計背景","https://learning.npac-weiwuying.org/zh-TW/fun-to-learn/55e3badc-84c8-4713-9335-43d85f7c2c98"],["位置與建築資料","https://en.wikipedia.org/wiki/Philharmonie_Luxembourg"]]
 },
 {
@@ -63,7 +63,7 @@ const venues = [
  desc:"這座位於 Corum 複合文化中心的演出廳不同於歷史悠久的 Opéra Comédie。白遼士廳的可動天花用於調整聲學，適合交響樂演出；徐亞英參與中心的聲學設計。",
  observe:"360° 影片可在 YouTube 中拖曳畫面，從樂團內部觀察舞台、廳頂與觀眾席。",
  tour:{label:"360° 樂團現場：在演奏中轉動視角",url:"https://www.youtube.com/watch?v=6mX6v74zgO0",kind:"官方 360° 影片"},
- videos:[{"id":"5rqtpb-GZ9c","label":"海汀克指揮：貝多芬第三號交響曲《英雄》","by":"wocomoMUSIC｜Bernard Haitink、法國國家管弦樂團｜2013 白遼士歌劇院","kind":"正式音樂會"},{"id":"CjnbUmbHO9o","label":"海汀克指揮：巴爾托克《管弦樂協奏曲》","by":"wocomoMUSIC｜Bernard Haitink、法國國家管弦樂團｜2013 白遼士歌劇院","kind":"正式音樂會"},{id:"6mX6v74zgO0",label:"普羅高菲夫《羅密歐與茱麗葉》：蒙太古與凱普萊特",by:"Montpellier 官方樂團",kind:"360° 場館實錄"},{url:"https://www.opera-orchestre-montpellier.fr/magazine/revivez-le-concert-traversees-en-replay/",label:"拉威爾／柴可夫斯基第四號交響曲",by:"Montpellier 官方樂團｜2025 現場重播",kind:"完整音樂會"}],
+ videos:[{"id":"5rqtpb-GZ9c","label":"海汀克指揮：貝多芬第三號交響曲《英雄》","by":"wocomoMUSIC｜Bernard Haitink、法國國家管弦樂團｜2013 白遼士歌劇院","kind":"正式音樂會"},{"id":"CjnbUmbHO9o","label":"海汀克指揮：巴爾托克《管弦樂協奏曲》","by":"wocomoMUSIC｜Bernard Haitink、法國國家管弦樂團｜2013 白遼士歌劇院","kind":"正式音樂會"},{id:"6mX6v74zgO0",label:"普羅高菲夫《羅密歐與茱麗葉》：蒙太古與凱普萊特",by:"Montpellier 官方樂團",kind:"360° 場館實錄"},{id:"AYGJEqnjVBg",label:"拉威爾／柴可夫斯基第四號交響曲",by:"Montpellier 官方樂團｜2025 現場重播",kind:"完整音樂會"}],
  sources:[["蒙彼利埃觀光局：白遼士廳與可動天花","https://www.montpellier-france.com/discover/a-thousand-years-of-history/must-sees-in-montpellier/the-opera-comedie/"],["Vasconi 建築事務所","https://www.vasconi.fr/fr/les-projets/projet/equipements-culturels/opera-le-corum"],["紀錄片計畫：作品清單","https://wabay.tw/collab/tuningarchitecture"]]
 },
 {
@@ -71,7 +71,7 @@ const venues = [
  image:"https://cdn.loc-hall.fr/wp-content/uploads/2022/09/Grand-Theatre-de-Bordeaux-salle-de-spectacle-1024x640.jpg",imageSource:"Loc'Hall",imagePage:"https://loc-hall.fr/blog/evenement-professionnel-bordeaux/",
  desc:"新古典主義歷史劇院，創建於十八世紀。徐亞英參與的是後來的整修與聲學工作，而非原建築的設計。",
  observe:"看馬蹄形觀眾席、包廂與吊燈，並與較新式音樂廳的舞台形態對照。",
- videos:[{"id":"iDBuh_6Szbk","label":"柴可夫斯基歌劇《約蘭塔》","by":"Mezzo｜波爾多大劇院","kind":"正式歌劇演出選段"},{"url":"https://www.arte.tv/fr/videos/133186-000-A/jose-carlos-martinez-don-quichotte/","label":"芭蕾舞劇《唐吉訶德》全劇","by":"ARTE Concert｜2026 波爾多大劇院｜約106分鐘（依地區開放）","kind":"正式芭蕾舞劇"},{id:"JFpS0JxWsp8",label:"大劇院內外：舞台、天花、沙龍與建築",by:"Station Ausone",kind:"室內建築導覽"},{id:"QIB3e7UqWQs",label:"拉摩歌劇《達爾達努斯》",by:"medici.tv｜2015 波爾多大劇院現場",kind:"歌劇實錄"}],
+ videos:[{"id":"iDBuh_6Szbk","label":"柴可夫斯基歌劇《約蘭塔》","by":"Mezzo｜波爾多大劇院","kind":"正式歌劇演出選段"},{id:"JFpS0JxWsp8",label:"大劇院內外：舞台、天花、沙龍與建築",by:"Station Ausone",kind:"室內建築導覽"},{id:"QIB3e7UqWQs",label:"拉摩歌劇《達爾達努斯》",by:"medici.tv｜2015 波爾多大劇院現場",kind:"歌劇實錄"}],
  sources:[["波爾多國家歌劇院：劇院空間","https://www.opera-bordeaux.com/en/performance-spaces-49872"],["紀錄片計畫：1992 波爾多大劇院","https://wabay.tw/collab/tuningarchitecture"],["地理位置與歷史","https://en.wikipedia.org/wiki/Grand_Th%C3%A9%C3%A2tre_de_Bordeaux"]]
 },
 {
