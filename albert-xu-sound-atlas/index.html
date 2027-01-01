@@ -271,6 +271,131 @@ const yt=id=>'https://www.youtube.com/watch?v='+id;
 const thumb=id=>'https://i.ytimg.com/vi/'+id+'/hqdefault.jpg';
 const attr='target="_blank" rel="noopener noreferrer"';
 const btn=(url,name,cls='')=>'<a class="btn '+cls+'" href="'+esc(url)+'" '+attr+'>'+esc(name)+'</a>';
+// Supplemental verified virtual visits and booking links, January 2027.
+const indoor360={
+  "luxembourg": [
+    [
+      "交響音樂廳｜360° 室內實景",
+      "https://3dtopevent.info/show.php?full=552&x=1364&y=1024&url=3dtopevent.info/culture_186_Philharmonie_Luxemburg.html&ref="
+    ],
+    [
+      "室內樂廳｜360° 室內實景",
+      "https://3dtopevent.info/show.php?full=610&x=1364&y=1024&url=3dtopevent.info/culture_186_Philharmonie_Luxemburg.html&ref="
+    ],
+    [
+      "前廳｜Google 360° 室內實景",
+      "https://www.google.com/maps/place/%E7%9B%A7%E6%A3%AE%E5%A0%A1%E9%9F%B3%E6%A8%82%E5%BB%B3/@49.6183399,6.1428596,3a,75y,252.47h,90t/data=!3m8!1e1!3m6!1sCIHM0ogKEICAgIDSz6Gk1QE!2e10!3e11!6shttps:%2F%2Flh3.googleusercontent.com%2Fgpms-cs-s%2FAOkcUvMAJVs9UMjeT_mhPnOUmhYfiCu85thbmNnsl7LdH46AT5UKF715Eq4in1adfwLZrTRGMLGOia44Mx9lCQEP3BjQW51b6-uU6UYDCkEdqygbZym_Srrmus5cQLwMEKw0mRXcCdFK_g%3Dw900-h600-k-no-pi0-ya3.8857543698202335-ro0-fo100!7i6720!8i3360!4m15!1m8!3m7!1s0x47954f30c5544bc1:0xfea77b1dc5ade26!2z55un5qOu5aCh6Z-z5qiC5buz!8m2!3d49.6185697!4d6.1424806!10e5!16s%2Fm%2F0270ns6!3m5!1s0x47954f30c5544bc1:0xfea77b1dc5ade26!8m2!3d49.6185697!4d6.1424806!16s%2Fm%2F0270ns6?entry=ttu"
+    ]
+  ],
+  "valladolid": [
+    [
+      "交響音樂廳｜Google 360° 室內實景",
+      "https://www.google.com/maps/place/Centro+Cultural+Miguel+Delibes/@41.6438064,-4.7557742,3a,75y,342.45h,90t/data=!3m8!1e1!3m6!1sCIHM0ogKEICAgICE5O_XOw!2e10!3e11!6shttps:%2F%2Flh3.googleusercontent.com%2Fgpms-cs-s%2FAOkcUvP2CMBpbRd_wg3t0uBN60SoJUHJ_Vu2pEHRsdUh5LHCmG1EnQddin34u7oVSEBTRYDnwwF198I32MvJyVkx9qfUU6kUjJy_rCAugchf2RDW6bGxI8qBoMiUIG7kK6UZB9Y39c4%3Dw900-h600-k-no-pi0-ya343.4464737334215-ro0-fo100!7i8704!8i4352!4m6!3m5!1s0xd476d6ce6cc7839:0xab9944228c64c60a!8m2!3d41.6436229!4d-4.7555608!16s%2Fg%2F120rrq5c?entry=ttu"
+    ]
+  ]
+};
+const venueBooking={
+  "weiwuying": [
+    [
+      "官方英文節目與購票",
+      "https://www.npac-weiwuying.org/programs?lang=en"
+    ]
+  ],
+  "lavilette": [
+    [
+      "官方英文節目與購票（選擇 Cité de la musique）",
+      "https://philharmoniedeparis.fr/en/calendar"
+    ]
+  ],
+  "luxembourg": [
+    [
+      "官方英文節目與購票",
+      "https://www.philharmonie.lu/en/programme"
+    ]
+  ],
+  "louvre": [
+    [
+      "官方英文活動與音樂會購票",
+      "https://www.louvre.fr/en/what-s-on"
+    ]
+  ],
+  "georgev": [
+    [
+      "Crazy Horse｜官方英文購票",
+      "https://reservation.lecrazy.com/en"
+    ]
+  ],
+  "metz": [
+    [
+      "英文音樂會資訊（Bachtrack）",
+      "https://bachtrack.com/venue/arsenal-de-metz"
+    ],
+    [
+      "官方購票（法文）",
+      "https://cmm.shop.secutix.com/list/events"
+    ]
+  ],
+  "evian": [
+    [
+      "英文音樂節與購票資訊",
+      "https://www.festivalenfrance.com/en/festival/rencontres-musicales-devian"
+    ],
+    [
+      "Les Mélèzes 官方售票",
+      "https://billetterie.lesmelezes-evian.com/"
+    ]
+  ],
+  "montpellier": [
+    [
+      "英文節目與購票連結（Bachtrack）",
+      "https://bachtrack.com/venue/opera-berlioz-le-corum"
+    ],
+    [
+      "官方購票（法文）",
+      "https://billetterie.opera-orchestre-montpellier.fr/"
+    ]
+  ],
+  "bordeaux": [
+    [
+      "官方英文售票｜選 Grand-Théâtre",
+      "https://billetterie.opera-bordeaux.com/en"
+    ]
+  ],
+  "villefavard": [
+    [
+      "官方英文音樂節資訊",
+      "https://www.fermedevillefavard.com/en/festival-du-haut-limousin"
+    ],
+    [
+      "場館指定售票平台（Billetweb）",
+      "https://www.billetweb.fr/pro/fermedevillefavard"
+    ]
+  ],
+  "miho": [
+    [
+      "官方英文參觀與門票",
+      "https://www.miho.jp/en/information/"
+    ]
+  ],
+  "suzhou": [
+    [
+      "英文節目資訊與購票連結（轉中文售票）",
+      "https://localhub.to/suzhou/venue/suzhou-bay-grand-theatre/?lang=en"
+    ]
+  ],
+  "valladolid": [
+    [
+      "英文售票平台（entradas.com 部分節目）",
+      "https://www.entradas.com/en/city/valladolid-382/venue/auditorio-miguel-delibes-18997/"
+    ],
+    [
+      "官方全部節目購票（西班牙文）",
+      "https://es.patronbase.com/_CCMiguelDelibes/Productions"
+    ]
+  ]
+};
+const extraIndoorButtons=v=>(indoor360[v.id]||[]).map(([label,url])=>btn(url,label,'tourbutton')).join('');
+const bookingButtons=v=>venueBooking[v.id]?'<div class="media-title">節目與購票</div><div class="venuebuttons">'+venueBooking[v.id].map(([label,url])=>btn(url,label)).join('')+'</div>':'';
 let filter='全部';
 const geographicOrder=['weiwuying','suzhou','miho','luxembourg','metz','lavilette','louvre','georgev','evian','villefavard','bordeaux','montpellier','valladolid','stpetersburg'];
 const orderedVenues=[...venues].sort((a,b)=>geographicOrder.indexOf(a.id)-geographicOrder.indexOf(b.id));
@@ -312,11 +437,11 @@ function card(v){
   return '<div class="media-title" id="evian-architecture">建築與場館介紹</div><div class="video-list">'+group+videoCards(other)+'</div>';
  };
  const media=v.extension?mediaSection("正式音樂會與演出選段",v.videos)+(v.architectureVideos?.length?architectureSection(v.architectureVideos):""):v.architectureVideos?mediaSection("正式音樂會與演出選段",v.videos)+(v.recordingVideos?.length?mediaSection("美術館主題專輯｜音樂錄音",v.recordingVideos):"")+architectureSection(v.architectureVideos)+(v.festivalVideos?mediaSection("音樂節精華與介紹",v.festivalVideos):""):mediaSection("影片與參訪",v.videos);
- return '<article class="venue" id="'+esc(v.id)+'"><div class="venue-media"><img loading="lazy" alt="'+esc(v.title)+'的場館照片" src="'+esc(v.image)+'" '+(first?'data-fallback="'+esc(thumb(first.id))+'" onerror="if(this.dataset.fallback){this.src=this.dataset.fallback;this.dataset.fallback=\'\';this.closest(\'.venue-media\').querySelector(\'.photo-source\').hidden=true}else{this.remove()}"':'onerror="this.remove()"')+'><a class="photo-source" href="'+esc(v.imagePage)+'" '+attr+'>'+esc(v.imageSource)+'</a></div><div class="venue-content"><div class="location"><span>'+esc(v.city)+'</span><span>'+esc(v.type)+'</span></div><div><h3>'+esc(v.title)+'</h3><span class="native">'+esc(v.native)+'</span></div>'+(v.year||v.architect?'<div class="meta">'+(v.year?'<b>'+esc(v.year)+'</b>　':'')+esc(v.architect)+'</div>':'')+'<p class="desc">'+esc(v.desc)+'</p>'+mapFigure(v)+'<div class="look"><b>觀察重點</b>　'+esc(v.observe)+'</div><div class="venuebuttons">'+(!v.noPano?btn(street,'Google 街景'):'')+btn(map,'Google 地圖')+(v.tour?btn(v.tour.url,v.tour.label,'tourbutton'):'')+(v.extraTours?v.extraTours.map(x=>btn(x.url,x.label,'tourbutton')).join(''):'')+'</div>'+(v.tour?'<div class="tournote">'+esc(v.tour.kind)+'</div>':'')+(v.noPano?'<div class="tournote">尚未確認 Google 街景涵蓋此處；請使用地圖、影片及建築照片。</div>':'')+media+'<details class="source"><summary>場館資料與出處</summary><ul>'+v.sources.map(([label,url])=>'<li><a href="'+esc(url)+'" '+attr+'>'+esc(label)+'</a></li>').join('')+'</ul></details></div></article>';
+ return '<article class="venue" id="'+esc(v.id)+'"><div class="venue-media"><img loading="lazy" alt="'+esc(v.title)+'的場館照片" src="'+esc(v.image)+'" '+(first?'data-fallback="'+esc(thumb(first.id))+'" onerror="if(this.dataset.fallback){this.src=this.dataset.fallback;this.dataset.fallback=\'\';this.closest(\'.venue-media\').querySelector(\'.photo-source\').hidden=true}else{this.remove()}"':'onerror="this.remove()"')+'><a class="photo-source" href="'+esc(v.imagePage)+'" '+attr+'>'+esc(v.imageSource)+'</a></div><div class="venue-content"><div class="location"><span>'+esc(v.city)+'</span><span>'+esc(v.type)+'</span></div><div><h3>'+esc(v.title)+'</h3><span class="native">'+esc(v.native)+'</span></div>'+(v.year||v.architect?'<div class="meta">'+(v.year?'<b>'+esc(v.year)+'</b>　':'')+esc(v.architect)+'</div>':'')+'<p class="desc">'+esc(v.desc)+'</p>'+mapFigure(v)+'<div class="look"><b>觀察重點</b>　'+esc(v.observe)+'</div><div class="venuebuttons">'+(!v.noPano?btn(street,'Google 街景'):'')+btn(map,'Google 地圖')+(v.tour?btn(v.tour.url,v.tour.label,'tourbutton'):'')+(v.extraTours?v.extraTours.map(x=>btn(x.url,x.label,'tourbutton')).join(''):'')+extraIndoorButtons(v)+'</div>'+(v.tour?'<div class="tournote">'+esc(v.tour.kind)+'</div>':'')+(v.noPano?'<div class="tournote">尚未確認 Google 街景涵蓋此處；請使用地圖、影片及建築照片。</div>':'')+bookingButtons(v)+media+'<details class="source"><summary>場館資料與出處</summary><ul>'+v.sources.map(([label,url])=>'<li><a href="'+esc(url)+'" '+attr+'>'+esc(label)+'</a></li>').join('')+'</ul></details></div></article>';
 }
 function render(){
  const term=query.value.trim().toLowerCase();
- const visible=orderedVenues.filter(v=>(filter==='全部'||v.region===filter||v.type===filter||(filter==='360'&& v.tour?.kind.startsWith('官方 360')))&&(!term||[v.title,v.native,v.city,v.architect,v.desc,v.type,...[...v.videos,...(v.recordingVideos||[]),...(v.architectureVideos||[]),...(v.festivalVideos||[])].map(x=>x.label)].join(' ').toLowerCase().includes(term)));
+ const visible=orderedVenues.filter(v=>(filter==='全部'||v.region===filter||v.type===filter||(filter==='360'&&(v.tour?.kind.startsWith('官方 360')||indoor360[v.id]?.length||v.extraTours?.some(x=>x.label.includes('360°')))))&&(!term||[v.title,v.native,v.city,v.architect,v.desc,v.type,...[...v.videos,...(v.recordingVideos||[]),...(v.architectureVideos||[]),...(v.festivalVideos||[])].map(x=>x.label)].join(' ').toLowerCase().includes(term)));
  status.textContent='顯示 '+visible.length+' / '+venues.length+' 處場景';
  const main=visible.filter(v=>!v.extension),extras=visible.filter(v=>v.extension);
  root.innerHTML=main.map(card).join('')||(!visible.length?'<div class="empty">沒有符合的場所，請更換關鍵字或篩選條件。</div>':'');
