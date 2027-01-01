@@ -89,8 +89,10 @@ const venues = [
  image:"https://tabicoffret.com/assets_c/2022/04/Hv_JPN220311-thumb-700x525-244767.jpg",imageSource:"たびこふれ",imagePage:"https://tabicoffret.com/article/80193/",
  desc:"美術館的入口穿越山中隧道與橋梁，形成如桃花源般的空間經驗。衛武營出版資料將美秀美術館列為徐亞英參與聲學的建築之一；它並非專用音樂廳。",
  observe:"由隧道走向光線明亮的館舍，觀察空間、材質、光與環境聲音的關係。",
- videos:[{id:"0eaJCv03Ea8",label:"中文實地導覽：從隧道、橋走入美術館",by:"阿昏阿頑的後青春事件簿",kind:"館內外漫遊"}],
- sources:[["MIHO 官方：中文樓層導覽","https://www.miho.jp/zh-TW/floormap/1f/"],["衛武營：徐亞英聲學專題（英文）","https://learning.npac-weiwuying.org/files/27f1b45db2528920f276b8144548ebe41867e990.pdf"],["位置及建築資料","https://en.wikipedia.org/wiki/Miho_Museum"]]
+ videos:[{id:"Sv2je9arNz4",label:"寄田真見乃：尺八獨奏《古傳巢籠（鶴之巢籠）》",by:"演奏者官方頻道｜2017.05.12 美秀美術館獨奏會",kind:"正式音樂會現場實錄"},{id:"HwY4MYJZ-Zg",label:"寄田真見乃：尺八獨奏《鹿の遠音》",by:"演奏者官方頻道｜2017.05.12 美秀美術館獨奏會",kind:"正式音樂會現場實錄"}],
+ recordingVideos:[{id:"LTY2xrLqGMg",label:"Paul Winter Consort：Remembering",by:"《Miho: Journey to the Mountain》｜第53屆葛萊美獎最佳新世紀音樂專輯",kind:"美術館主題專輯錄音"},{id:"LqsBl-xr6Sk",label:"Paul Winter Consort：Whale Raga",by:"《Miho: Journey to the Mountain》｜第53屆葛萊美獎最佳新世紀音樂專輯",kind:"美術館主題專輯錄音"}],
+ architectureVideos:[{id:"0eaJCv03Ea8",label:"中文實地導覽：從隧道、橋走入美術館",by:"阿昏阿頑的後青春事件簿",kind:"館內外漫遊"}],
+ sources:[["MIHO 官方：中文樓層導覽","https://www.miho.jp/zh-TW/floormap/1f/"],["衛武營：徐亞英聲學專題（英文）","https://learning.npac-weiwuying.org/files/27f1b45db2528920f276b8144548ebe41867e990.pdf"],["位置及建築資料","https://en.wikipedia.org/wiki/Miho_Museum"],["MIHO 官方：Paul Winter 主題專輯與葛萊美獎介紹","https://www.miho.jp/en/mihooriginal/music/"],["MIHO 官方：館內錄音與語音導覽","https://www.miho.jp/zh-TW/voiceguide/"],["Paul Winter 官方：Miho 專輯介紹","https://paulwinter.com/miho-journey-to-the-mountain/"]]
 },
 {
  id:"suzhou",region:"亞洲",type:"音樂與劇場",city:"蘇州・中國",title:"蘇州：蘇州灣大劇院",native:"Suzhou Bay Grand Theatre",year:"2020",architect:"Christian de Portzamparc",coords:[31.13577,120.58205],map:"苏州湾大剧院, 吴江区东太湖大道12000号, 苏州, 中国",noPano:true,
