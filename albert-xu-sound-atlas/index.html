@@ -9,7 +9,7 @@
 <meta property="og:locale" content="zh_TW">
 <meta property="og:site_name" content="劇中所見">
 <meta property="og:title" content="虛擬造訪｜徐亞英的建築聲學作品">
-<meta property="og:description" content="看完《讓建築歌唱》後，從街景、手繪地圖、場館導覽及演出影片虛擬造訪十二處建築與相關地點。">
+<meta property="og:description" content="看完《讓建築歌唱》後，從街景、手繪地圖、場館導覽及演出影片虛擬造訪十四處建築與相關地點，包括西班牙及聖彼得堡的延伸參訪。">
 <meta property="og:url" content="https://wjwang-nycu.github.io/drama-notes/albert-xu-sound-atlas/">
 <meta property="og:image" content="https://wjwang-nycu.github.io/drama-notes/albert-xu-sound-atlas/maps/cover-world-hall-featured.webp">
 <meta property="og:image:alt" content="手繪風世界巡禮地圖">
@@ -149,15 +149,46 @@ a.atlas-label:active,.paris-label a:active{background:#f1d4ae}
 #evian .series-chapter:hover .series-label{text-decoration:underline;text-underline-offset:3px}
 @media(max-width:460px){#evian .series-head{grid-template-columns:96px minmax(0,1fr);gap:10px;padding:10px}#evian .series-chapter{padding:10px 8px;gap:6px;grid-template-columns:1.2rem minmax(0,1fr) auto}}
 #extensions{margin-top:42px;scroll-margin-top:88px}.extension-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}.extension-links a{color:#f0e2be;text-decoration:underline;text-underline-offset:3px}.extension-links a:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+
+/* Supplemental venue links and georeferenced red pins; original hall artwork is unchanged. */
+.cover-intro-copy{max-width:510px;min-width:0}
+.cover-heading .cover-supplement{padding:9px 0 0;border-top:1px solid #6a827766;margin-top:9px;font-size:14px;line-height:1.6}
+.cover-supplement b{display:block;color:#dfc19b;margin-bottom:3px}
+.cover-supplement a{display:block;color:#f5ead2;text-decoration:underline;text-underline-offset:3px;width:fit-content}
+.cover-supplement a+a{margin-top:3px}
+.world-new-pin{position:absolute;z-index:3;color:#8e402e;white-space:nowrap;text-decoration:none}
+.world-new-pin .pin-dot{position:absolute;left:0;top:0;transform:translate(-50%,-50%);width:14px;height:14px;border:2px solid #a84331;border-radius:50%;background:#fdf1d8;box-shadow:0 0 0 1px #f7ead1}
+.world-new-pin .pin-dot::after{content:"";position:absolute;inset:3px;border-radius:50%;background:#a84331}
+.world-new-pin .pin-name{position:absolute;top:0;transform:translateY(-50%);padding:3px 7px;font-size:clamp(12px,1.5vw,17px);font-weight:700;line-height:1.15;background:#fff8e9f0;border:1px solid #b77a62;border-radius:5px 7px 5px 6px}
+.world-new-pin:hover .pin-name,.world-new-pin:focus-visible .pin-name{background:#f2dbb9;outline:2px solid #b77a62}
+.world-valladolid{left:48.75%;top:28.6%}.world-valladolid .pin-name{right:11px}
+.world-stpetersburg{left:58.05%;top:18.65%}.world-stpetersburg .pin-name{left:11px}
+.extension-region{grid-column:1/-1;width:100%;max-width:770px;justify-self:center}
+.extension-region-canvas{aspect-ratio:1040/570}
+.extension-map-label{width:max-content;max-width:47%;padding:7px 9px}
+.extension-map-spain{left:calc(16.4856% + 13px);top:75.7113%;transform:translateY(-50%)}
+.extension-map-russia{right:calc(23.9912% + 13px);top:22.605%;transform:translateY(-50%)}
+@media(max-width:460px){
+ .cover-heading .cover-supplement{font-size:14px;line-height:1.6}
+ .world-new-pin .pin-dot{width:10px;height:10px;border-width:1.5px}
+ .world-new-pin .pin-dot::after{inset:2px}
+ .world-new-pin .pin-name{font-size:11px;padding:2px 4px}
+ .world-valladolid .pin-name{right:7px}.world-stpetersburg .pin-name{left:7px}
+ .extension-map-label{max-width:48%;padding:4px 5px;gap:1px}
+ .extension-map-label .ink-city{font-size:17px}
+ .extension-map-label .ink-venue{font-size:12px}
+ .extension-map-spain{left:calc(16.4856% + 7px)}
+ .extension-map-russia{right:calc(23.9912% + 7px)}
+}
 </style>
 </head>
 <body>
-<header><div class="wrap nav"><a href="../" class="brand" aria-label="回到劇中所見首頁">劇中所見</a><nav class="navlinks" aria-label="主導覽"><a href="#documentary">紀錄片</a><a href="#world-map">世界地圖</a><a href="#atlas">十二處巡禮</a><a href="#about">關於</a></nav></div></header>
+<header><div class="wrap nav"><a href="../" class="brand" aria-label="回到劇中所見首頁">劇中所見</a><nav class="navlinks" aria-label="主導覽"><a href="#documentary">紀錄片</a><a href="#world-map">世界地圖</a><a href="#atlas">十四處巡禮</a><a href="#about">關於</a></nav></div></header>
 <main id="top">
 <section class="hero map-hero title-hero" aria-labelledby="cover-title">
  <div class="cover-heading wrap">
   <div><h1 id="cover-title"><span>徐亞英的建築聲學作品</span>虛擬造訪</h1></div>
-  <p>從衛武營出發，透過街景、室內導覽及演出影片，虛擬造訪徐亞英參與聲學設計的音樂廳、歌劇院與文化建築。</p>
+  <div class="cover-intro-copy"><p>從衛武營出發，透過街景、室內導覽及演出影片，虛擬造訪徐亞英參與聲學設計的音樂廳、歌劇院與文化建築。</p><p class="cover-supplement"><b>原十二站以外的補充參訪</b><a href="#valladolid" data-cover-venue="valladolid">西班牙・米格爾・德利貝斯文化中心</a><a href="#stpetersburg" data-cover-venue="stpetersburg">俄羅斯・聖彼得堡愛樂大廳</a></p></div>
  </div>
 </section>
 <section class="watch" id="documentary"><div class="wrap docgrid">
@@ -173,16 +204,18 @@ a.atlas-label:active,.paris-label a:active{background:#f1d4ae}
 <section class="hero map-hero journey-hero" aria-labelledby="world-title">
  <div class="cover-atlas wrap" id="world-map">
   <div class="cover-sheet">
-   <div class="map-sheet-heading"><div><h2 id="world-title">世界巡禮地圖</h2><span class="hand-heading">A journey in sound</span></div><p>點選區域放大，再點地點名稱進入介紹。</p></div>
+   <div class="map-sheet-heading"><div><h2 id="world-title">世界巡禮地圖</h2><span class="hand-heading">A journey in sound</span></div><p>原十二站及兩處補充參訪。點選區域或地點名稱，進入場館介紹。</p></div>
    <div class="world-map-picture">
-    <img src="maps/cover-world-hall-featured.webp" alt="手繪風世界地圖：參訪地點位於西歐、東亞，紅點標示地點；地圖中央有音樂廳意象插畫。" fetchpriority="high">
+    <img src="maps/cover-world-hall-featured.webp" alt="手繪風世界地圖：參訪地點位於歐洲及東亞，包含西班牙瓦拉多利德和俄羅斯聖彼得堡；地圖中央有音樂廳意象插畫。" fetchpriority="high">
 
-    <a href="#cover-europe" class="world-callout world-europe"><span class="ink-city">Europe</span><b>歐洲・9 處</b><small>法國、盧森堡</small></a>
+    <a href="#cover-europe" class="world-callout world-europe"><span class="ink-city">Europe</span><b>歐洲・11 處</b><small>法國、盧森堡<br>西班牙、俄羅斯</small></a>
+    <a href="#valladolid" class="world-new-pin world-valladolid" data-cover-venue="valladolid" aria-label="西班牙・米格爾・德利貝斯文化中心"><span class="pin-dot" aria-hidden="true"></span><span class="pin-name">瓦拉多利德</span></a>
+    <a href="#stpetersburg" class="world-new-pin world-stpetersburg" data-cover-venue="stpetersburg" aria-label="俄羅斯・聖彼得堡愛樂大廳"><span class="pin-dot" aria-hidden="true"></span><span class="pin-name">聖彼得堡</span></a>
     <a href="#cover-eastasia" class="world-callout world-asia"><span class="ink-city">East Asia</span><b>東亞・3 處</b><small>蘇州、滋賀、高雄</small></a>
    </div>
    <div class="map-region-grid">
     <section class="region-map" id="cover-europe" aria-label="歐洲地點放大圖">
-     <div class="region-map-head"><h3>歐洲</h3><span>France &amp; Luxembourg</span></div>
+     <div class="region-map-head"><h3>歐洲・原九站</h3><span>France &amp; Luxembourg</span></div>
      <div class="region-map-canvas region-eu">
       <img src="maps/cover-europe.png" alt="法國及盧森堡放大地圖，紅點標示巴黎、盧森堡市、梅茲、艾維揚、蒙彼利埃、波爾多、維勒法瓦爾。">
       <div class="atlas-label paris-label"><span class="ink-city">Paris 巴黎</span>
@@ -207,10 +240,18 @@ a.atlas-label:active,.paris-label a:active{background:#f1d4ae}
 <a href="#weiwuying" class="atlas-label label-weiwuying" data-cover-venue="weiwuying"><span class="ink-city">Kaohsiung</span><span class="ink-venue">高雄・衛武營國家藝術文化中心</span></a>
      </div>
     </section>
+    <section class="region-map extension-region" id="cover-extensions" aria-label="新增兩處補充參訪的歐洲地圖">
+     <div class="region-map-head"><h3>歐洲・補充兩站</h3><span>Spain &amp; Russia</span></div>
+     <div class="region-map-canvas extension-region-canvas">
+      <img src="maps/cover-extensions.png" alt="歐洲地圖，紅點精確標示西班牙瓦拉多利德及俄羅斯聖彼得堡。">
+      <a href="#valladolid" class="atlas-label extension-map-label extension-map-spain" data-cover-venue="valladolid"><span class="ink-city">Valladolid</span><span class="ink-venue">西班牙・米格爾・德利貝斯文化中心</span></a>
+      <a href="#stpetersburg" class="atlas-label extension-map-label extension-map-russia" data-cover-venue="stpetersburg"><span class="ink-city">St Petersburg</span><span class="ink-venue">俄羅斯・聖彼得堡愛樂大廳</span></a>
+     </div>
+    </section>
    </div>
    <div class="cover-map-note"><span><i></i> 紅色定位標記・點名稱參訪</span><a href="https://www.naturalearthdata.com/about/terms-of-use/" target="_blank" rel="noopener noreferrer">地理底圖：Natural Earth</a></div>
   </div>
-  <div class="actions cover-actions"><a class="btn primary" href="#atlas">開始十二站巡禮</a><a class="btn secondary" href="https://360viewtour.npac-weiwuying.org/" target="_blank" rel="noopener noreferrer">衛武營 360° 實景</a><a class="btn secondary" href="#extensions" data-cover-venue="valladolid">延伸兩站</a></div><div class="extension-links"><a href="#valladolid" data-cover-venue="valladolid">西班牙・米格爾・德利貝斯文化中心</a><a href="#stpetersburg" data-cover-venue="stpetersburg">俄羅斯・聖彼得堡愛樂大廳</a></div>
+  <div class="actions cover-actions"><a class="btn primary" href="#atlas">開始十四站巡禮</a><a class="btn secondary" href="https://360viewtour.npac-weiwuying.org/" target="_blank" rel="noopener noreferrer">衛武營 360° 實景</a><a class="btn secondary" href="#extensions" data-cover-venue="valladolid">延伸兩站</a></div>
  </div>
 </section>
 <section class="wrap atlas" id="atlas">
@@ -300,7 +341,7 @@ document.getElementById('atlas').addEventListener('click',event=>{
  figure.querySelectorAll('[data-map-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
 });
 
-document.querySelector('.cover-atlas').addEventListener('click',event=>{
+document.querySelector('main').addEventListener('click',event=>{
  const link=event.target.closest('[data-cover-venue]');
  if(!link)return;
  if(!document.getElementById(link.dataset.coverVenue)){
