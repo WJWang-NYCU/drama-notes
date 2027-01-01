@@ -101,5 +101,133 @@ const venues = [
  tour:{label:"劇院內部建築照片與設計說明",url:"https://www.archdaily.com/953291/suzhou-bay-grand-theater-christian-de-portzamparc",kind:"建築圖集（非 360°）"},
  extraTours:[{label:"SFAP：歌劇廳及戲劇廳內部攝影",url:"https://www.sfap.com.cn/7356.html"},{label:"建築學院：徐亞英的聲學設計",url:"https://www.archcollege.com/48644.html"}],
  sources:[["ArchDaily：建築暨聲學顧問","https://www.archdaily.com/953291/suzhou-bay-grand-theater-christian-de-portzamparc"],["典藏：徐亞英親訪蘇州灣大劇院","https://artouch.com/art-news/content-127526.html"],["位置","https://mapcarta.com/N12539504152"]]
+},
+{
+ "id": "valladolid",
+ "extension": true,
+ "region": "歐洲",
+ "type": "音樂與劇場",
+ "city": "瓦拉多利德・西班牙",
+ "title": "米格爾・德利貝斯文化中心",
+ "native": "Centro Cultural Miguel Delibes · Sala Sinfónica",
+ "year": "2007",
+ "architect": "Ricardo Bofill",
+ "coords": [
+  41.643889,
+  -4.755833
+ ],
+ "map": "Centro Cultural Miguel Delibes, Avenida del Real Valladolid 2, Valladolid, Spain",
+ "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Interior_del_Auditorio_de_Valladolid_en_el_Centro_Cultural_Miguel_Delibes.jpg/960px-Interior_del_Auditorio_de_Valladolid_en_el_Centro_Cultural_Miguel_Delibes.jpg",
+ "imageSource": "Rastrojo｜Wikimedia Commons・CC BY-SA 4.0",
+ "imagePage": "https://commons.wikimedia.org/wiki/File:Interior_del_Auditorio_de_Valladolid_en_el_Centro_Cultural_Miguel_Delibes.jpg",
+ "desc": "由里卡多・波菲設計的文化中心，包含交響音樂廳、室內樂廳及實驗劇場。依場館官方資料，徐亞英參與交響音樂廳的聲學設計。大廳以橡木為主要室內材料，設有 1,712 個座位，分布於四個樓層。",
+ "observe": "觀看交響音樂廳的木質牆面與分層樓座，以及舞台與觀眾席的關係。柴可夫斯基的同一首協奏曲也可與聖彼得堡演出互相參照；錄音並不能直接比較現場聲學效果。",
+ "tour": {
+  "label": "交響音樂廳｜官方室內照片與介紹",
+  "url": "https://www.centroculturalmigueldelibes.com/congresos-y-eventos/espacios/espacio-1/",
+  "kind": "官方圖文介紹（非 360°）"
+ },
+ "videos": [
+  {
+   "id": "HMqR74B23CE",
+   "url": "https://www.youtube.com/watch?v=HMqR74B23CE&t=340s",
+   "label": "柴可夫斯基 D 大調小提琴協奏曲 Op. 35",
+   "by": "Ellinor D’Melon・Jaime Martín｜卡斯提亞與雷昂交響樂團｜2021.02.05｜第一樂章 5:40、第二樂章 26:52",
+   "kind": "正式音樂會"
+  }
+ ],
+ "architectureVideos": [],
+ "sources": [
+  [
+   "官方：交響音樂廳及徐亞英聲學設計",
+   "https://www.centroculturalmigueldelibes.com/congresos-y-eventos/espacios/espacio-1/"
+  ],
+  [
+   "官方：里卡多・波菲的建築與各廳介紹",
+   "https://www.centroculturalmigueldelibes.com/el-ccmd/elauditorio/"
+  ],
+  [
+   "樂團官方：2021 年線上音樂會",
+   "https://www.oscyl.com/2021/el-primer-concierto-online-de-la-oscyl-sumo-ayer-mas-de-1-200-seguidores-a-traves-del-canal-de-youtube/"
+  ],
+  [
+   "小提琴家：演出資料",
+   "https://ellinordmelon.com/ellinor-dmelon-steps-in-for-james-ehnes/"
+  ],
+  [
+   "照片授權 CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0/"
+  ]
+ ]
+},
+{
+ "id": "stpetersburg",
+ "extension": true,
+ "region": "歐洲",
+ "type": "音樂與劇場",
+ "city": "聖彼得堡・俄羅斯",
+ "title": "聖彼得堡愛樂大廳",
+ "native": "Saint Petersburg Philharmonia · Grand Hall",
+ "year": "1839（原建築）；2007（聲學作品名錄）",
+ "architect": "P. Jacot／C. Rossi（立面）",
+ "coords": [
+  59.936061,
+  30.331481
+ ],
+ "map": "Saint Petersburg Philharmonia Grand Hall, Mikhailovskaya Street 2, Saint Petersburg, Russia",
+ "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Saint_Petersburg_Philharmonia_(the_Grand_Hall).JPG/960px-Saint_Petersburg_Philharmonia_(the_Grand_Hall).JPG",
+ "imageSource": "Ingvar-fed｜Wikimedia Commons・CC BY-SA 3.0",
+ "imagePage": "https://commons.wikimedia.org/wiki/File:Saint_Petersburg_Philharmonia_(the_Grand_Hall).JPG",
+ "desc": "原建築於 1839 年完成，至十九世紀四十年代已成為聖彼得堡的重要音樂活動場所。大廳保留古典柱列、長方形空間與樓座。紀錄片製作團隊的公開作品名錄將聖彼得堡愛樂大廳列為徐亞英 2007 年的聲學作品；目前公開資料未詳述其工程範圍。",
+ "observe": "留意長方形大廳的高天花、側邊柱列、樓座與樂團的配置；並欣賞同一首柴可夫斯基小提琴協奏曲在不同演奏者與不同場館的詮釋。",
+ "tour": {
+  "label": "愛樂大廳｜官方座位圖與介紹",
+  "url": "https://www.philharmonia.spb.ru/en/about/plan/big/",
+  "kind": "官方圖文介紹（非 360°）"
+ },
+ "videos": [
+  {
+   "id": "mOV8vv00acU",
+   "label": "柴可夫斯基 D 大調小提琴協奏曲 Op. 35｜Sergei Krylov",
+   "by": "Vasily Petrenko・Sergei Krylov｜斯維特蘭諾夫國家交響樂團｜2021.12.25",
+   "kind": "正式音樂會（完整節目含協奏曲）"
+  },
+  {
+   "id": "pQJQM31uMkY",
+   "label": "柴可夫斯基 D 大調小提琴協奏曲 Op. 35｜Ravil Islyamov",
+   "by": "Yuri Simonov・Ravil Islyamov｜莫斯科愛樂管弦樂團｜2024.11.15",
+   "kind": "正式音樂會（完整節目含協奏曲）"
+  }
+ ],
+ "architectureVideos": [
+  {
+   "id": "ijfS8oc-OIA",
+   "label": "愛樂大廳導覽：音樂廳與門廳",
+   "by": "聖彼得堡愛樂官方頻道｜俄語",
+   "kind": "官方場館導覽"
+  }
+ ],
+ "sources": [
+  [
+   "紀錄片製作團隊：公開聲學作品名錄（2007）",
+   "https://wabay.tw/collab/tuningarchitecture"
+  ],
+  [
+   "場館官方：大廳歷史（英文）",
+   "https://www.philharmonia.spb.ru/en/about/history/big/"
+  ],
+  [
+   "官方：2021 年音樂會節目",
+   "https://www.philharmonia.spb.ru/afisha/lec?ev_d=25&ev_m=12&ev_y=2021&ev_z="
+  ],
+  [
+   "官方：2024 年大廳音樂會節目",
+   "https://www.philharmonia.spb.ru/en/afisha/grand/pc/pc/pc/pc/pc/pc/?ev_d=15&ev_m=11&ev_y=2024&ev_z="
+  ],
+  [
+   "照片授權 CC BY-SA 3.0",
+   "https://creativecommons.org/licenses/by-sa/3.0/"
+  ]
+ ]
 }
 ];

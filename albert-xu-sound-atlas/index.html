@@ -148,6 +148,7 @@ a.atlas-label:active,.paris-label a:active{background:#f1d4ae}
 #evian .series-chapter:hover{background:#e6eae2;text-decoration:none}
 #evian .series-chapter:hover .series-label{text-decoration:underline;text-underline-offset:3px}
 @media(max-width:460px){#evian .series-head{grid-template-columns:96px minmax(0,1fr);gap:10px;padding:10px}#evian .series-chapter{padding:10px 8px;gap:6px;grid-template-columns:1.2rem minmax(0,1fr) auto}}
+#extensions{margin-top:42px;scroll-margin-top:88px}.extension-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}.extension-links a{color:#f0e2be;text-decoration:underline;text-underline-offset:3px}.extension-links a:focus-visible{outline:2px solid currentColor;outline-offset:4px}
 </style>
 </head>
 <body>
@@ -209,27 +210,28 @@ a.atlas-label:active,.paris-label a:active{background:#f1d4ae}
    </div>
    <div class="cover-map-note"><span><i></i> 紅色定位標記・點名稱參訪</span><a href="https://www.naturalearthdata.com/about/terms-of-use/" target="_blank" rel="noopener noreferrer">地理底圖：Natural Earth</a></div>
   </div>
-  <div class="actions cover-actions"><a class="btn primary" href="#atlas">開始十二站巡禮</a><a class="btn secondary" href="https://360viewtour.npac-weiwuying.org/" target="_blank" rel="noopener noreferrer">衛武營 360° 實景</a></div>
+  <div class="actions cover-actions"><a class="btn primary" href="#atlas">開始十二站巡禮</a><a class="btn secondary" href="https://360viewtour.npac-weiwuying.org/" target="_blank" rel="noopener noreferrer">衛武營 360° 實景</a><a class="btn secondary" href="#extensions" data-cover-venue="valladolid">延伸兩站</a></div><div class="extension-links"><a href="#valladolid" data-cover-venue="valladolid">西班牙・米格爾・德利貝斯文化中心</a><a href="#stpetersburg" data-cover-venue="stpetersburg">俄羅斯・聖彼得堡愛樂大廳</a></div>
  </div>
 </section>
 <section class="wrap atlas" id="atlas">
-<div class="sectionhead"><div><h2>虛擬參訪地點</h2><p>由東亞至歐洲，探索十二處建築與相關地點；每站附有手繪風國家位置圖與附近城市圖。</p></div></div>
+<div class="sectionhead"><div><h2>虛擬參訪地點</h2><p>由東亞至歐洲，探索原十二處建築與相關地點，另有兩站延伸參訪；每站附有手繪風國家位置圖與附近城市圖。</p></div></div>
 <div class="search"><div class="filters" aria-label="場所篩選"><button type="button" class="filter" data-filter="全部" aria-pressed="true">全部</button><button type="button" class="filter" data-filter="歐洲" aria-pressed="false">歐洲</button><button type="button" class="filter" data-filter="亞洲" aria-pressed="false">亞洲</button><button type="button" class="filter" data-filter="音樂與劇場" aria-pressed="false">音樂廳與劇院</button><button type="button" class="filter" data-filter="360" aria-pressed="false">360° 導覽</button></div><input type="search" id="query" placeholder="搜尋場館、城市、建築師…" aria-label="搜尋場館、城市、建築師"></div>
 <div id="status" class="statusline" aria-live="polite"></div><div id="venues" class="grid"></div>
+<section id="extensions" aria-labelledby="extension-title"><div class="sectionhead"><div><h2 id="extension-title">延伸參訪｜徐亞英的其他聲學作品</h2><p>走進西班牙與聖彼得堡的音樂廳，欣賞在不同場館演出的柴可夫斯基 D 大調小提琴協奏曲。</p></div></div><div id="extension-venues" class="grid"></div></section>
 <noscript><p>請啟用 JavaScript 顯示場館名錄。</p></noscript>
 </section>
 </main>
 <footer><div class="wrap"><h3>虛擬造訪｜徐亞英的建築聲學作品</h3><p>本頁是個人整理的虛擬參訪連結，並非紀錄片或書籍的官方網站。各站另附公開場館及建築資料出處，依地理區域編排，未引用書中的內文、照片、圖表或聲學分析。</p><p>街景按 Google Maps 公開網址規格，以場館地點座標定位最近可用全景；未確認每一站的全景覆蓋，亦不保證進入室內。影片均連至發佈者或原平台，照片標註來源。如圖片或影片下架，仍可使用場館及地圖連結。</p><p>手繪風格地圖為本頁重新繪製，輪廓與水系基於公共領域的 <a href="https://www.naturalearthdata.com/about/terms-of-use/" target="_blank" rel="noopener noreferrer">Natural Earth</a> 地理資料，城市位置為約略定位，紅色標記為參訪地點。</p><p>資料查閱：2026-12-30。</p><a class="back" href="#top">回到頁首</a></div></footer>
-<script src="data.js?v=6cf488e-20270101"></script>
+<script src="data.js?v=1b9b8a1-20270101"></script>
 <script>
-const root=document.getElementById('venues'),query=document.getElementById('query'),status=document.getElementById('status');
+const root=document.getElementById('venues'),extensionRoot=document.getElementById('extension-venues'),extensionSection=document.getElementById('extensions'),query=document.getElementById('query'),status=document.getElementById('status');
 const esc=s=>String(s??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
 const yt=id=>'https://www.youtube.com/watch?v='+id;
 const thumb=id=>'https://i.ytimg.com/vi/'+id+'/hqdefault.jpg';
 const attr='target="_blank" rel="noopener noreferrer"';
 const btn=(url,name,cls='')=>'<a class="btn '+cls+'" href="'+esc(url)+'" '+attr+'>'+esc(name)+'</a>';
 let filter='全部';
-const geographicOrder=['weiwuying','suzhou','miho','luxembourg','metz','lavilette','louvre','georgev','evian','villefavard','bordeaux','montpellier'];
+const geographicOrder=['weiwuying','suzhou','miho','luxembourg','metz','lavilette','louvre','georgev','evian','villefavard','bordeaux','montpellier','valladolid','stpetersburg'];
 const orderedVenues=[...venues].sort((a,b)=>geographicOrder.indexOf(a.id)-geographicOrder.indexOf(b.id));
 
 const geoNotes={
@@ -244,7 +246,9 @@ const geoNotes={
  bordeaux:{country:"法國西南部：波爾多、巴黎、南特、土魯斯、馬賽等",nearby:"拉羅歇爾、昂古萊姆、利布爾訥、貝爾熱拉克、阿爾卡雄及比斯開灣"},
  villefavard:{country:"法國中部：維勒法瓦爾、巴黎、里昂、波爾多等",nearby:"利摩日、普瓦捷、昂古萊姆、沙托魯、蓋雷"},
  miho:{country:"日本：滋賀縣、東京、札幌、廣島、福岡等",nearby:"京都、大津、琵琶湖、大阪、神戶、奈良、名古屋"},
- suzhou:{country:"中國東部：蘇州、上海、北京、西安、成都、昆明、廣州等",nearby:"太湖、長江、上海、南京、常州、無錫、杭州、寧波、蘇州市區"}
+ suzhou:{country:"中國東部：蘇州、上海、北京、西安、成都、昆明、廣州等",nearby:"太湖、長江、上海、南京、常州、無錫、杭州、寧波、蘇州市區"},
+ valladolid:{country:"西班牙本土：瓦拉多利德、馬德里、巴塞隆納、畢爾包、瓦倫西亞、塞維亞等",nearby:"萊昂、布哥斯、薩拉曼卡、塞哥維亞、帕倫西亞、薩莫拉、阿維拉、馬德里"},
+ stpetersburg:{country:"俄羅斯：聖彼得堡、莫斯科、喀山、葉卡捷琳堡、新西伯利亞、伊爾庫次克、雅庫次克、海參崴",nearby:"芬蘭赫爾辛基、愛沙尼亞塔林、拉脫維亞里加、維堡、彼得羅扎沃茨克、大諾夫哥羅德、普斯科夫、莫斯科"}
 };
 function mapFigure(v){
  const base='maps/'+esc(v.id);
@@ -266,18 +270,20 @@ function card(v){
   const group='<div class="architecture-series" role="group" aria-labelledby="evian-series-title"><div class="series-head"><div class="thumb"><img loading="lazy" src="'+esc(thumb(series[0].id))+'" alt="" onerror="this.remove()"></div><div><div class="kind">官方建築訪談系列</div><b id="evian-series-title">穀倉音樂廳的建築故事</b><small>Les Mélèzes 官方頻道｜全 6 集・約 23 分鐘</small></div></div><ol class="series-chapters">'+chapters+'</ol></div>';
   return '<div class="media-title" id="evian-architecture">建築與場館介紹</div><div class="video-list">'+group+videoCards(other)+'</div>';
  };
- const media=v.architectureVideos?mediaSection("正式音樂會與演出選段",v.videos)+architectureSection(v.architectureVideos)+(v.festivalVideos?mediaSection("音樂節精華與介紹",v.festivalVideos):""):mediaSection("影片與參訪",v.videos);
+ const media=v.extension?mediaSection("正式音樂會與演出選段",v.videos)+(v.architectureVideos?.length?architectureSection(v.architectureVideos):""):v.architectureVideos?mediaSection("正式音樂會與演出選段",v.videos)+architectureSection(v.architectureVideos)+(v.festivalVideos?mediaSection("音樂節精華與介紹",v.festivalVideos):""):mediaSection("影片與參訪",v.videos);
  return '<article class="venue" id="'+esc(v.id)+'"><div class="venue-media"><img loading="lazy" alt="'+esc(v.title)+'的場館照片" src="'+esc(v.image)+'" '+(first?'data-fallback="'+esc(thumb(first.id))+'" onerror="if(this.dataset.fallback){this.src=this.dataset.fallback;this.dataset.fallback=\'\';this.closest(\'.venue-media\').querySelector(\'.photo-source\').hidden=true}else{this.remove()}"':'onerror="this.remove()"')+'><a class="photo-source" href="'+esc(v.imagePage)+'" '+attr+'>'+esc(v.imageSource)+'</a></div><div class="venue-content"><div class="location"><span>'+esc(v.city)+'</span><span>'+esc(v.type)+'</span></div><div><h3>'+esc(v.title)+'</h3><span class="native">'+esc(v.native)+'</span></div>'+(v.year||v.architect?'<div class="meta">'+(v.year?'<b>'+esc(v.year)+'</b>　':'')+esc(v.architect)+'</div>':'')+'<p class="desc">'+esc(v.desc)+'</p>'+mapFigure(v)+'<div class="look"><b>觀察重點</b>　'+esc(v.observe)+'</div><div class="venuebuttons">'+(!v.noPano?btn(street,'Google 街景'):'')+btn(map,'Google 地圖')+(v.tour?btn(v.tour.url,v.tour.label,'tourbutton'):'')+(v.extraTours?v.extraTours.map(x=>btn(x.url,x.label,'tourbutton')).join(''):'')+'</div>'+(v.tour?'<div class="tournote">'+esc(v.tour.kind)+'</div>':'')+(v.noPano?'<div class="tournote">尚未確認 Google 街景涵蓋此處；請使用地圖、影片及建築照片。</div>':'')+media+'<details class="source"><summary>場館資料與出處</summary><ul>'+v.sources.map(([label,url])=>'<li><a href="'+esc(url)+'" '+attr+'>'+esc(label)+'</a></li>').join('')+'</ul></details></div></article>';
 }
 function render(){
  const term=query.value.trim().toLowerCase();
  const visible=orderedVenues.filter(v=>(filter==='全部'||v.region===filter||v.type===filter||(filter==='360'&& v.tour?.kind.startsWith('官方 360')))&&(!term||[v.title,v.native,v.city,v.architect,v.desc,v.type,...[...v.videos,...(v.architectureVideos||[]),...(v.festivalVideos||[])].map(x=>x.label)].join(' ').toLowerCase().includes(term)));
  status.textContent='顯示 '+visible.length+' / '+venues.length+' 處場景';
- root.innerHTML=visible.length?visible.map(card).join(''):'<div class="empty">沒有符合的場所，請更換關鍵字或篩選條件。</div>';
+ const main=visible.filter(v=>!v.extension),extras=visible.filter(v=>v.extension);
+ root.innerHTML=main.map(card).join('')||(!visible.length?'<div class="empty">沒有符合的場所，請更換關鍵字或篩選條件。</div>':'');
+ extensionRoot.innerHTML=extras.map(card).join(''); extensionSection.hidden=!extras.length;
 }
 document.querySelectorAll('.filter').forEach(b=>b.addEventListener('click',()=>{filter=b.dataset.filter;document.querySelectorAll('.filter').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));render()}));
 
-root.addEventListener('click',event=>{
+document.getElementById('atlas').addEventListener('click',event=>{
  const button=event.target.closest('[data-map-mode]');
  if(!button)return;
  const figure=button.closest('[data-venue-map]');
