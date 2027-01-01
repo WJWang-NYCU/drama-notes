@@ -136,6 +136,36 @@ const venues = [
    "label": "柴可夫斯基 D 大調小提琴協奏曲 Op. 35",
    "by": "Ellinor D’Melon・Jaime Martín｜卡斯提亞與雷昂交響樂團｜2021.02.05｜第一樂章 5:40、第二樂章 26:52",
    "kind": "正式音樂會"
+  },
+  {
+   "id": "e8o0aRgdOxE",
+   "label": "莫札特：第21號鋼琴協奏曲 K. 467",
+   "by": "Javier Perianes 自彈自指｜卡斯提亞與雷昂交響樂團官方錄影｜2021 主廳｜完整三樂章",
+   "kind": "正式音樂會"
+  },
+  {
+   "id": "QkpQakZS9N0",
+   "label": "海頓：D 大調第11號鋼琴協奏曲 Hob. XVIII:11",
+   "by": "Iván Martín、Víctor Pablo Pérez｜卡斯提亞與雷昂交響樂團｜2020.09.24",
+   "kind": "正式音樂會"
+  },
+  {
+   "id": "_CSMnaBlQKM",
+   "label": "Lorenzo Palomo：《Fulgores》",
+   "by": "Ana Valderrama（小提琴）、Rafael Aguirre（古典吉他）、Jesús López Cobos｜卡斯提亞與雷昂交響樂團｜2016.05.12",
+   "kind": "正式音樂會"
+  },
+  {
+   "id": "DRb6bbcowzs",
+   "label": "荀貝格：第一號室內交響曲 Op. 9",
+   "by": "Nuno Coelho｜卡斯提亞與雷昂交響樂團官方錄影｜2020.11",
+   "kind": "正式音樂會"
+  },
+  {
+   "id": "uQ8jXM6d7eU",
+   "label": "Ravi Shankar：交響曲",
+   "by": "Shubhendra Rao（西塔琴）、David Murphy｜卡斯提亞與雷昂交響樂團｜2020.12.05 主廳",
+   "kind": "正式音樂會"
   }
  ],
  "architectureVideos": [],
@@ -199,6 +229,36 @@ const venues = [
    "label": "柴可夫斯基 D 大調小提琴協奏曲 Op. 35｜Ravil Islyamov",
    "by": "Yuri Simonov・Ravil Islyamov｜莫斯科愛樂管弦樂團｜2024.11.15",
    "kind": "正式音樂會（完整節目含協奏曲）"
+  },
+  {
+   "id": "NJ2syVt2gnc",
+   "label": "Nikolai Lugansky 鋼琴獨奏會（2025）",
+   "by": "貝多芬《暴風雨》、舒曼《維也納狂歡節》、拉赫曼尼諾夫、李斯特｜聖彼得堡愛樂官方｜2025.03.01",
+   "kind": "正式鋼琴獨奏會"
+  },
+  {
+   "id": "TBhSiKIuCw8",
+   "label": "Nikolai Lugansky 鋼琴獨奏會（2024）",
+   "by": "孟德爾頌《無言歌》、蕭邦夜曲與第四號敘事曲、拉赫曼尼諾夫、華格納｜聖彼得堡愛樂官方｜2024.04.20",
+   "kind": "正式鋼琴獨奏會"
+  },
+  {
+   "id": "zMjLm_ZqA3U",
+   "label": "Boris Berezovsky 鋼琴獨奏會",
+   "by": "貝多芬第7至11號奏鳴曲（含《悲愴》）、李亞普諾夫、巴拉基列夫｜聖彼得堡愛樂官方｜2024.02.24",
+   "kind": "正式鋼琴獨奏會"
+  },
+  {
+   "id": "nKf7LKurAx8",
+   "label": "德弗札克：B 小調大提琴協奏曲 Op. 104",
+   "by": "Pablo Ferrández、Nikolai Alexeev｜medici.tv｜2015 柴可夫斯基國際大賽決賽｜2015.06.28",
+   "kind": "正式音樂會選段"
+  },
+  {
+   "id": "QfkQt0gSiJI",
+   "label": "蕭士塔高維契：第一號大提琴協奏曲 Op. 107",
+   "by": "Andrei Ionuț Ioniță、Nikolai Alexeev｜medici.tv｜2015 柴可夫斯基國際大賽冠軍演出｜2015.06.28",
+   "kind": "正式音樂會選段"
   }
  ],
  "architectureVideos": [
