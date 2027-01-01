@@ -320,4 +320,469 @@ const venues = [
   ]
  ]
 }
+,
+{
+  "id": "rio",
+  "region": "南美洲",
+  "city": "里約熱內盧・巴西",
+  "title": "里約熱內盧藝術城",
+  "native": "Cidade das Artes · Grande Sala",
+  "year": "2013",
+  "architect": "Christian de Portzamparc",
+  "coords": [
+    -22.99912,
+    -43.3658
+  ],
+  "map": "Cidade das Artes, Av. das Américas 5300, Barra da Tijuca, Rio de Janeiro, Brazil",
+  "image": "https://www.riofilmcommission.com/wp-content/uploads/2022/01/grandesalacidadedasartes3.jpg",
+  "imageSource": "Rio Film Commission｜主廳",
+  "imagePage": "https://www.riofilmcommission.com/en/locations/grand-room-cidade-das-artes/",
+  "desc": "藝術城位於巴拉達蒂茹卡，建築像一座架高於公園的大型露臺。主廳可因應交響樂、歌劇及其他演出改變配置，觀眾席由多層塔狀包廂圍繞。波宗巴克與 Xu Acoustique、Acústica & Sônica 合作；紀錄片公開名錄亦列為徐亞英作品。",
+  "observe": "比較主廳包廂的塔狀構造、木質反射面和舞台配置，與盧森堡愛樂及衛武營不同的空間形式。",
+  "tour": {
+    "label": "大音樂廳｜官方室內照片",
+    "url": "https://www.riofilmcommission.com/en/locations/grand-room-cidade-das-artes/",
+    "kind": "場館或建築圖文（非 360°）"
+  },
+  "videos": [
+    {
+      "id": "oOpKDASqLT8",
+      "label": "Guerra-Peixe／Clóvis Pereira：《Mourão》",
+      "by": "巴西交響樂團 OSB・Roberto Minczuk｜2014.03.17 樂季開幕",
+      "kind": "正式音樂會選段"
+    },
+    {
+      "id": "xNHhSTVpYXU",
+      "label": "蓋希文：《波吉與貝絲》",
+      "by": "巴西交響樂團 OSB・Roberto Minczuk｜2014.03.17 樂季開幕",
+      "kind": "正式音樂會選段"
+    },
+    {
+      "id": "n2npsjy61dc",
+      "label": "Alberto Nepomuceno：〈Batuque〉",
+      "by": "巴西交響樂團 OSB・Roberto Minczuk｜2014.03.17",
+      "kind": "正式音樂會選段"
+    },
+    {
+      "id": "_iSziSMb1vI",
+      "label": "Edino Krieger：新千禧年的帕薩卡利亞",
+      "by": "巴西交響樂團 OSB・Roberto Minczuk｜2014.03.17",
+      "kind": "正式音樂會選段"
+    }
+  ],
+  "sources": [
+    [
+      "波宗巴克建築事務所",
+      "https://www.2portzamparc.com/en/projects/cidade-das-artes-2/"
+    ],
+    [
+      "ArchDaily：聲學團隊與建築圖集",
+      "https://www.archdaily.com/455063/cidade-das-artes-christian-de-portzamparc"
+    ],
+    [
+      "里約市影視委員會：大廳照片",
+      "https://www.riofilmcommission.com/en/locations/grand-room-cidade-das-artes/"
+    ],
+    [
+      "位置",
+      "https://mapcarta.com/W165087587"
+    ],
+    [
+      "紀錄片製作團隊：公開聲學作品名錄",
+      "https://wabay.tw/collab/tuningarchitecture"
+    ]
+  ],
+  "extension": true,
+  "type": "音樂與劇場",
+  "mapExt": "svg"
+},
+{
+  "id": "astana",
+  "region": "亞洲",
+  "city": "阿斯塔納・哈薩克",
+  "title": "哈薩克中央音樂廳",
+  "native": "Central Concert Hall QAZAQSTAN",
+  "year": "2009",
+  "architect": "Manfredi Nicoletti",
+  "coords": [
+    51.12278,
+    71.44167
+  ],
+  "map": "Central Concert Hall Qazaqstan, Astana, Kazakhstan",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Astana-2021-10_-_28.jpg/960px-Astana-2021-10_-_28.jpg",
+  "imageSource": "Vyacheslav Bukharov｜Wikimedia Commons・CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:Astana-2021-10_-_28.jpg",
+  "desc": "藍色玻璃外殼像沙漠中的花瓣。官方大廳介紹指出交響音樂廳最多容納約 3,500 名觀眾，具可調式聲學及反射板。紀錄片公開名錄列為徐亞英 2009 年作品；尚未取得詳列其個人分工的工程文件。",
+  "observe": "觀察大廳的反射板、木質內裝與大尺度樓座；以同一場音樂會的交響樂與哈薩克傳統樂器作對照。",
+  "tour": {
+    "label": "交響音樂廳｜官方大廳技術資料及照片",
+    "url": "https://qazaqconcert.kz/en/hall/bol-soj-koncertnyj-zal",
+    "kind": "場館或建築圖文（非 360°）"
+  },
+  "videos": [
+    {
+      "id": "FOKWKsFOA2Y",
+      "label": "貝多芬：第五號交響曲第四樂章",
+      "by": "哈薩克國立音樂學院交響樂團｜2011 Gala Concert・Aubakirova Music Hub",
+      "kind": "正式音樂會選段"
+    },
+    {
+      "id": "a6KxJgnX83Q",
+      "label": "Turan Ensemble：〈Qazaq Eli〉",
+      "by": "哈薩克國立音樂學院 2011 Gala Concert｜民族器樂演出",
+      "kind": "正式音樂會選段"
+    },
+    {
+      "id": "0z4JenWx_os",
+      "label": "Javid Samadov：穆斯林・馬戈馬耶夫七十週年紀念音樂會",
+      "by": "Astana Orchestra・Alexander Belyakov｜2012 館內紀念演出",
+      "kind": "正式音樂會選段"
+    }
+  ],
+  "architectureVideos": [
+    {
+      "url": "https://vimeo.com/253969608",
+      "label": "中央音樂廳建築紀錄",
+      "by": "建築及多用途廳配置｜Vimeo",
+      "kind": "建築影片"
+    }
+  ],
+  "sources": [
+    [
+      "官方：場館建築與啟用日期",
+      "https://qazaqconcert.kz/en/visit"
+    ],
+    [
+      "官方：大音樂廳可調聲學",
+      "https://qazaqconcert.kz/en/hall/bol-soj-koncertnyj-zal"
+    ],
+    [
+      "AHEC：木材與建築案例",
+      "https://www.americanhardwood.org/en/examples/case-studies/astana-concert-hall"
+    ],
+    [
+      "位置",
+      "https://en.wikipedia.org/wiki/Kazakhstan_Central_Concert_Hall"
+    ],
+    [
+      "紀錄片製作團隊：公開聲學作品名錄",
+      "https://wabay.tw/collab/tuningarchitecture"
+    ],
+    [
+      "照片授權 CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "extension": true,
+  "type": "音樂與劇場",
+  "mapExt": "svg"
+},
+{
+  "id": "shangyin",
+  "region": "亞洲",
+  "city": "上海・中國",
+  "title": "上海音樂學院・上音歌劇院",
+  "native": "Shangyin Opera House",
+  "year": "2019",
+  "architect": "Christian de Portzamparc／同濟建築設計",
+  "coords": [
+    31.21643,
+    121.45073
+  ],
+  "map": "上音歌剧院, 上海市徐汇区汾阳路6号, 中国",
+  "noPano": true,
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Shangyin_Opera_House_(20191021081912).jpg/960px-Shangyin_Opera_House_(20191021081912).jpg",
+  "imageSource": "N509FZ｜Wikimedia Commons・CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:Shangyin_Opera_House_(20191021081912).jpg",
+  "desc": "位於上海音樂學院附近，波宗巴克以多個量體回應街區尺度，設計約 1,200 席歌劇廳與排演空間。建築項目資料列有 Xu Acoustique 與 Theatre Projects；紀錄片名錄也收錄此作品。",
+  "observe": "從古典吉他與管弦樂團的現場演奏觀察舞台與觀眾席，並比較歌劇院與純交響音樂廳的用途。",
+  "tour": {
+    "label": "歌劇院｜建築圖集及室內照片",
+    "url": "https://www.archdaily.com/934658/shangyin-opera-house-christian-de-portzamparc",
+    "kind": "場館或建築圖文（非 360°）"
+  },
+  "videos": [
+    {
+      "id": "pJ-oACkZCIo",
+      "label": "Yamandu Costa：〈Ilhas Concertantes〉吉他協奏曲",
+      "by": "演奏者頻道｜2024 第39屆上海之春國際音樂節",
+      "kind": "正式音樂會選段"
+    },
+    {
+      "id": "L134rIjqEoo",
+      "label": "Yamandu Costa：〈Serelepe〉",
+      "by": "演奏者頻道｜2024 上海之春・上音歌劇院",
+      "kind": "正式音樂會選段"
+    }
+  ],
+  "sources": [
+    [
+      "ArchDaily：建築及聲學團隊",
+      "https://www.archdaily.com/934658/shangyin-opera-house-christian-de-portzamparc"
+    ],
+    [
+      "位置及照片",
+      "https://commons.wikimedia.org/wiki/Category:Shangyin_Opera_House"
+    ],
+    [
+      "紀錄片製作團隊：公開聲學作品名錄",
+      "https://wabay.tw/collab/tuningarchitecture"
+    ],
+    [
+      "照片授權 CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "extension": true,
+  "type": "音樂與劇場",
+  "mapExt": "svg"
+},
+{
+  "id": "shanghai-oriental",
+  "region": "亞洲",
+  "city": "上海・中國",
+  "title": "上海東方藝術中心",
+  "native": "Shanghai Oriental Art Center",
+  "year": "2005",
+  "architect": "Paul Andreu",
+  "coords": [
+    31.22488,
+    121.53697
+  ],
+  "map": "上海东方艺术中心, 上海市浦东新区丁香路425号, 中国",
+  "noPano": true,
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/SHOAC_Concert_Hall_(20151003191328).jpg/960px-SHOAC_Concert_Hall_(20151003191328).jpg",
+  "imageSource": "N509FZ｜Wikimedia Commons・CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:SHOAC_Concert_Hall_(20151003191328).jpg",
+  "desc": "浦東的文化中心由五個圓形量體組成，俯瞰宛如蝴蝶蘭，容納音樂廳、歌劇廳、演奏廳與展覽空間。紀錄片公開名錄列為徐亞英 2005 年聲學作品，具體工程分工尚待進一步考證。",
+  "observe": "欣賞交響樂與民族器樂的館內錄影，留意舞台、觀眾席及不同類型音樂的空間配置。",
+  "tour": {
+    "label": "官方場館建築介紹",
+    "url": "https://english.shanghai.gov.cn/en-Theaters/20231207/37bb1a0d63ca4dffa199ebaa06c66ff1.html",
+    "kind": "場館或建築圖文（非 360°）"
+  },
+  "videos": [
+    {
+      "id": "IQVmxXSuAkY",
+      "label": "哈薩克民族音樂 Gala Concert（第二部分）",
+      "by": "Kurmangazy 哈薩克國立音樂學院民族樂器樂團｜2016 上海東方藝術中心",
+      "kind": "館內演出錄影"
+    },
+    {
+      "id": "kOoy4Ch3IRE",
+      "label": "葛濟夫與馬林斯基劇院樂團",
+      "by": "2024 上海東方藝術中心｜演出紀錄",
+      "kind": "館內演出選段"
+    }
+  ],
+  "architectureVideos": [
+    {
+      "id": "Rml-6iouI6Y",
+      "label": "BBC 交響樂團上海巡演",
+      "by": "上海之春國際音樂節｜媒體報導",
+      "kind": "演出現場報導"
+    }
+  ],
+  "sources": [
+    [
+      "上海市政府英文網：場館與建築",
+      "https://english.shanghai.gov.cn/en-Theaters/20231207/37bb1a0d63ca4dffa199ebaa06c66ff1.html"
+    ],
+    [
+      "龐畢度中心：Paul Andreu 的場館設計圖",
+      "https://www.centrepompidou.fr/en/ressources/oeuvre/JRkDfvH"
+    ],
+    [
+      "位置",
+      "https://mapcarta.com/W43927310"
+    ],
+    [
+      "紀錄片製作團隊：公開聲學作品名錄",
+      "https://wabay.tw/collab/tuningarchitecture"
+    ],
+    [
+      "照片授權 CC BY-SA 4.0",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  ],
+  "extension": true,
+  "type": "音樂與劇場",
+  "mapExt": "svg"
+},
+{
+  "id": "macao",
+  "region": "亞洲",
+  "city": "澳門・中國",
+  "title": "澳門文化中心",
+  "native": "Macao Cultural Centre · Grand Auditorium",
+  "year": "1999（開館）；1997（聲學名錄）",
+  "architect": "Irene Ó／Bruno Soares",
+  "coords": [
+    22.18895,
+    113.55547
+  ],
+  "map": "Macao Cultural Centre, Avenida Dr. Sun Yat-Sen, Macau, China",
+  "image": "https://www.ccm.gov.mo/img/ccm/pica-l/2d161cbc-775b-4a18-b510-d3ad590db42e.jpg",
+  "imageSource": "澳門文化中心官方",
+  "imagePage": "https://www.ccm.gov.mo/en/venue/75003",
+  "desc": "綜合劇院約 1,080 席，設有專門的聲學反射罩、可動天花板及可轉換的樂池，容納歌劇、芭蕾和交響音樂。紀錄片名錄列為徐亞英 1997 年聲學作品；場館於 1999 年正式啟用。",
+  "observe": "看劇院反射罩、舞台與座席，並聆聽澳門中樂團民族器樂的響應。",
+  "tour": {
+    "label": "綜合劇院｜官方室內照片與聲學設備",
+    "url": "https://www.ccm.gov.mo/en/venue/75003",
+    "kind": "場館或建築圖文（非 360°）"
+  },
+  "videos": [
+    {
+      "id": "ODA6SjbPIcs",
+      "label": "齊・寶力高：〈神馬〉（呼麥、馬頭琴與樂隊）",
+      "by": "澳門中樂團官方｜《草原狂想》新春音樂會",
+      "kind": "正式音樂會選段"
+    },
+    {
+      "id": "wvwdXOx0hAg",
+      "label": "《火樹銀花》音樂會精彩回顧",
+      "by": "澳門中樂團官方｜2024.12.01 綜合劇院",
+      "kind": "官方館內演出精華"
+    },
+    {
+      "url": "https://www.rthk.hk/radio/radio4/programme/concerton4/episode/1076488?lang=en",
+      "label": "澳門樂團音樂會（香港電台第四台）",
+      "by": "2025.03.07 綜合劇院錄音｜音訊重溫，非影像",
+      "kind": "正式音樂會廣播錄音"
+    }
+  ],
+  "sources": [
+    [
+      "官方：綜合劇院與聲學設備",
+      "https://www.ccm.gov.mo/en/venue/75003"
+    ],
+    [
+      "官方：場館歷史及建築師",
+      "https://www.ccm.gov.mo/en/aboutus"
+    ],
+    [
+      "建築師作品資料",
+      "https://obsarquitectos.org/portfolio/1999-macau-cultural-center/"
+    ],
+    [
+      "位置",
+      "https://mapcarta.com/W192179917"
+    ],
+    [
+      "紀錄片製作團隊：公開聲學作品名錄",
+      "https://wabay.tw/collab/tuningarchitecture"
+    ]
+  ],
+  "extension": true,
+  "type": "音樂與劇場",
+  "mapExt": "svg"
+},
+{
+  "id": "barcelona-tnc",
+  "region": "歐洲",
+  "city": "巴塞隆納・西班牙",
+  "title": "加泰隆尼亞國家劇院",
+  "native": "Teatre Nacional de Catalunya · Sala Gran",
+  "year": "1998（聲學作品名錄）",
+  "architect": "Ricardo Bofill",
+  "coords": [
+    41.39995,
+    2.18575
+  ],
+  "map": "Teatre Nacional de Catalunya, Plaça de les Arts 1, Barcelona, Spain",
+  "image": "https://www.tnc.cat/img-tnc-cat/uploads/2025-06/imatge-sala-gran.jpg",
+  "imageSource": "Teatre Nacional de Catalunya 官方｜Sala Gran",
+  "imagePage": "https://www.tnc.cat/en/building-and-venues",
+  "desc": "波菲以古希臘神殿般的柱列和屋頂構成劇院外觀，內部配置大、小劇場以及實驗劇場。建築事務所作品資料標明聲學顧問為 Xu；紀錄片名錄亦有收錄。",
+  "observe": "比較同為波菲設計的瓦拉多利德文化中心，觀察大劇場的扇形座席及舞台與戲劇表演的關係。",
+  "tour": {
+    "label": "大劇場 Sala Gran｜官方室內照片及座位圖",
+    "url": "https://www.tnc.cat/en/building-and-venues",
+    "kind": "場館或建築圖文（非 360°）"
+  },
+  "videos": [
+    {
+      "id": "SPAgemiA0w0",
+      "label": "Annus Irritabilis #SR｜音樂與戲劇跨界演出",
+      "by": "加泰隆尼亞高等音樂學校 ESMUC 樂團・Francesc Prat｜2018.12.04 大劇場",
+      "kind": "正式舞台演出錄影"
+    },
+    {
+      "id": "ixMCFMQxkaA",
+      "label": "《Ànima》音樂劇",
+      "by": "2024 加泰隆尼亞國家劇院大劇場｜舞台演出畫面",
+      "kind": "音樂劇選段"
+    }
+  ],
+  "sources": [
+    [
+      "官方：建築及三個劇場",
+      "https://www.tnc.cat/en/building-and-venues"
+    ],
+    [
+      "波菲建築團隊作品資料：聲學 Xu",
+      "https://divisare.com/projects/256272-ricardo-bofill-taller-de-arquitectura-teatre-nacional-de-catalunya"
+    ],
+    [
+      "位置",
+      "https://mapcarta.com/25260164"
+    ],
+    [
+      "紀錄片製作團隊：公開聲學作品名錄",
+      "https://wabay.tw/collab/tuningarchitecture"
+    ]
+  ],
+  "extension": true,
+  "type": "音樂與劇場",
+  "mapExt": "svg"
+},
+{
+  "id": "casablanca",
+  "region": "非洲",
+  "city": "卡薩布蘭卡・摩洛哥",
+  "title": "卡薩布蘭卡大劇院",
+  "native": "CasArts · Grand Théâtre de Casablanca",
+  "year": "2009–2020（建築項目）",
+  "architect": "Christian de Portzamparc／Rachid Andaloussi",
+  "coords": [
+    33.59106,
+    -7.6196
+  ],
+  "map": "Grand Théâtre de Casablanca, Place Mohammed V, Casablanca, Morocco",
+  "image": "https://andaloussirachid.com/wp-content/uploads/2021/02/003-4.jpg",
+  "imageSource": "Atelier Rachid Andaloussi｜建築項目圖",
+  "imagePage": "https://andaloussirachid.com/?us_portfolio=grand-theatre-de-casablanca",
+  "desc": "位於穆罕默德五世廣場，建築像一座由多個展演空間組成的文化麥地那。建築資料列出 Xu Acoustique 負責室內聲學調整。依 2026 年 12 月當地媒體報導，劇院尚未正式迎來觀眾，因此此站先作建築參訪。",
+  "observe": "從建築師的項目圖集觀察可變換舞台、室內廳與公共空間；尚無可核實的館內音樂會錄影。",
+  "tour": {
+    "label": "場館建築與室內照片",
+    "url": "https://andaloussirachid.com/?us_portfolio=grand-theatre-de-casablanca",
+    "kind": "場館或建築圖文（非 360°）"
+  },
+  "videos": [],
+  "mediaNote": "截至 2026 年 12 月報導，尚未正式開放演出；暫不提供音樂會連結。",
+  "architectureVideos": [],
+  "sources": [
+    [
+      "波宗巴克：建築計畫與日期",
+      "https://www.2portzamparc.com/en/projects/great-theater-of-casablanca/"
+    ],
+    [
+      "d’architectures：Xu Acoustique 分工",
+      "https://www.darchitectures.com/magazine/projets/par-les-archis/5295-casarts-grand-theatre-de-casablanca.html"
+    ],
+    [
+      "Le360：2026.12.06 尚未開放報導",
+      "https://en.le360.ma/culture/seven-years-after-completion-casablancas-grand-theater-remains-closed-despite-mad-27-million-in_OBCXA73LW5D7PD2AFOXKYCY2AQ/"
+    ],
+    [
+      "紀錄片製作團隊：公開聲學作品名錄",
+      "https://wabay.tw/collab/tuningarchitecture"
+    ]
+  ],
+  "extension": true,
+  "type": "音樂與劇場",
+  "mapExt": "svg"
+}
 ];
