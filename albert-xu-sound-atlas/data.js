@@ -166,6 +166,24 @@ const venues = [
    "label": "Ravi Shankar：交響曲",
    "by": "Shubhendra Rao（西塔琴）、David Murphy｜卡斯提亞與雷昂交響樂團｜2020.12.05 主廳",
    "kind": "正式音樂會"
+  },
+  {
+   "id": "s8MQwMh0pTY",
+   "label": "Dora Pejačević：〈悲傷〉（Dolor, Op. 17）",
+   "by": "Diego Fernández Magdaleno｜2022.09.30 米格爾・德利貝斯文化中心室內樂廳",
+   "kind": "室內樂廳｜正式鋼琴獨奏"
+  },
+  {
+   "id": "5f0qTf3db-8",
+   "label": "Encarnación López de Arenosa：〈秋日圓舞曲〉",
+   "by": "Diego Fernández Magdaleno｜2022.09.30 米格爾・德利貝斯文化中心室內樂廳",
+   "kind": "室內樂廳｜正式鋼琴獨奏"
+  },
+  {
+   "id": "HVELNaFwGsg",
+   "label": "Joaquín Díaz：〈Gerineldo〉",
+   "by": "Diego Fernández Magdaleno｜2022.09.30 米格爾・德利貝斯文化中心室內樂廳",
+   "kind": "室內樂廳｜正式鋼琴獨奏"
   }
  ],
  "architectureVideos": [],
@@ -185,6 +203,10 @@ const venues = [
   [
    "小提琴家：演出資料",
    "https://ellinordmelon.com/ellinor-dmelon-steps-in-for-james-ehnes/"
+  ],
+  [
+   "官方：2022 年 9 月 30 日室內樂廳鋼琴獨奏會",
+   "https://www.centroculturalmigueldelibes.com/evento/recital-piano/"
   ],
   [
    "照片授權 CC BY-SA 4.0",
@@ -217,6 +239,12 @@ const venues = [
   "url": "https://www.philharmonia.spb.ru/en/about/plan/big/",
   "kind": "官方圖文介紹（非 360°）"
  },
+ "extraTours": [
+  {
+   "label": "愛樂大廳｜Google 室內 360° 實景（可旋轉）",
+   "url": "https://www.google.com/maps/place/Sankt-Peterburgskaya+Gosudarstvennaya+Akademicheskaya+Filarmoniya+Im.+D.d.+Shostakovicha/@59.936187,30.3311065,3a,75y,55.06h,90t/data=!3m8!1e1!3m6!1sCIHM0ogKEICAgIDEzODL0gE!2e10!3e11!6shttps:%2F%2Flh3.googleusercontent.com%2Fgpms-cs-s%2FAOkcUvNPYlqZSWEiE-dAWs7sEldbxU_Nj26mfoZDmuASJzSreF8Uw0HhpQGi9M7j7rKGbDjdnmYh4vcBr8dyoe24Fhq6_coi2bBV9kV8aoh9bLLMaz05kGeO5z8fDF4VDjCp6Se0vVlBRg%3Dw900-h600-k-no-pi0-ya55.056654514605405-ro0-fo100!7i7776!8i3888!4m15!1m8!3m7!1s0x46963108dcce708b:0x96a6a1863ddd8d96!2sSankt-Peterburgskaya+Gosudarstvennaya+Akademicheskaya+Filarmoniya+Im.+D.d.+Shostakovicha!8m2!3d59.9359982!4d30.3316422!10e5!16s%2Fm%2F09k52c3!3m5!1s0x46963108dcce708b:0x96a6a1863ddd8d96!8m2!3d59.9359982!4d30.3316422!16s%2Fm%2F09k52c3?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D"
+  }
+ ],
  "videos": [
   {
    "id": "mOV8vv00acU",
