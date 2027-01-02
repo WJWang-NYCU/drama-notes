@@ -726,7 +726,14 @@ const venues = [
       "id": "ixMCFMQxkaA",
       "label": "《Ànima》（靈魂）｜2024 原創加泰隆尼亞語音樂劇",
       "by": "Teatremusical.cat｜劇院提供的首演前舞台影像；1930年代好萊塢，年輕女性追尋動畫創作夢想",
-      "kind": "音樂劇宣傳選輯（非正式演出全程錄音）"
+      "kind": "音樂劇宣傳選輯（非正式演出全程錄音）",
+      "intro": "2024年9月26日於巴塞隆納加泰隆尼亞國家劇院大劇場首演的原創音樂劇，以1930年代末期美國好萊塢動畫電影產業為背景。熱愛繪畫的年輕女子 Greta 前往洛杉磯追尋成為動畫創作者的夢想，卻發現當時女性大多只能從事描線與著色工作。她努力突破性別限制，爭取藝術創作的自由。全劇以加泰隆尼亞語演出，結合現場樂隊、歌唱、舞蹈與大型舞台設計，2025年榮獲七項 Butaca 戲劇獎，包括最佳音樂劇、最佳音樂創作及最佳音響設計。"
+    },
+    {
+      "id": "EXNRTKzN1Vs",
+      "label": "《Amb cor i Ànima》｜55分鐘幕後紀錄片",
+      "by": "Teatremusical.cat｜2025｜創作、排練、首演至最後一場演出及創作團隊訪談｜加泰隆尼亞語資料，字幕未核實",
+      "kind": "完整幕後紀錄片（非全劇錄影）"
     }
   ],
   "sources": [
@@ -757,6 +764,14 @@ const venues = [
     [
       "ESMUC：2018–19 年報，Annus Irritabilis 錄影製作",
       "https://www.esmuc.cat/wp-content/uploads/2021/10/MEMORIA-2018-2019.pdf#page=32"
+    ],
+    [
+      "《Amb cor i Ànima》｜製作方紀錄片介紹",
+      "https://teatremusical.cat/2025/09/09/%E2%96%BAamb-cor-i-anima-sestrena-a-teatremusical-cat/"
+    ],
+    [
+      "2025 Butaca 戲劇獎｜《Ànima》七項得獎",
+      "https://www.europapress.es/catalunya/noticia-musical-anima-lherencia-triunfan-premis-butaca-teatro-20251117220851.html"
     ]
   ],
   "extension": true,
