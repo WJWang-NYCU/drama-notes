@@ -269,7 +269,7 @@ a.atlas-label:active,.paris-label a:active{background:#f1d4ae}
 </section>
 </main>
 <footer><div class="wrap"><h3>關於本頁與資料來源</h3><p>本頁為個人整理的建築聲學虛擬參訪專題，從紀錄片《讓建築歌唱～徐亞英的交響人生》與《殘響：徐亞英建築聲學之道》出發，並延伸探索徐亞英及其聲學團隊參與的其他建築作品。場館介紹與影音連結皆依公開資料獨立整理。</p><p>各站提供建築介紹、地理位置、Google 街景、室內導覽及館內音樂會影片。可旋轉的 360° 室內實景與一般建築照片、導覽影片分別標示，所有影音及照片均附來源。</p><p>手繪風格地圖依據公共領域的 <a href="https://www.naturalearthdata.com/about/terms-of-use/" target="_blank" rel="noopener noreferrer">Natural Earth</a> 地理資料重新繪製，紅色標記代表參訪地點。</p><p>資料查閱：2027-01-02。</p><a class="back" href="#top">回到頁首</a></div></footer>
-<script src="data.js?v=extended-21-20270102"></script>
+<script src="data.js?v=anima-documentary-20270102"></script>
 <script>
 const root=document.getElementById('venues'),extensionRoot=document.getElementById('extension-venues'),extensionSection=document.getElementById('extensions'),query=document.getElementById('query'),status=document.getElementById('status');
 const esc=s=>String(s??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
@@ -339,7 +339,7 @@ function card(v){
  let map='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(v.map);
  let street='https://www.google.com/maps/@?api=1&map_action=pano&viewpoint='+encodeURIComponent(v.coords.join(','));
  let first=v.videos.find(x=>x.id);
- const videoCards=list=>list.map(x=>'<a class="video" href="'+esc(x.url||yt(x.id))+'" '+attr+'><div class="thumb">'+(x.id?'<img loading="lazy" src="'+esc(thumb(x.id))+'" alt="" onerror="this.remove()">':'')+'<span class="play" aria-hidden="true">▶</span></div><div><div class="kind">'+esc(x.kind)+'</div><b>'+esc(x.label)+'</b><small>'+esc(x.by)+'</small></div></a>').join('');
+ const videoCards=list=>list.map(x=>'<a class="video" href="'+esc(x.url||yt(x.id))+'" '+attr+'><div class="thumb">'+(x.id?'<img loading="lazy" src="'+esc(thumb(x.id))+'" alt="" onerror="this.remove()">':'')+'<span class="play" aria-hidden="true">▶</span></div><div><div class="kind">'+esc(x.kind)+'</div><b>'+esc(x.label)+'</b><small>'+esc(x.by)+'</small></div></a>'+(x.intro?'<p class="desc" style="font-size:14px;line-height:1.75;margin:4px 2px 8px">'+esc(x.intro)+'</p>':'')).join('');
  const mediaSection=(title,list)=>'<div class="media-title">'+esc(title)+'</div><div class="video-list">'+videoCards(list)+'</div>';
  const architectureSection=list=>{
   const series=list.filter(x=>x.kind.startsWith("官方建築系列 "));
