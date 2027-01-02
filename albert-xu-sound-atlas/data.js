@@ -348,26 +348,26 @@ const venues = [
     {
       "id": "oOpKDASqLT8",
       "label": "Guerra-Peixe／Clóvis Pereira：《Mourão》",
-      "by": "巴西交響樂團 OSB・Roberto Minczuk｜2014.03.17 樂季開幕",
-      "kind": "正式音樂會選段"
+      "by": "巴西交響樂團 OSB・Roberto Minczuk｜2014.03.17 樂季開幕｜TV Cultura 電視台錄影",
+      "kind": "電視台正式音樂會實錄"
     },
     {
       "id": "xNHhSTVpYXU",
       "label": "蓋希文：《波吉與貝絲》",
-      "by": "巴西交響樂團 OSB・Roberto Minczuk｜2014.03.17 樂季開幕",
-      "kind": "正式音樂會選段"
+      "by": "巴西交響樂團 OSB・Roberto Minczuk｜2014.03.17 樂季開幕｜TV Cultura 電視台錄影",
+      "kind": "電視台正式音樂會實錄"
     },
     {
       "id": "n2npsjy61dc",
       "label": "Alberto Nepomuceno：〈Batuque〉",
-      "by": "巴西交響樂團 OSB・Roberto Minczuk｜2014.03.17",
-      "kind": "正式音樂會選段"
+      "by": "巴西交響樂團 OSB・Roberto Minczuk｜2014.03.17｜TV Cultura 電視台錄影",
+      "kind": "電視台正式音樂會實錄"
     },
     {
       "id": "_iSziSMb1vI",
       "label": "Edino Krieger：新千禧年的帕薩卡利亞",
-      "by": "巴西交響樂團 OSB・Roberto Minczuk｜2014.03.17",
-      "kind": "正式音樂會選段"
+      "by": "巴西交響樂團 OSB・Roberto Minczuk｜2014.03.17｜TV Cultura 電視台錄影",
+      "kind": "電視台正式音樂會實錄"
     }
   ],
   "sources": [
@@ -421,22 +421,22 @@ const venues = [
   },
   "videos": [
     {
+      "id": "qS01oh1M2vk",
+      "label": "Nurgisa Tlendiyev：〈Oz Elim〉",
+      "by": "阿斯塔納市國立學術愛樂交響樂團與室內合唱團・Berik Batyrkhan｜2018 Samgau 音樂會｜Aubakirova Music Hub",
+      "kind": "館內歷史演出實錄（音質未核實）"
+    },
+    {
       "id": "FOKWKsFOA2Y",
       "label": "貝多芬：第五號交響曲第四樂章",
       "by": "哈薩克國立音樂學院交響樂團｜2011 Gala Concert・Aubakirova Music Hub",
-      "kind": "正式音樂會選段"
+      "kind": "館內歷史演出實錄（音質未核實）"
     },
     {
       "id": "a6KxJgnX83Q",
       "label": "Turan Ensemble：〈Qazaq Eli〉",
-      "by": "哈薩克國立音樂學院 2011 Gala Concert｜民族器樂演出",
-      "kind": "正式音樂會選段"
-    },
-    {
-      "id": "0z4JenWx_os",
-      "label": "Javid Samadov：穆斯林・馬戈馬耶夫七十週年紀念音樂會",
-      "by": "Astana Orchestra・Alexander Belyakov｜2012 館內紀念演出",
-      "kind": "正式音樂會選段"
+      "by": "哈薩克國立音樂學院 2011 Gala Concert｜民族器樂演出｜Aubakirova Music Hub",
+      "kind": "館內歷史演出實錄（音質未核實）"
     }
   ],
   "architectureVideos": [
@@ -505,14 +505,14 @@ const venues = [
     {
       "id": "pJ-oACkZCIo",
       "label": "Yamandu Costa：〈Ilhas Concertantes〉吉他協奏曲",
-      "by": "演奏者頻道｜2024 第39屆上海之春國際音樂節",
-      "kind": "正式音樂會選段"
+      "by": "演奏者頻道｜2024 第39屆上海之春國際音樂節｜有錄音、攝影及後製人員署名",
+      "kind": "專業製作的館內音樂會選段"
     },
     {
       "id": "L134rIjqEoo",
       "label": "Yamandu Costa：〈Serelepe〉",
-      "by": "演奏者頻道｜2024 上海之春・上音歌劇院",
-      "kind": "正式音樂會選段"
+      "by": "演奏者頻道｜2024 上海之春・上音歌劇院｜有錄音、攝影及後製人員署名",
+      "kind": "專業製作的館內音樂會選段"
     }
   ],
   "sources": [
@@ -563,16 +563,16 @@ const venues = [
   },
   "videos": [
     {
-      "id": "IQVmxXSuAkY",
-      "label": "哈薩克民族音樂 Gala Concert（第二部分）",
-      "by": "Kurmangazy 哈薩克國立音樂學院民族樂器樂團｜2016 上海東方藝術中心",
-      "kind": "館內演出錄影"
+      "id": "7p8kZGEE_vQ",
+      "label": "布魯克納：第四號交響曲《浪漫》",
+      "by": "上海愛樂樂團・張藝｜2020.07.18 樂季閉幕音樂會｜Amadeus TV 專業影像製作",
+      "kind": "正式音樂會實錄"
     },
     {
-      "id": "kOoy4Ch3IRE",
-      "label": "葛濟夫與馬林斯基劇院樂團",
-      "by": "2024 上海東方藝術中心｜演出紀錄",
-      "kind": "館內演出選段"
+      "id": "IQVmxXSuAkY",
+      "label": "哈薩克民族音樂 Gala Concert（第二部分）",
+      "by": "Kurmangazy 哈薩克國立音樂學院民族樂器樂團｜2016 上海東方藝術中心｜Aubakirova Music Hub",
+      "kind": "館內歷史演出實錄（音質未核實）"
     }
   ],
   "architectureVideos": [
@@ -603,6 +603,14 @@ const venues = [
     [
       "照片授權 CC BY-SA 4.0",
       "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    [
+      "譚盾《佛陀受難曲》｜2019.06.20 音樂廳現場專業錄音（Decca）",
+      "https://www.universalmusic.ca/2023/06/23/world-premiere-recording-of-tan-duns-monumental-buddha-passion-set-for-release-on-august-4/"
+    ],
+    [
+      "《佛陀受難曲》專業錄音評論｜The Classic Review",
+      "https://theclassicreview.com/album-reviews/review-tan-dun-buddha-passion/"
     ]
   ],
   "extension": true,
@@ -634,22 +642,28 @@ const venues = [
   },
   "videos": [
     {
+      "id": "tsWWHTg4-7I",
+      "label": "貝多芬：第三號交響曲《英雄》Op. 55",
+      "by": "澳門樂團・黃屹｜2022.05.15 綜合劇院｜樂團官方錄影・完整四樂章",
+      "kind": "正式音樂會實錄"
+    },
+    {
+      "id": "6kucLGjExaw",
+      "label": "貝多芬：《艾格蒙》序曲 Op. 84",
+      "by": "澳門樂團・黃屹｜2022.05.15 綜合劇院｜樂團官方錄影",
+      "kind": "正式音樂會實錄"
+    },
+    {
       "id": "ODA6SjbPIcs",
       "label": "齊・寶力高：〈神馬〉（呼麥、馬頭琴與樂隊）",
-      "by": "澳門中樂團官方｜《草原狂想》新春音樂會",
+      "by": "澳門中樂團官方｜《草原狂想》新春音樂會｜2025.02.08 綜合劇院",
       "kind": "正式音樂會選段"
     },
     {
       "id": "wvwdXOx0hAg",
       "label": "《火樹銀花》音樂會精彩回顧",
       "by": "澳門中樂團官方｜2024.12.01 綜合劇院",
-      "kind": "官方館內演出精華"
-    },
-    {
-      "url": "https://www.rthk.hk/radio/radio4/programme/concerton4/episode/1076488?lang=en",
-      "label": "澳門樂團音樂會（香港電台第四台）",
-      "by": "2025.03.07 綜合劇院錄音｜音訊重溫，非影像",
-      "kind": "正式音樂會廣播錄音"
+      "kind": "官方演出回顧剪輯（非完整實錄）"
     }
   ],
   "sources": [
@@ -705,14 +719,14 @@ const venues = [
     {
       "id": "SPAgemiA0w0",
       "label": "Annus Irritabilis #SR｜音樂與戲劇跨界演出",
-      "by": "加泰隆尼亞高等音樂學校 ESMUC 樂團・Francesc Prat｜2018.12.04 大劇場",
-      "kind": "正式舞台演出錄影"
+      "by": "加泰隆尼亞高等音樂學校 ESMUC 樂團・Francesc Prat｜2018.12.04 大劇場｜ESMUC 官方製作及錄影",
+      "kind": "校方正式舞台演出紀錄"
     },
     {
       "id": "ixMCFMQxkaA",
-      "label": "《Ànima》音樂劇",
-      "by": "2024 加泰隆尼亞國家劇院大劇場｜舞台演出畫面",
-      "kind": "音樂劇選段"
+      "label": "《Ànima》（靈魂）｜2024 原創加泰隆尼亞語音樂劇",
+      "by": "Teatremusical.cat｜劇院提供的首演前舞台影像；1930年代好萊塢，年輕女性追尋動畫創作夢想",
+      "kind": "音樂劇宣傳選輯（非正式演出全程錄音）"
     }
   ],
   "sources": [
@@ -731,6 +745,18 @@ const venues = [
     [
       "紀錄片製作團隊：公開聲學作品名錄",
       "https://wabay.tw/collab/tuningarchitecture"
+    ],
+    [
+      "《Ànima》劇院官方介紹（英文）",
+      "https://www.tnc.cat/en/anima"
+    ],
+    [
+      "《Ànima》作品資料與舞台影像",
+      "https://teatremusical.cat/espectacle/anima/"
+    ],
+    [
+      "ESMUC：2018–19 年報，Annus Irritabilis 錄影製作",
+      "https://www.esmuc.cat/wp-content/uploads/2021/10/MEMORIA-2018-2019.pdf#page=32"
     ]
   ],
   "extension": true,
